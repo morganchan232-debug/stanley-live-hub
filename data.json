@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T16:23:45+08:00",
+  "updated_at": "2026-12-24T17:55:52+08:00",
   "counts": {
     "market": 18,
     "traffic": 3,
@@ -13,7 +13,7 @@
       "title": "赤柱廣場海濱節拍聖誕市集開鑼記者直擊逾100檔必食米芝蓮／雪米糍Gelato／Mulled Wine（附免費穿梭巴士班次）",
       "link": "https://news.google.com/rss/articles/CBMiqARBVV95cUxPWndtek9RTm1MZk45cVNwbTdNRzhzdlYxRUtuRV9KZUEzVUlsRXJ4cFVUZTFhRU1vdVpoRUNSdThOSmlqY0ZaWElTdG1BVnNyZW03Ql9KbFZoMmE5aGR0UmhmbThuMWYzUHpkOEhtMTlidDZFNTBNRFFRc3hRSHRTTzM5MWgzNUdlOVNXT3ZTU0Z6dENJeEJjeE9lZEJwTGxtWnc3RWV0YXkyZGFfcjQ0djRWa2ptWVhpNzJDaU1vdlU1aXFNYlhsQ3hDcjBvblRkNFUyQWZBR0VKTEhhNUt4aEcxMFh3eTdocFpHZ2t4elF2cWhXOGpueE11YVBTek5HVkNlZE45RVkyWlNQRW1SZ1Y4a1MwdWx6TlI4TGt5MzlJU3dFbS1jMzhZS2daOE4zaUdDNVc4b2o3Tm5NR0d0R3QzSDJTSFdJWVEtSlRyRXhGaXZPUnlQcFg1VkhOZEtka0wwNk1DNFNTMnZHMXpPc21tVEJOaTNzbVpHZll4aW9KRHJEREF0cXhCTm5LdkM2cktfNEw5WkZiWUxITW5CcEdqNVBKX3ViV0tqSTNoOHRaQ1RlVU15eGQyU3hMelFqcGFDbTNrVkxVVVJ6OGZUQ3dmSDlMbVdaRXFPNmJZNVdYU1JsQmxtMTI1Z1hqbWFyLUFoOW42ZFpVbEhBY3RzaG1WSDFzLXZhMjhSMGt0M1RIR0pTeUNmUm8yaDRHMVR1RGVxeEFRN0U?oc=5",
       "summary": "",
-      "pubDate": "2026-12-24T13:26:33+08:00"
+      "pubDate": "2026-12-24T13:39:24+08:00"
     },
     {
       "id": "9d4e7129da1c",
@@ -204,9 +204,9 @@
       "lat": 22.220116196596,
       "lng": 114.20920645248,
       "opening_status": "OPEN",
-      "vacancy": 20,
+      "vacancy": 1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-24 16:21:02",
+      "lastupdate": "2026-12-24 17:53:02",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -230,7 +230,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-24 16:21:03",
+      "lastupdate": "2026-12-24 17:53:03",
       "website": ""
     }
   ],

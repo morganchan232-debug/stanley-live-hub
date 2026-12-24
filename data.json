@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T12:44:50+08:00",
+  "updated_at": "2026-12-24T12:47:03+08:00",
   "counts": {
     "market": 19,
     "traffic": 3,
@@ -215,7 +215,7 @@
       "opening_status": "OPEN",
       "vacancy": 30,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-24 12:42:02",
+      "lastupdate": "2026-12-24 12:45:02",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -239,7 +239,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-24 12:42:03",
+      "lastupdate": "2026-12-24 12:45:03",
       "website": ""
     }
   ],

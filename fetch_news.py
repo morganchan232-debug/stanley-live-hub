@@ -3,6 +3,8 @@
 赤柱實時資訊站 Stanley Live Hub - 每小時自動抓取腳本
 零外部依賴（Python 標準庫）。用 Google News RSS (zh-HK) 查赤柱相關新聞，
 分 market（聖誕市集）/ traffic（交通）/ breaking（突發）三類，去重後輸出 data.json。
+另外抓政府開放數據：停車場空位（data.gov.hk carpark-info-vacancy）同運輸署
+特別交通消息 XML，篩赤柱／南區相關路段。任何一源失敗只影響嗰欄，唔會成個死。
 冇抓到就輸出空清單，唔會作假數據。
 """
 
@@ -136,6 +138,109 @@ def fetch_feed(category_hint: str, query: str):
     return results
 
 
+# ---------- 停車場空位（政府開放數據） ----------
+PARKING_BASE = (
+    "https://api.data.gov.hk/v1/carpark-info-vacancy"
+    "?vehicleTypes=privateCar&extent=114.18,22.20,114.23,22.24&lang=zh_TW&data="
+)
+
+
+def fetch_json(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 StanleyLiveHubBot/1.0"})
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        return json.loads(resp.read().decode("utf-8"))
+
+
+def fetch_parking():
+    """回傳 (parking_list, error_or_None)。vacancy=-1 代表冇即時數據，照實輸出。"""
+    try:
+        info = {r["park_Id"]: r for r in fetch_json(PARKING_BASE + "info").get("results", [])}
+        vacancy = {r["park_Id"]: r for r in fetch_json(PARKING_BASE + "vacancy").get("results", [])}
+    except Exception as exc:
+        return [], f"parking: {exc}"
+    out = []
+    for park_id, r in info.items():
+        vac_entries = (vacancy.get(park_id) or {}).get("privateCar") or []
+        vac = vac_entries[0] if vac_entries else {}
+        out.append({
+            "id": park_id,
+            "name": r.get("name") or park_id,
+            "address": r.get("displayAddress") or "",
+            "lat": r.get("latitude"),
+            "lng": r.get("longitude"),
+            "opening_status": r.get("opening_status") or "",
+            "vacancy": vac.get("vacancy"),          # -1 = 冇即時數據，None = 冇紀錄
+            "vacancy_type": vac.get("vacancy_type") or "",  # A=有數據 C=關閉
+            "lastupdate": vac.get("lastupdate") or "",
+            "website": r.get("website") or "",
+        })
+    # 有空位數據嘅排先，其次開緊嘅
+    out.sort(key=lambda x: (x["vacancy"] is None or x["vacancy"] < 0, x["opening_status"] != "OPEN"))
+    return out, None
+
+
+# ---------- 運輸署特別交通消息 ----------
+TRAFFIC_NEWS_URL = "https://resource.data.one.gov.hk/td/tc/specialtrafficnews.xml"
+# 路段 -> 大約座標（地圖標記用；對唔到就唔標，唔亂估位置）
+ROAD_COORDS = [
+    ("赤柱廣場", 22.2201, 114.2092),
+    ("佳美道", 22.2201, 114.2092),
+    ("赤柱大街", 22.2186, 114.2110),
+    ("赤柱村道", 22.2195, 114.2125),
+    ("赤柱炮台道", 22.2140, 114.2140),
+    ("東頭灣道", 22.2210, 114.2160),
+    ("赤柱峽道", 22.2350, 114.2050),
+    ("淺水灣道", 22.2430, 114.1980),
+    ("深水灣道", 22.2470, 114.1880),
+    ("香島道", 22.2430, 114.1850),
+    ("大潭道", 22.2450, 114.2150),
+    ("大潭水塘道", 22.2370, 114.2230),
+    ("黃泥涌峽道", 22.2600, 114.1970),
+    ("司徒拔道", 22.2580, 114.1830),
+    ("南風道", 22.2480, 114.1780),
+    ("香港仔隧道", 22.2500, 114.1780),
+    ("薄扶林道", 22.2620, 114.1350),
+    ("赤柱", 22.2201, 114.2092),
+]
+ACCIDENT_RE = re.compile(r"交通意外|意外|車輛故障|故障車輛")
+
+
+def fetch_traffic_incidents():
+    """回傳 (incidents_list, error_or_None)。只留赤柱／南區相關路段。"""
+    try:
+        req = urllib.request.Request(
+            TRAFFIC_NEWS_URL, headers={"User-Agent": "Mozilla/5.0 StanleyLiveHubBot/1.0"}
+        )
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            root = ET.fromstring(resp.read())
+    except Exception as exc:
+        return [], f"traffic_incidents: {exc}"
+    ns = {"t": "http://data.one.gov.hk/td"}
+    out = []
+    for msg in root.findall("t:message", ns):
+        text = re.sub(r"\s+", " ", (msg.findtext("t:ChinText", namespaces=ns) or "")).strip()
+        if not text:
+            continue
+        road = lat = lng = None
+        for name, la, ln in ROAD_COORDS:
+            if name in text:
+                road, lat, lng = name, la, ln
+                break
+        if road is None:
+            continue
+        out.append({
+            "id": (msg.findtext("t:msgID", namespaces=ns) or "").strip(),
+            "text": text,
+            "road": road,
+            "lat": lat,
+            "lng": lng,
+            "is_accident": bool(ACCIDENT_RE.search(text)),
+            "status": (msg.findtext("t:CurrentStatus", namespaces=ns) or "").strip(),
+            "reference_date": (msg.findtext("t:ReferenceDate", namespaces=ns) or "").strip(),
+        })
+    return out, None
+
+
 def main():
     seen_links = set()
     seen_titles = set()
@@ -153,6 +258,23 @@ def main():
         except Exception as exc:  # 單一查詢失敗唔好拖冧成個更新
             errors.append(f"{query}: {exc}")
 
+    if not items and errors:
+        # 全部查詢失敗（例如 Google News 503）就保留上一版新聞，唔好清走個站
+        try:
+            with open(OUTPUT, encoding="utf-8") as fh:
+                prev = json.load(fh)
+            items = prev.get("items") or []
+            for i in items:
+                dt = parse_pub_date(i.get("pubDate") or "") or None
+                try:
+                    i["_ts"] = datetime.datetime.fromisoformat(i["pubDate"]).timestamp()
+                except Exception:
+                    i["_ts"] = 0
+            if items:
+                errors.append("news: all queries failed, kept previous items")
+        except Exception:
+            pass
+
     cutoff = (datetime.datetime.now(HK_TZ) - datetime.timedelta(days=21)).timestamp()
     items = [i for i in items if i["_ts"] >= cutoff]  # 無日期/epoch舊聞一律唔收
     items.sort(key=lambda x: x["_ts"], reverse=True)
@@ -164,16 +286,28 @@ def main():
     for item in items:
         counts[item["category"]] = counts.get(item["category"], 0) + 1
 
+    parking, parking_err = fetch_parking()
+    incidents, incidents_err = fetch_traffic_incidents()
+    if parking_err:
+        errors.append(parking_err)
+    if incidents_err:
+        errors.append(incidents_err)
+
     payload = {
         "updated_at": datetime.datetime.now(HK_TZ).isoformat(timespec="seconds"),
         "counts": counts,
         "items": items,
+        "parking": parking,
+        "parking_error": parking_err,
+        "traffic_incidents": incidents,
+        "traffic_incidents_error": incidents_err,
     }
     with open(OUTPUT, "w", encoding="utf-8") as fh:
         json.dump(payload, fh, ensure_ascii=False, indent=2)
         fh.write("\n")
 
-    print(f"Wrote {OUTPUT}: {len(items)} items {counts}")
+    print(f"Wrote {OUTPUT}: {len(items)} items {counts}, "
+          f"parking {len(parking)}, incidents {len(incidents)}")
     for err in errors:
         print(f"WARN query failed: {err}")
 

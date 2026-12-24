@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>赤柱實時資訊站 | Stanley Live Hub</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <style>
   *{box-sizing:border-box} body{margin:0;background:#091322;color:#f8fafc;font-family:"Noto Sans TC","PingFang HK","Microsoft JhengHei",system-ui,sans-serif}
   a{color:inherit} .bar{height:6px;background:linear-gradient(90deg,#dc2626,#f59e0b,#dc2626)}
@@ -43,6 +44,13 @@
   .quick a:hover{border-color:rgba(245,158,11,.6)}
   .route b{background:#f59e0b;color:#0f172a;border-radius:7px;padding:2px 8px;min-width:48px;text-align:center}
   .route .green{background:#059669;color:#fff}.route .red{background:#dc2626;color:#fff}
+  .vacancy{font-size:40px;font-weight:900;line-height:1.1}
+  .vac-ok{color:#34d399}.vac-tight{color:#fcd34d}.vac-full{color:#f87171}.vac-none{color:#94a3b8;font-size:20px}
+  #map{height:380px;border-radius:14px;z-index:0}
+  .social-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+  .social-card a{display:block;margin-top:8px;padding:10px 12px;border-radius:12px;background:rgba(30,41,59,.75);border:1px solid #334155;text-decoration:none;font-size:13px}
+  .social-card a:hover{border-color:rgba(245,158,11,.6)}
+  .incident{border-left:4px solid #f59e0b}.incident.accident{border-left-color:#dc2626}
   footer{text-align:center;color:#94a3b8;font-size:12px;padding:26px 16px;line-height:1.8}
   @media(max-width:820px){.grid3,.layout{grid-template-columns:1fr} h1{font-size:22px}}
 </style>
@@ -68,6 +76,26 @@
       <p class="muted" id="trafficLatest">暫時冇資料</p></div>
     <div class="card"><h2>🚨 突發及特別通告</h2><div class="big" id="breakingStat">載入中…</div>
       <p class="muted" id="breakingLatest">暫時冇資料</p></div>
+  </section>
+
+
+  <section class="panel">
+    <h2 style="margin:0 0 4px;font-size:18px">🅿️ 停車場車位（政府開放數據）</h2>
+    <p class="muted" style="margin:0 0 12px">私家車空位，每小時更新。顯示「冇即時數據」即係政府數據冇提供，唔會估。</p>
+    <div class="grid3" id="parkingGrid" style="margin:0"><div class="card empty">載入停車場資料中…</div></div>
+  </section>
+
+  <section class="panel">
+    <h2 style="margin:0 0 4px;font-size:18px">🗺️ 交通意外及特別交通消息地圖</h2>
+    <p class="muted" style="margin:0 0 12px">資料：運輸署特別交通消息（每小時更新）。🅿️ 停車場空位 · 🚨 交通意外 · ⚠️ 其他特別交通消息。標記位置係路段大約位置。</p>
+    <div id="map"></div>
+    <div id="incidentList" style="margin-top:14px"><div class="card empty">載入交通消息中…</div></div>
+  </section>
+
+  <section class="panel">
+    <h2 style="margin:0 0 4px;font-size:18px">📱 社交平台最新帖文</h2>
+    <p class="muted" style="margin:0 0 12px">Facebook、Instagram、Threads、小紅書要登入先睇到帖文，網站唔可以自動抓取。撳下面連結直達各平台搜尋，睇網民最新現場帖文。</p>
+    <div class="social-grid" id="socialGrid"></div>
   </section>
 
   <div class="layout">
@@ -101,8 +129,9 @@
     </aside>
   </div>
 </main>
-<footer>赤柱實時資訊站 | Stanley Live Hub<br>每小時自動更新 · 新聞來自 Google News RSS（各大傳媒），點擊標題去原文<br>冇資料會寫「暫時冇資料」，唔會作人流、車位或通告數字。</footer>
+<footer>赤柱實時資訊站 | Stanley Live Hub<br>每小時自動更新 · 新聞來自 Google News RSS（各大傳媒）· 停車場及交通消息來自政府開放數據（運輸署）· 地圖 © OpenStreetMap 貢獻者<br>冇資料會寫「暫時冇資料」，唔會作人流、車位或通告數字。</footer>
 
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script>
 "use strict";
 const CATS=[["all","✨ 全部資訊"],["market","🎄 赤柱聖誕市集"],["traffic","🚌 附近交通情況"],["breaking","🚨 突發新聞"]];
@@ -176,6 +205,69 @@ function renderQuick(){
   document.getElementById("quickLinks").innerHTML=links.map(([label,url])=>
     `<a href="${url}" target="_blank" rel="noopener noreferrer"><span>${label}</span><span>搜尋「${esc(selTopic)}」›</span></a>`).join("");
 }
+
+let parking=[],incidents=[],map=null,mapLayer=null;
+function vacancyHtml(p){
+  if(p.opening_status==="CLOSED") return `<div class="vacancy vac-full">已關閉</div>`;
+  if(p.vacancy===null||p.vacancy===undefined||p.vacancy<0) return `<div class="vacancy vac-none">冇即時數據</div>`;
+  const cls=p.vacancy===0?"vac-full":p.vacancy<=20?"vac-tight":"vac-ok";
+  const label=p.vacancy===0?"已滿":`剩 ${p.vacancy} 個位`;
+  return `<div class="vacancy ${cls}">${label}</div>`;
+}
+function renderParking(){
+  const el=document.getElementById("parkingGrid");
+  el.innerHTML=parking.length?parking.map(p=>`
+    <div class="card"><h2>🅿️ ${esc(p.name)}</h2>${vacancyHtml(p)}
+      <p class="muted" style="margin:8px 0 0">${esc(p.address||"")}<br>
+      ${p.lastupdate?`數據時間：${esc(p.lastupdate)}`:"數據時間不詳"}
+      ${p.website?`<br><a href="${esc(p.website)}" target="_blank" rel="noopener noreferrer" style="color:#fcd34d">停車場資料 ›</a>`:""}</p></div>`).join("")
+    :`<div class="card empty">暫時冇停車場資料</div>`;
+}
+function renderIncidents(){
+  const el=document.getElementById("incidentList");
+  el.innerHTML=incidents.length?incidents.map(i=>`
+    <article class="card item incident ${i.is_accident?"accident":""}">
+      <div class="meta"><span class="tag ${i.is_accident?"breaking":"traffic"}">${i.is_accident?"🚨 交通意外":"⚠️ 特別交通消息"}</span>
+      <span>${esc(i.road||"")}</span><span>${esc(i.reference_date||"")}</span></div>
+      <p class="muted" style="margin:0;color:#f1f5f9">${esc(i.text)}</p>
+    </article>`).join("")
+    :`<div class="card empty">暫時冇赤柱一帶交通意外報告<br><span class="muted">運輸署特別交通消息目前冇赤柱／南區相關路段消息，唔代表路面一定暢順。</span></div>`;
+}
+function renderMap(){
+  if(typeof L==="undefined"){document.getElementById("map").innerHTML='<div class="empty">地圖載入失敗，停車場同交通消息照喺上面／下面睇到。</div>';return;}
+  if(!map){
+    map=L.map("map").setView([22.2201,114.2092],14);
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> 貢獻者'}).addTo(map);
+    mapLayer=L.layerGroup().addTo(map);
+  }
+  mapLayer.clearLayers();
+  parking.filter(p=>p.lat&&p.lng).forEach(p=>{
+    const vac=p.opening_status==="CLOSED"?"已關閉":(p.vacancy===null||p.vacancy===undefined||p.vacancy<0)?"冇即時數據":p.vacancy===0?"已滿":`剩 ${p.vacancy} 個位`;
+    L.marker([p.lat,p.lng],{icon:L.divIcon({className:"",html:'<div style="font-size:26px">🅿️</div>',iconSize:[30,30],iconAnchor:[15,15]})})
+      .bindPopup(`<b>${esc(p.name)}</b><br>${esc(p.address||"")}<br>空位：<b>${vac}</b>${p.lastupdate?`<br>數據時間：${esc(p.lastupdate)}`:""}`)
+      .addTo(mapLayer);
+  });
+  incidents.filter(i=>i.lat&&i.lng).forEach(i=>{
+    L.marker([i.lat,i.lng],{icon:L.divIcon({className:"",html:`<div style="font-size:26px">${i.is_accident?"🚨":"⚠️"}</div>`,iconSize:[30,30],iconAnchor:[15,15]})})
+      .bindPopup(`<b>${i.is_accident?"交通意外":"特別交通消息"} · ${esc(i.road||"")}</b><br>${esc(i.text)}<br>${esc(i.reference_date||"")}`)
+      .addTo(mapLayer);
+  });
+}
+function renderSocial(){
+  const platforms=[
+    ["📘 Facebook","https://www.facebook.com/search/posts/?q="],
+    ["📸 Instagram","https://www.instagram.com/explore/tags/"],
+    ["🧵 Threads","https://www.threads.net/search?q="],
+    ["📕 小紅書","https://www.xiaohongshu.com/search_result?keyword="]
+  ];
+  const topics=["赤柱聖誕市集","赤柱交通"];
+  document.getElementById("socialGrid").innerHTML=platforms.map(([name,base])=>`
+    <div class="card social-card"><h2>${name}</h2>
+    ${topics.map(t=>{
+      const url=name.includes("Instagram")?base+encodeURIComponent(t)+"/":base+encodeURIComponent(t)+(name.includes("Threads")?"&serp_type=default":"");
+      return `<a href="${url}" target="_blank" rel="noopener noreferrer">搜尋「${esc(t)}」最新帖文 ›</a>`;
+    }).join("")}</div>`).join("");
+}
 async function load(){
   const btn=document.getElementById("refreshBtn"); btn.disabled=true; btn.textContent="更新中…";
   try{
@@ -183,17 +275,19 @@ async function load(){
     if(!res.ok) throw new Error("HTTP "+res.status);
     const data=await res.json();
     items=Array.isArray(data.items)?data.items:[];
+    parking=Array.isArray(data.parking)?data.parking:[];
+    incidents=Array.isArray(data.traffic_incidents)?data.traffic_incidents:[];
     document.getElementById("updatedAt").textContent=data.updated_at?fmtDate(data.updated_at):"暫時冇資料";
   }catch(e){
-    items=[]; document.getElementById("updatedAt").textContent="暫時冇資料（載入失敗）";
+    items=[]; parking=[]; incidents=[]; document.getElementById("updatedAt").textContent="暫時冇資料（載入失敗）";
   }finally{
     btn.disabled=false; btn.textContent="↻ 立即更新";
-    renderFilters(); renderStats(); renderFeed();
+    renderFilters(); renderStats(); renderFeed(); renderParking(); renderIncidents(); renderMap();
   }
 }
 document.getElementById("search").addEventListener("input",renderFeed);
 document.getElementById("refreshBtn").addEventListener("click",load);
-tickClock(); setInterval(tickClock,1000); renderQuick(); load();
+tickClock(); setInterval(tickClock,1000); renderQuick(); renderSocial(); load();
 </script>
 </body>
 </html>

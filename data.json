@@ -1,11 +1,20 @@
 {
-  "updated_at": "2026-12-24T10:55:05+08:00",
+  "updated_at": "2026-12-24T11:06:39+08:00",
   "counts": {
-    "market": 18,
+    "market": 19,
     "traffic": 3,
     "breaking": 0
   },
   "items": [
+    {
+      "id": "9d4e7129da1c",
+      "category": "market",
+      "source": "etnet 經濟通",
+      "title": "#赤柱廣場- etnet TV",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbHZ3WjJNNUxiTW8wZ0VIblR1ZUVNTUtldzVGbm5CQjN0NTdiX2xPN1NMM0xmVk40eWNLTFNvajhwQVE5QzAtRklsbEN3ZVVDbTYwRU5obkZRUG9UekEzQkYtSlg0TXkwdUxZM3lFV3lDWDE4UDVnYmw0ckljbWVWSE1nRFA?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-24T10:08:18+08:00"
+    },
     {
       "id": "e7427190fc7e",
       "category": "market",

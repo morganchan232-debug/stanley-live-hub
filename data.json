@@ -1,11 +1,20 @@
 {
-  "updated_at": "2026-12-25T21:57:26+08:00",
+  "updated_at": "2026-12-25T22:50:48+08:00",
   "counts": {
-    "market": 24,
+    "market": 23,
     "traffic": 3,
-    "breaking": 1
+    "breaking": 2
   },
   "items": [
+    {
+      "id": "d94167ba64ae",
+      "category": "breaking",
+      "source": "巴士的報",
+      "title": "「Ramonville羅啟豪冬日音樂小鎮」平安夜赤柱開幕 羅啟豪自嘲：我是最大懵的鎮長！",
+      "link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxQcWxhYm1CMFBibVVSdktuNU9tWVY1WnVhMy1fQzlVOUZDWnhtdUlNOW1EY3JRN0Y4dldqVGNiTDhBOGFRWFcxSzJGSzBxczNvNnpKUDkybWxNcnU0cmNqYm1EV004Wm10bWh6NHBpVEEtWWQ2akxadWd4cTFrNjdTVi05NGh6a0NUOE5JMGNxWDllOWxlU3BIc3lKa3l0ZGxhLWFyX0E2dUhYMk04WUhFaDQtQlIya05EdTFEeUJGa0ppNlh2a19OeWNFQ3VkelAyZEw3V3JoQURKN1FQS0pMeFM1T1lEdWcwN2VROC1KNTN2Z2s5Mms0N3FJdmlhMDU2UjdBS29FSTRfbXdrZEEwLWdlaEhUQk5FY1lqcWlBMk80aGFqRDBFcVh5MHhLOWg0Zk5zaktHeFE0cnY5RUMxY3RQRjNDdGFCekp3Wm1RUjJXMlpnU2RZdDZ2MTJSOFltZjFYZkVEZUxHeklrTW11bw?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-25T22:00:27+08:00"
+    },
     {
       "id": "0764f5812dab",
       "category": "market",
@@ -95,15 +104,6 @@
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbHZ3WjJNNUxiTW8wZ0VIblR1ZUVNTUtldzVGbm5CQjN0NTdiX2xPN1NMM0xmVk40eWNLTFNvajhwQVE5QzAtRklsbEN3ZVVDbTYwRU5obkZRUG9UekEzQkYtSlg0TXkwdUxZM3lFV3lDWDE4UDVnYmw0ckljbWVWSE1nRFA?oc=5",
       "summary": "",
       "pubDate": "2026-12-24T10:08:18+08:00"
-    },
-    {
-      "id": "e7427190fc7e",
-      "category": "market",
-      "source": "U Lifestyle",
-      "title": "聖誕想喺滿有聖誕氣氛嘅海邊漫步､順便瘋狂掃街?一定要嚟赤柱廣... | U Community 社群平台",
-      "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNUG51WU8xSzUyeUsycWI5VVVIOC1WZUl5X3pMRmYxVDliOHpZajlxcXp2R1hXS0xWNFFjS2tTRGdObHduNEdCb2tHQUNjcTNSRW5ZR3l6ZHVZb29jOGtUZUNMYmdvSG9kcWd4dUUtdk92bDNuMGdreXFHcjlhLVlUS1dSOU51TXNyWEdwT0NKQk9WT2dpaVl4SkJYTk5IUDFHQ1o4NVZyNGhUMlpveExfaHB6ekJMcy1aOGJkOFNDdG9tai1yUm1aMl9DYWFpSHA0bjRMYXFieXY3NVJFMXVpakRTN25IbGdxVzNXU0Vzb2FqOGZXN3lVdGNVR2JOZVZUUlg0RFktQ05oZl9ZdlNRWktWZUltaEtZMjFaQllvanpaRnZkRWwyTlhBZ1B5b0dBamYtQmlLQ05HTlhkTHZZSEMxbUVQTWgwUXlVVjNVcFFxQkE?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-23T22:47:48+08:00"
     },
     {
       "id": "aea30c2b55f5",
@@ -269,7 +269,7 @@
       "opening_status": "OPEN",
       "vacancy": 30,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-25 21:55:02",
+      "lastupdate": "2026-12-25 22:48:02",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -293,7 +293,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-25 21:55:03",
+      "lastupdate": "2026-12-25 22:48:03",
       "website": ""
     }
   ],

@@ -1,11 +1,20 @@
 {
-  "updated_at": "2026-12-25T15:12:23+08:00",
+  "updated_at": "2026-12-25T16:55:59+08:00",
   "counts": {
     "market": 20,
     "traffic": 3,
     "breaking": 0
   },
   "items": [
+    {
+      "id": "69bb38ca6f22",
+      "category": "market",
+      "source": "巴士的報",
+      "title": "南區聖誕布置登陸香港仔鴨脷洲赤柱 展示至12月31日",
+      "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQbEdQTVBUSTFpZVZMbXBraUt1QWpFdXNEemVUdXpYUENRRVp0NmJOQ3NpX1dvdDJ6bzBzSnlwSHhtZXpYREMxNFpqd0hBdTBsbGdHQTg5bkxiLW85NFV5LVpqSkdEUzJxRTZpcGRNN3BxdmVkVGFhN2cxMVgwUjZVS1R2ZW9JTXZDb29teUdWNWNHbk1UeURNMzNLRmtnZ01GOEJsZGRjRkxHQ3YwWFQzZkh0VWVEajA3a2dfU2Z1V3pjRUUxSHBZSVpucjlScUVwX2QxSVNfY3NfY0FRM0RoVURKWjZOYU9OV0VDMURFWlVNUnBUNlNVMjRnNWJNSlN4cFBKTnZ4bW5haGdidUNnR2lKWVl0Q3diRFpLV09CUGFVWXhCendpTW83bXhKWElBZTVyeGJGdzFoMjlhV2JhXzZWdlhqTTRKY0ZWM2dOaERnNkZfWFhXaUFyclpWWkJXSmNseXZhREY?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-25T16:09:18+08:00"
+    },
     {
       "id": "8be9f4edba15",
       "category": "market",
@@ -50,15 +59,6 @@
       "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNUG51WU8xSzUyeUsycWI5VVVIOC1WZUl5X3pMRmYxVDliOHpZajlxcXp2R1hXS0xWNFFjS2tTRGdObHduNEdCb2tHQUNjcTNSRW5ZR3l6ZHVZb29jOGtUZUNMYmdvSG9kcWd4dUUtdk92bDNuMGdreXFHcjlhLVlUS1dSOU51TXNyWEdwT0NKQk9WT2dpaVl4SkJYTk5IUDFHQ1o4NVZyNGhUMlpveExfaHB6ekJMcy1aOGJkOFNDdG9tai1yUm1aMl9DYWFpSHA0bjRMYXFieXY3NVJFMXVpakRTN25IbGdxVzNXU0Vzb2FqOGZXN3lVdGNVR2JOZVZUUlg0RFktQ05oZl9ZdlNRWktWZUltaEtZMjFaQllvanpaRnZkRWwyTlhBZ1B5b0dBamYtQmlLQ05HTlhkTHZZSEMxbUVQTWgwUXlVVjNVcFFxQkE?oc=5",
       "summary": "",
       "pubDate": "2026-12-23T22:47:48+08:00"
-    },
-    {
-      "id": "846532aeab69",
-      "category": "market",
-      "source": "UHK 港生活",
-      "title": "香港圖書館打卡位｜5個特色建築公共圖書館！屏山/南丫島/赤柱等 附開放時間/交通方式",
-      "link": "https://news.google.com/rss/articles/CBMikARBVV95cUxORmU0UDN4SVJvQlAtblpjcy1fUU1ZOVBFa0NxbjA2b3FyZG9QRjdqWkFsVnlzS2ZuLXRiVlExclVSeUVKdXdQSUZKXzB5bU5yZzJRWWNkUGZ4VlNkdE95YU5ScUx6TG5YbUp0QzNmd0pfZFVzTlRZUWFJN3VXZmdfcnNMSjVtUmktc2Q4ekwzeThZX0hTRThRX0pUU1JCLTNQd0pvZ2dxNXF3c2gyemZ2dV9zcHViOXpTRHlQNzE5R3NoZTcycmpyTk40ZWVMM085bzJaYklTT2pZUW5lTjRTaUYzVmFPdHQ0QzUxOFNaNFVSNFFXdUg5RTFyS0RFZXpoUGJVV253SEVZeUFuaFpiSXJ5YzloVEEtY09JRTl1TDQ5WUplYkZfN2VyTy0ybGdWOUxGSHU1cWRyYndKdGh3WFZzZWEwd05xbU9zT2Q1QnlaMkFjTDhJU3ZJc2VycHFyOGxXN0REZ192Um5UZWdRdmpYQ2dXU1ZmdEQtMVp2U1hKbmdrUjFTTTF4b25kX0FEbmFmLUZ3QXluM25MX2dUb01oZVE4VGwyLUg2b0Y3VjZQMmJJa1Z1bktLMlJFbXQzdnNla1hfeFo4Q2E3NVdfWEdmTlpkbzFIeXhGOThHa1N1ZWdkdXdMSl9OaTZXR0gyNTYzZnhLbFBTTE5hTXh2NWxqb05TeFNpSUt5eXJzMTA?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-23T16:00:00+08:00"
     },
     {
       "id": "aea30c2b55f5",
@@ -224,7 +224,7 @@
       "opening_status": "OPEN",
       "vacancy": 0,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-25 15:09:02",
+      "lastupdate": "2026-12-25 16:53:02",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -248,7 +248,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-25 15:09:03",
+      "lastupdate": "2026-12-25 16:53:03",
       "website": ""
     }
   ],

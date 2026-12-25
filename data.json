@@ -1,11 +1,20 @@
 {
-  "updated_at": "2026-12-25T16:55:59+08:00",
+  "updated_at": "2026-12-25T17:53:18+08:00",
   "counts": {
     "market": 20,
     "traffic": 3,
-    "breaking": 0
+    "breaking": 1
   },
   "items": [
+    {
+      "id": "0207e7d559d7",
+      "category": "breaking",
+      "source": "香港文匯報",
+      "title": "「羅啟豪冬日音樂小鎮」赤柱開鑼 「鎮長」Ramon隨時現身送驚喜",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAwbDZERzlLbDdzN3NwbTFCdm9Cb1dic3dITXdwUlF0akF4MURPdWVzbHRUck9GVGRoYVhGRmROWUF2T0pqNDlGSzJyUVEtQ1NmR25pVEhYb2F1bXJVYlZPU2JMdGRlMVBEd2tYcURzeUxYOEJjR1Fv?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-25T17:22:11+08:00"
+    },
     {
       "id": "69bb38ca6f22",
       "category": "market",
@@ -16,6 +25,15 @@
       "pubDate": "2026-12-25T16:09:18+08:00"
     },
     {
+      "id": "384dbab995bc",
+      "category": "market",
+      "source": "U Food",
+      "title": "赤柱廣場海濱節拍聖誕市集開鑼記者直擊逾100檔必食米芝蓮／雪米糍Gelato／Mulled Wine（附免費穿梭巴士班次）",
+      "link": "https://news.google.com/rss/articles/CBMiqARBVV95cUxPWndtek9RTm1MZk45cVNwbTdNRzhzdlYxRUtuRV9KZUEzVUlsRXJ4cFVUZTFhRU1vdVpoRUNSdThOSmlqY0ZaWElTdG1BVnNyZW03Ql9KbFZoMmE5aGR0UmhmbThuMWYzUHpkOEhtMTlidDZFNTBNRFFRc3hRSHRTTzM5MWgzNUdlOVNXT3ZTU0Z6dENJeEJjeE9lZEJwTGxtWnc3RWV0YXkyZGFfcjQ0djRWa2ptWVhpNzJDaU1vdlU1aXFNYlhsQ3hDcjBvblRkNFUyQWZBR0VKTEhhNUt4aEcxMFh3eTdocFpHZ2t4elF2cWhXOGpueE11YVBTek5HVkNlZE45RVkyWlNQRW1SZ1Y4a1MwdWx6TlI4TGt5MzlJU3dFbS1jMzhZS2daOE4zaUdDNVc4b2o3Tm5NR0d0R3QzSDJTSFdJWVEtSlRyRXhGaXZPUnlQcFg1VkhOZEtka0wwNk1DNFNTMnZHMXpPc21tVEJOaTNzbVpHZll4aW9KRHJEREF0cXhCTm5LdkM2cktfNEw5WkZiWUxITW5CcEdqNVBKX3ViV0tqSTNoOHRaQ1RlVU15eGQyU3hMelFqcGFDbTNrVkxVVVJ6OGZUQ3dmSDlMbVdaRXFPNmJZNVdYU1JsQmxtMTI1Z1hqbWFyLUFoOW42ZFpVbEhBY3RzaG1WSDFzLXZhMjhSMGt0M1RIR0pTeUNmUm8yaDRHMVR1RGVxeEFRN0U?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-25T14:00:01+08:00"
+    },
+    {
       "id": "8be9f4edba15",
       "category": "market",
       "source": "UHK 港生活",
@@ -23,15 +41,6 @@
       "link": "https://news.google.com/rss/articles/CBMioANBVV95cUxOUzBHeXF5LVd2TjdEYk8wRERLMnIxdjhzYmktYl9HVXI2eUVKNjNJTENGQW1hQXFINE8wSHpoNWN0d0JMY29PM19RdkVBOVFobUxwb2R2M2xuMmR3VUhseEl5MmxjOUI5b2hrYVl2a2tFVG1iUk9zZXJvc2ZLMXg4V2RUbmQ1QUdQbndlU3BydjBydVhITVI1a1ZILWFfOHVfUUpQbEJLdWlOQi1vcDRjSXlKcXRiNHV6ZGZ6TnN4dXFSd0lTRnFUUzdFSmVEUTBKam43ZHdSTFR4amNueVNlLW9FNW5wSjBIVVYyX2ZuV09PazE4bHJGMFU0Z1BWTkF2TmlwbWc3T0xSVkVoUzFaZS1OVHJSYVVaTkY1cmxSbE1MdVlTWEcwYmNET2FLbzdUenBLSVhjc291OXRjeXRndDBFano4VWdaTEQ0RmxHWFBtN1lVYl90TG5FdnlYa0wyNDZlUDI5ZjJiVXBnWkQ5NU5yclJyUFBiZ1ZXV2ZiWEU1Tjd0RVU4OXl4amppdmtEbkp1MngxT3B5eUxnb1VCVg?oc=5",
       "summary": "",
       "pubDate": "2026-12-25T13:38:35+08:00"
-    },
-    {
-      "id": "384dbab995bc",
-      "category": "market",
-      "source": "U Food",
-      "title": "赤柱廣場海濱節拍聖誕市集開鑼記者直擊逾100檔必食米芝蓮／雪米糍Gelato／Mulled Wine（附免費穿梭巴士班次）",
-      "link": "https://news.google.com/rss/articles/CBMiqARBVV95cUxPWndtek9RTm1MZk45cVNwbTdNRzhzdlYxRUtuRV9KZUEzVUlsRXJ4cFVUZTFhRU1vdVpoRUNSdThOSmlqY0ZaWElTdG1BVnNyZW03Ql9KbFZoMmE5aGR0UmhmbThuMWYzUHpkOEhtMTlidDZFNTBNRFFRc3hRSHRTTzM5MWgzNUdlOVNXT3ZTU0Z6dENJeEJjeE9lZEJwTGxtWnc3RWV0YXkyZGFfcjQ0djRWa2ptWVhpNzJDaU1vdlU1aXFNYlhsQ3hDcjBvblRkNFUyQWZBR0VKTEhhNUt4aEcxMFh3eTdocFpHZ2t4elF2cWhXOGpueE11YVBTek5HVkNlZE45RVkyWlNQRW1SZ1Y4a1MwdWx6TlI4TGt5MzlJU3dFbS1jMzhZS2daOE4zaUdDNVc4b2o3Tm5NR0d0R3QzSDJTSFdJWVEtSlRyRXhGaXZPUnlQcFg1VkhOZEtka0wwNk1DNFNTMnZHMXpPc21tVEJOaTNzbVpHZll4aW9KRHJEREF0cXhCTm5LdkM2cktfNEw5WkZiWUxITW5CcEdqNVBKX3ViV0tqSTNoOHRaQ1RlVU15eGQyU3hMelFqcGFDbTNrVkxVVVJ6OGZUQ3dmSDlMbVdaRXFPNmJZNVdYU1JsQmxtMTI1Z1hqbWFyLUFoOW42ZFpVbEhBY3RzaG1WSDFzLXZhMjhSMGt0M1RIR0pTeUNmUm8yaDRHMVR1RGVxeEFRN0U?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-25T13:10:55+08:00"
     },
     {
       "id": "cc7b38e61f54",
@@ -222,9 +231,9 @@
       "lat": 22.220116196596,
       "lng": 114.20920645248,
       "opening_status": "OPEN",
-      "vacancy": 0,
+      "vacancy": 3,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-25 16:53:02",
+      "lastupdate": "2026-12-25 17:51:02",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -248,7 +257,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-25 16:53:03",
+      "lastupdate": "2026-12-25 17:51:03",
       "website": ""
     }
   ],

@@ -1,11 +1,38 @@
 {
-  "updated_at": "2026-12-25T17:53:18+08:00",
+  "updated_at": "2026-12-25T18:51:22+08:00",
   "counts": {
-    "market": 20,
+    "market": 24,
     "traffic": 3,
     "breaking": 1
   },
   "items": [
+    {
+      "id": "0764f5812dab",
+      "category": "market",
+      "source": "Yahoo",
+      "title": "聖誕節直擊｜利東街亮起8米高聖誕樹 赤柱市集攤檔排長龍",
+      "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNeVk1Uklfb25kdnUtN2NYRlN6N2NOLVpQR19WSFVoclNuaFdRS0FjenBMaWlCWFJJNXRQTjhHallvd2hYRXRxbC0tTE1tSVpOdVdUck1VU2xpWGllc1lRWE1LUENkQWZnbUFpUXZPSGpJYUFLQnVTcnNJV2J0WUZNU2luOTZPRHNFZ1RZc1UyQ29nMkJEOUMtQ0ZtcmFVUXl1ekloRVd1Y1BpMG1hU05qYnAtMDZvcmZYR19MOGZua1BWd0FkbGtxOWlVWWJ2cGdPNTMwZ1NpYjExS0gtcG13M2NvLXM0YXdRMm5nNzB5cW1wWkhGUzQyektOSmFPM2tFY2FVbll1eGF6c1FvdnRaRzFGNVpoYkNYaG92c3Job1c0WFhvcHlLWF9udlR5aXNoLWZGYm1PUllmZEdIbU9wSXpfVW5MdGNCRjVZRjY3a1RqX2c1Q2IwQVIzanV6YmNPRl9VaFdfWlVPdnZiblJhVndBZEROR2c?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-25T18:17:39+08:00"
+    },
+    {
+      "id": "93f2ed362c28",
+      "category": "market",
+      "source": "Now 新聞",
+      "title": "聖誕節｜山頂及赤柱市集人流旺 商場設20米高聖誕樹 市民讚氣氛好留港消費",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SVHdXMDE2WTdGYWJFOUM0YWVjekNEM180NlRZdzBRd0FxcXJ5cDRNWDItMGw1djBtdUVNZlBNTmp5aThvQ2dqRk5XdGZDTUJFSjRfNWgxemgwOU9xTkNEN0Zn?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-25T18:04:39+08:00"
+    },
+    {
+      "id": "497c25e2201e",
+      "category": "market",
+      "source": "Now 新聞",
+      "title": "山頂及赤柱舉辦聖誕市集 有市民和檔主指節日氣氛較往年熱鬧",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Ja3l2MFNwUVRGb1dPZGhVYldXSnduNnZ6VEV0cEg0elQyT0w1elRYREF5REhGUTE1MEJxbkxvcWdibGVId2NHbEVuNm4yM1FhS3dsVmpjSHIwQV9lTmlEeVl1eUpqN3M?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-25T17:33:39+08:00"
+    },
     {
       "id": "0207e7d559d7",
       "category": "breaking",
@@ -23,6 +50,15 @@
       "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQbEdQTVBUSTFpZVZMbXBraUt1QWpFdXNEemVUdXpYUENRRVp0NmJOQ3NpX1dvdDJ6bzBzSnlwSHhtZXpYREMxNFpqd0hBdTBsbGdHQTg5bkxiLW85NFV5LVpqSkdEUzJxRTZpcGRNN3BxdmVkVGFhN2cxMVgwUjZVS1R2ZW9JTXZDb29teUdWNWNHbk1UeURNMzNLRmtnZ01GOEJsZGRjRkxHQ3YwWFQzZkh0VWVEajA3a2dfU2Z1V3pjRUUxSHBZSVpucjlScUVwX2QxSVNfY3NfY0FRM0RoVURKWjZOYU9OV0VDMURFWlVNUnBUNlNVMjRnNWJNSlN4cFBKTnZ4bW5haGdidUNnR2lKWVl0Q3diRFpLV09CUGFVWXhCendpTW83bXhKWElBZTVyeGJGdzFoMjlhV2JhXzZWdlhqTTRKY0ZWM2dOaERnNkZfWFhXaUFyclpWWkJXSmNseXZhREY?oc=5",
       "summary": "",
       "pubDate": "2026-12-25T16:09:18+08:00"
+    },
+    {
+      "id": "4389499895ec",
+      "category": "market",
+      "source": "香港經濟日報HKET",
+      "title": "ART｜《REWIND 80s & 90s》 港膠所黑膠唱片展覽 赤柱聖誕舉行",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE90ZEtqcnFta2daYTlDRzhGTEVTWnNDRUNGSndTY3JkbHY2emc0aFBUWkxGczMwWXBhMU52VzJvZzBubGVtNVhHZWdHWWNIcEk?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-25T16:00:00+08:00"
     },
     {
       "id": "384dbab995bc",
@@ -231,9 +267,9 @@
       "lat": 22.220116196596,
       "lng": 114.20920645248,
       "opening_status": "OPEN",
-      "vacancy": 3,
+      "vacancy": 7,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-25 17:51:02",
+      "lastupdate": "2026-12-25 18:49:02",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -257,7 +293,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-25 17:51:03",
+      "lastupdate": "2026-12-25 18:49:03",
       "website": ""
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T00:49:04+08:00",
+  "updated_at": "2026-12-26T01:44:20+08:00",
   "counts": {
     "market": 23,
     "traffic": 3,
@@ -14,6 +14,15 @@
       "link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxQcWxhYm1CMFBibVVSdktuNU9tWVY1WnVhMy1fQzlVOUZDWnhtdUlNOW1EY3JRN0Y4dldqVGNiTDhBOGFRWFcxSzJGSzBxczNvNnpKUDkybWxNcnU0cmNqYm1EV004Wm10bWh6NHBpVEEtWWQ2akxadWd4cTFrNjdTVi05NGh6a0NUOE5JMGNxWDllOWxlU3BIc3lKa3l0ZGxhLWFyX0E2dUhYMk04WUhFaDQtQlIya05EdTFEeUJGa0ppNlh2a19OeWNFQ3VkelAyZEw3V3JoQURKN1FQS0pMeFM1T1lEdWcwN2VROC1KNTN2Z2s5Mms0N3FJdmlhMDU2UjdBS29FSTRfbXdrZEEwLWdlaEhUQk5FY1lqcWlBMk80aGFqRDBFcVh5MHhLOWg0Zk5zaktHeFE0cnY5RUMxY3RQRjNDdGFCekp3Wm1RUjJXMlpnU2RZdDZ2MTJSOFltZjFYZkVEZUxHeklrTW11bw?oc=5",
       "summary": "",
       "pubDate": "2026-12-25T22:00:27+08:00"
+    },
+    {
+      "id": "cc7b38e61f54",
+      "category": "market",
+      "source": "KS Media HK",
+      "title": "🎄 羅啟豪音樂世界搬進赤柱美利樓！籌備全程被蒙在鼓裏 自嘲做「最大懵鎮長」",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMDA2ZXFIeUZsdE5QRHc1S0NsMFFCNTdEUU9Ma3M4bFFsTjU3VDZTdUg0SjAxQVR4Q3BtUndaY21kR25tQlhkMDdVQUdNNDhyVTFURjRtbVRUM0IxbnZNMDl5b2Z0ckluUE5FY3dwTXdBTEZKLW9MLWx2SENZMVdWQ2dMeVN6RWJMWWxhNmhXZ1hRQ3RPTlZQUkFKM1lOT0pSQ2tpaVhWSVFuaUFBSGc?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-25T18:17:44+08:00"
     },
     {
       "id": "0764f5812dab",
@@ -86,15 +95,6 @@
       "link": "https://news.google.com/rss/articles/CBMioANBVV95cUxOUzBHeXF5LVd2TjdEYk8wRERLMnIxdjhzYmktYl9HVXI2eUVKNjNJTENGQW1hQXFINE8wSHpoNWN0d0JMY29PM19RdkVBOVFobUxwb2R2M2xuMmR3VUhseEl5MmxjOUI5b2hrYVl2a2tFVG1iUk9zZXJvc2ZLMXg4V2RUbmQ1QUdQbndlU3BydjBydVhITVI1a1ZILWFfOHVfUUpQbEJLdWlOQi1vcDRjSXlKcXRiNHV6ZGZ6TnN4dXFSd0lTRnFUUzdFSmVEUTBKam43ZHdSTFR4amNueVNlLW9FNW5wSjBIVVYyX2ZuV09PazE4bHJGMFU0Z1BWTkF2TmlwbWc3T0xSVkVoUzFaZS1OVHJSYVVaTkY1cmxSbE1MdVlTWEcwYmNET2FLbzdUenBLSVhjc291OXRjeXRndDBFano4VWdaTEQ0RmxHWFBtN1lVYl90TG5FdnlYa0wyNDZlUDI5ZjJiVXBnWkQ5NU5yclJyUFBiZ1ZXV2ZiWEU1Tjd0RVU4OXl4amppdmtEbkp1MngxT3B5eUxnb1VCVg?oc=5",
       "summary": "",
       "pubDate": "2026-12-25T13:38:35+08:00"
-    },
-    {
-      "id": "cc7b38e61f54",
-      "category": "market",
-      "source": "KS Media HK",
-      "title": "🎄 羅啟豪音樂世界搬進赤柱美利樓！籌備全程被蒙在鼓裏 自嘲做「最大懵鎮長」",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMDA2ZXFIeUZsdE5QRHc1S0NsMFFCNTdEUU9Ma3M4bFFsTjU3VDZTdUg0SjAxQVR4Q3BtUndaY21kR25tQlhkMDdVQUdNNDhyVTFURjRtbVRUM0IxbnZNMDl5b2Z0ckluUE5FY3dwTXdBTEZKLW9MLWx2SENZMVdWQ2dMeVN6RWJMWWxhNmhXZ1hRQ3RPTlZQUkFKM1lOT0pSQ2tpaVhWSVFuaUFBSGc?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-25T12:17:44+08:00"
     },
     {
       "id": "9d4e7129da1c",
@@ -269,7 +269,7 @@
       "opening_status": "OPEN",
       "vacancy": 30,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-26 00:46:02",
+      "lastupdate": "2026-12-26 01:41:02",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -293,7 +293,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-26 00:46:03",
+      "lastupdate": "2026-12-26 01:41:03",
       "website": ""
     }
   ],

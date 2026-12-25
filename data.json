@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T03:47:08+08:00",
+  "updated_at": "2026-12-26T04:43:57+08:00",
   "counts": {
     "market": 23,
     "traffic": 3,
@@ -25,11 +25,11 @@
       "pubDate": "2026-12-25T18:17:44+08:00"
     },
     {
-      "id": "0764f5812dab",
+      "id": "83ba8e2375fc",
       "category": "market",
-      "source": "Yahoo",
+      "source": "Now 新聞",
       "title": "聖誕節直擊｜利東街亮起8米高聖誕樹 赤柱市集攤檔排長龍",
-      "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNeVk1Uklfb25kdnUtN2NYRlN6N2NOLVpQR19WSFVoclNuaFdRS0FjenBMaWlCWFJJNXRQTjhHallvd2hYRXRxbC0tTE1tSVpOdVdUck1VU2xpWGllc1lRWE1LUENkQWZnbUFpUXZPSGpJYUFLQnVTcnNJV2J0WUZNU2luOTZPRHNFZ1RZc1UyQ29nMkJEOUMtQ0ZtcmFVUXl1ekloRVd1Y1BpMG1hU05qYnAtMDZvcmZYR19MOGZua1BWd0FkbGtxOWlVWWJ2cGdPNTMwZ1NpYjExS0gtcG13M2NvLXM0YXdRMm5nNzB5cW1wWkhGUzQyektOSmFPM2tFY2FVbll1eGF6c1FvdnRaRzFGNVpoYkNYaG92c3Job1c0WFhvcHlLWF9udlR5aXNoLWZGYm1PUllmZEdIbU9wSXpfVW5MdGNCRjVZRjY3a1RqX2c1Q2IwQVIzanV6YmNPRl9VaFdfWlVPdnZiblJhVndBZEROR2c?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5qQ2FidEJLX05lM0hRN3VRLW1LMFRpMmE1OWxKN0V3aUE2UjhlaWUxUUlNTmx5SXVZY3haRTBJRUN0OXYxYVdIZWxrOVI5dWtudU9rTWZCRExjV1MwclVPbFJn?oc=5",
       "summary": "",
       "pubDate": "2026-12-25T18:17:39+08:00"
     },
@@ -269,7 +269,7 @@
       "opening_status": "OPEN",
       "vacancy": 30,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-26 03:44:02",
+      "lastupdate": "2026-12-26 04:41:02",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -293,7 +293,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-26 03:44:03",
+      "lastupdate": "2026-12-26 04:41:03",
       "website": ""
     }
   ],

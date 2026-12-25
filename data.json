@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25T13:57:55+08:00",
+  "updated_at": "2026-12-25T15:12:23+08:00",
   "counts": {
-    "market": 19,
+    "market": 20,
     "traffic": 3,
     "breaking": 0
   },
@@ -23,6 +23,15 @@
       "link": "https://news.google.com/rss/articles/CBMiqARBVV95cUxPWndtek9RTm1MZk45cVNwbTdNRzhzdlYxRUtuRV9KZUEzVUlsRXJ4cFVUZTFhRU1vdVpoRUNSdThOSmlqY0ZaWElTdG1BVnNyZW03Ql9KbFZoMmE5aGR0UmhmbThuMWYzUHpkOEhtMTlidDZFNTBNRFFRc3hRSHRTTzM5MWgzNUdlOVNXT3ZTU0Z6dENJeEJjeE9lZEJwTGxtWnc3RWV0YXkyZGFfcjQ0djRWa2ptWVhpNzJDaU1vdlU1aXFNYlhsQ3hDcjBvblRkNFUyQWZBR0VKTEhhNUt4aEcxMFh3eTdocFpHZ2t4elF2cWhXOGpueE11YVBTek5HVkNlZE45RVkyWlNQRW1SZ1Y4a1MwdWx6TlI4TGt5MzlJU3dFbS1jMzhZS2daOE4zaUdDNVc4b2o3Tm5NR0d0R3QzSDJTSFdJWVEtSlRyRXhGaXZPUnlQcFg1VkhOZEtka0wwNk1DNFNTMnZHMXpPc21tVEJOaTNzbVpHZll4aW9KRHJEREF0cXhCTm5LdkM2cktfNEw5WkZiWUxITW5CcEdqNVBKX3ViV0tqSTNoOHRaQ1RlVU15eGQyU3hMelFqcGFDbTNrVkxVVVJ6OGZUQ3dmSDlMbVdaRXFPNmJZNVdYU1JsQmxtMTI1Z1hqbWFyLUFoOW42ZFpVbEhBY3RzaG1WSDFzLXZhMjhSMGt0M1RIR0pTeUNmUm8yaDRHMVR1RGVxeEFRN0U?oc=5",
       "summary": "",
       "pubDate": "2026-12-25T13:10:55+08:00"
+    },
+    {
+      "id": "cc7b38e61f54",
+      "category": "market",
+      "source": "KS Media HK",
+      "title": "🎄 羅啟豪音樂世界搬進赤柱美利樓！籌備全程被蒙在鼓裏 自嘲做「最大懵鎮長」",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMDA2ZXFIeUZsdE5QRHc1S0NsMFFCNTdEUU9Ma3M4bFFsTjU3VDZTdUg0SjAxQVR4Q3BtUndaY21kR25tQlhkMDdVQUdNNDhyVTFURjRtbVRUM0IxbnZNMDl5b2Z0ckluUE5FY3dwTXdBTEZKLW9MLWx2SENZMVdWQ2dMeVN6RWJMWWxhNmhXZ1hRQ3RPTlZQUkFKM1lOT0pSQ2tpaVhWSVFuaUFBSGc?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-25T12:17:43+08:00"
     },
     {
       "id": "9d4e7129da1c",
@@ -187,6 +196,15 @@
       "pubDate": "2026-12-17T19:24:40+08:00"
     },
     {
+      "id": "0f73cf01c464",
+      "category": "market",
+      "source": "am730",
+      "title": "赤柱聖誕市集2026｜逾100個攤檔進駐美利樓美食甜品、咖啡、文創手作及黃昏DJ音樂表演(有片)",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81aG9fOG9fRHoyZGE4dTJqX3JVdmxWdm5RQk5vUnM5aF9nZGNKdHJUeS0zeXZkZDZBRDl2SkxqbG5FVVdJU3AtUXFtMXhmZnN6dFE?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-17T16:00:00+08:00"
+    },
+    {
       "id": "c7966763d1e7",
       "category": "market",
       "source": "巴士的報",
@@ -194,15 +212,6 @@
       "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxQcHNJU29VdXFnYVBzb2FIdjhWcGFCS2FodkJCaFlpNEtNVDY2UktmV20tRGdSWW1JcDRpSS1BUzJTdUJRN01vNFRIX1MwTm95UmJNYTFkWGI4VUotLUZGZV9oVFdhYUZMMTVLeHB4aVF2N3FTSlR1MGlpMTA1YlQ0ZXlXZjhPWUE4Z0pnY2xwNWRWTGxaU1F4WXJyLTRQa1R5WGxQdl9VZFZjMHd0aXN3X1FoZlVwdUxtWmVVTHRLSVFIT09xRno0T3NZazk0dEtnMm5HdktlSmt0cTIwbTJEazM2N3JVMWhwWjU3X1hjT09iWS05bWNVdlFhbmp1aGtXc2o2NVpJNnMxNUcwcTBzd2F6eElvMTdEcmVFOFFwUFMycU5SdE1qX2dFVVZ2cWdYMGVMX05lZ3Ffbi1aaVVKeG5YMGhhSlc3enFPUkpCZ2FwVGVqVXc5ai1ZX0dzX05sNktfc1BzUmpRUQ?oc=5",
       "summary": "",
       "pubDate": "2026-12-07T16:00:00+08:00"
-    },
-    {
-      "id": "0f73cf01c464",
-      "category": "market",
-      "source": "am730",
-      "title": "赤柱聖誕市集2026｜逾100個攤檔進駐美利樓美食甜品、咖啡、文創手作及黃昏DJ音樂表演(有片)",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81aG9fOG9fRHoyZGE4dTJqX3JVdmxWdm5RQk5vUnM5aF9nZGNKdHJUeS0zeXZkZDZBRDl2SkxqbG5FVVdJU3AtUXFtMXhmZnN6dFE?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-06T13:57:35+08:00"
     }
   ],
   "parking": [
@@ -215,7 +224,7 @@
       "opening_status": "OPEN",
       "vacancy": 0,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-25 13:55:02",
+      "lastupdate": "2026-12-25 15:09:02",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -239,7 +248,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-25 13:55:03",
+      "lastupdate": "2026-12-25 15:09:03",
       "website": ""
     }
   ],

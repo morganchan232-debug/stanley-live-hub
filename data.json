@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T18:51:22+08:00",
+  "updated_at": "2026-12-25T19:45:52+08:00",
   "counts": {
     "market": 24,
     "traffic": 3,
@@ -25,11 +25,11 @@
       "pubDate": "2026-12-25T18:04:39+08:00"
     },
     {
-      "id": "497c25e2201e",
+      "id": "07b60369ea4e",
       "category": "market",
-      "source": "Now 新聞",
+      "source": "Yahoo",
       "title": "山頂及赤柱舉辦聖誕市集 有市民和檔主指節日氣氛較往年熱鬧",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Ja3l2MFNwUVRGb1dPZGhVYldXSnduNnZ6VEV0cEg0elQyT0w1elRYREF5REhGUTE1MEJxbkxvcWdibGVId2NHbEVuNm4yM1FhS3dsVmpjSHIwQV9lTmlEeVl1eUpqN3M?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMimANBVV95cUxORm1XTWprSHZVV3hGMUI5YmMyRXVwVTFRWG4wdlZ2LXJJa1dsQ2lMb3ZUdFJYLW1fWDNjejVYdnVMbUJOSjF1VVYwdHpuRnIwZ0Y1eS1GNDRkZ0tuZE9yY3d3WVNjN0ZsX0JWd3FXWUtFNGxpdGN0UVpWUnFPbFhlWkVIR3Z1QnZTNDFBcU1weXlHOHBNbm5mbnZjWnBhY2lNdDFHTjhXRE1YbVEzYzc4cFN1bFFIbDgyd1hMMjFTcHBNM1U1RGFoZTh6ZWVIVzB2WFJUY3FMbGpwYzZ5R2JmUXdiREtjT2xaY3RsaHQtZmJqUjkxUkF2WmZ3VkxNR3hxR3VVTXVha3R2Wlo0Rlc0OWJwUU8ydWQ2Y1RERFJNbjJaYld1YkNITXpsSzMzNG9GbkJuclQ5N3Y1TjRKckhGNWhuUEN6aGhsbGd2NWstSGY3dnRKYWtxSzE2MHFCOHRDVDJxWGo3UW5ZSElhS1BfRXpyUkpnOGh3SVZFeF9sUUdBSGdFMktOdzZzTTZtTjR6ZlZodmhjM04?oc=5",
       "summary": "",
       "pubDate": "2026-12-25T17:33:39+08:00"
     },
@@ -85,7 +85,7 @@
       "title": "🎄 羅啟豪音樂世界搬進赤柱美利樓！籌備全程被蒙在鼓裏 自嘲做「最大懵鎮長」",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMDA2ZXFIeUZsdE5QRHc1S0NsMFFCNTdEUU9Ma3M4bFFsTjU3VDZTdUg0SjAxQVR4Q3BtUndaY21kR25tQlhkMDdVQUdNNDhyVTFURjRtbVRUM0IxbnZNMDl5b2Z0ckluUE5FY3dwTXdBTEZKLW9MLWx2SENZMVdWQ2dMeVN6RWJMWWxhNmhXZ1hRQ3RPTlZQUkFKM1lOT0pSQ2tpaVhWSVFuaUFBSGc?oc=5",
       "summary": "",
-      "pubDate": "2026-12-25T12:17:43+08:00"
+      "pubDate": "2026-12-25T12:17:44+08:00"
     },
     {
       "id": "9d4e7129da1c",
@@ -267,9 +267,9 @@
       "lat": 22.220116196596,
       "lng": 114.20920645248,
       "opening_status": "OPEN",
-      "vacancy": 7,
+      "vacancy": 20,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-25 18:49:02",
+      "lastupdate": "2026-12-25 19:44:02",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -293,7 +293,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-25 18:49:03",
+      "lastupdate": "2026-12-25 19:44:03",
       "website": ""
     }
   ],

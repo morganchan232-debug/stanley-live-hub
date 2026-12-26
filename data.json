@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T18:40:28+08:00",
+  "updated_at": "2026-12-26T19:39:37+08:00",
   "counts": {
     "market": 24,
     "traffic": 3,
@@ -100,7 +100,7 @@
       "id": "8be9f4edba15",
       "category": "market",
       "source": "UHK 港生活",
-      "title": "赤柱聖誕市集2026｜逾百攤檔/2.5米巨型耳機拱門/羅啟豪獻唱！免費穿梭巴士往返金鐘",
+      "title": "赤柱聖誕市集2026｜2.5米高耳機拱門＋逾百攤檔！免費穿梭巴士往返金鐘",
       "link": "https://news.google.com/rss/articles/CBMioANBVV95cUxOUzBHeXF5LVd2TjdEYk8wRERLMnIxdjhzYmktYl9HVXI2eUVKNjNJTENGQW1hQXFINE8wSHpoNWN0d0JMY29PM19RdkVBOVFobUxwb2R2M2xuMmR3VUhseEl5MmxjOUI5b2hrYVl2a2tFVG1iUk9zZXJvc2ZLMXg4V2RUbmQ1QUdQbndlU3BydjBydVhITVI1a1ZILWFfOHVfUUpQbEJLdWlOQi1vcDRjSXlKcXRiNHV6ZGZ6TnN4dXFSd0lTRnFUUzdFSmVEUTBKam43ZHdSTFR4amNueVNlLW9FNW5wSjBIVVYyX2ZuV09PazE4bHJGMFU0Z1BWTkF2TmlwbWc3T0xSVkVoUzFaZS1OVHJSYVVaTkY1cmxSbE1MdVlTWEcwYmNET2FLbzdUenBLSVhjc291OXRjeXRndDBFano4VWdaTEQ0RmxHWFBtN1lVYl90TG5FdnlYa0wyNDZlUDI5ZjJiVXBnWkQ5NU5yclJyUFBiZ1ZXV2ZiWEU1Tjd0RVU4OXl4amppdmtEbkp1MngxT3B5eUxnb1VCVg?oc=5",
       "summary": "",
       "pubDate": "2026-12-24T16:00:00+08:00"
@@ -187,6 +187,15 @@
       "pubDate": "2026-12-18T16:00:00+08:00"
     },
     {
+      "id": "889c08dccd1f",
+      "category": "traffic",
+      "source": "www.hkcna.hk",
+      "title": "赤柱廣場聖誕市集特別交通安排 12月18日起實施封路及行人專用區",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qcUNERFkwNWRnOGsyLWdZTWhUNmpydVVtbDJDQUJQWlRxaFRIZjdhaDB4LVBoaHF2eHpHdDRmQ1NZcFM2QXJ0cFloQmVPb1pWczVjZjdIWXg2VUhEU283eEdNeFgySkQ0anNTMTB2NA?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-18T16:00:00+08:00"
+    },
+    {
       "id": "cfc42e6b03a6",
       "category": "market",
       "source": "香港文匯報",
@@ -212,15 +221,6 @@
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pQ3ZGbTlOMnBiRWwxcUg3RngzNE1OUkw3dkJ1UEFnelJGNWF3bWJ2Und4QWtZd0JtVjlnNVBua1RWdEJFblVsVU1FSzlaUExpSEFKblVQaV9teDhVYTZR?oc=5",
       "summary": "",
       "pubDate": "2026-12-18T11:55:46+08:00"
-    },
-    {
-      "id": "889c08dccd1f",
-      "category": "traffic",
-      "source": "www.hkcna.hk",
-      "title": "赤柱廣場聖誕市集特別交通安排 12月18日起實施封路及行人專用區",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qcUNERFkwNWRnOGsyLWdZTWhUNmpydVVtbDJDQUJQWlRxaFRIZjdhaDB4LVBoaHF2eHpHdDRmQ1NZcFM2QXJ0cFloQmVPb1pWczVjZjdIWXg2VUhEU283eEdNeFgySkQ0anNTMTB2NA?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-18T10:40:00+08:00"
     },
     {
       "id": "89f3a41e3d6d",
@@ -278,7 +278,7 @@
       "opening_status": "OPEN",
       "vacancy": 30,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-26 18:37:02",
+      "lastupdate": "2026-12-26 19:37:02",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -290,7 +290,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-26 18:37:03",
+      "lastupdate": "2026-12-26 19:37:03",
       "website": ""
     },
     {
@@ -302,7 +302,7 @@
       "opening_status": "CLOSED",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-26 18:37:03",
+      "lastupdate": "2026-12-26 19:37:03",
       "website": ""
     }
   ],

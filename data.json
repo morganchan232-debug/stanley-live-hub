@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T13:47:44+08:00",
+  "updated_at": "2026-12-26T15:00:20+08:00",
   "counts": {
     "market": 24,
     "traffic": 3,
@@ -52,11 +52,11 @@
       "pubDate": "2026-12-25T17:41:39+08:00"
     },
     {
-      "id": "07b60369ea4e",
+      "id": "ee368bd0b84b",
       "category": "market",
-      "source": "Yahoo",
+      "source": "Now 新聞",
       "title": "山頂及赤柱舉辦聖誕市集 有市民和檔主指節日氣氛較往年熱鬧",
-      "link": "https://news.google.com/rss/articles/CBMimANBVV95cUxORm1XTWprSHZVV3hGMUI5YmMyRXVwVTFRWG4wdlZ2LXJJa1dsQ2lMb3ZUdFJYLW1fWDNjejVYdnVMbUJOSjF1VVYwdHpuRnIwZ0Y1eS1GNDRkZ0tuZE9yY3d3WVNjN0ZsX0JWd3FXWUtFNGxpdGN0UVpWUnFPbFhlWkVIR3Z1QnZTNDFBcU1weXlHOHBNbm5mbnZjWnBhY2lNdDFHTjhXRE1YbVEzYzc4cFN1bFFIbDgyd1hMMjFTcHBNM1U1RGFoZTh6ZWVIVzB2WFJUY3FMbGpwYzZ5R2JmUXdiREtjT2xaY3RsaHQtZmJqUjkxUkF2WmZ3VkxNR3hxR3VVTXVha3R2Wlo0Rlc0OWJwUU8ydWQ2Y1RERFJNbjJaYld1YkNITXpsSzMzNG9GbkJuclQ5N3Y1TjRKckhGNWhuUEN6aGhsbGd2NWstSGY3dnRKYWtxSzE2MHFCOHRDVDJxWGo3UW5ZSElhS1BfRXpyUkpnOGh3SVZFeF9sUUdBSGdFMktOdzZzTTZtTjR6ZlZodmhjM04?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XX3NzVzRacE9DRjU5N2FHT1lwQUVMU0tBTmxxTW00aW9fZnNITUx0eXY3MG03UkNWTTFMX3RGZm9oN2lZRFpzNk5PcFkzaFN0WEs5REwtQmNZVEd3RjU5QVBB?oc=5",
       "summary": "",
       "pubDate": "2026-12-25T17:33:39+08:00"
     },
@@ -276,9 +276,9 @@
       "lat": 22.220116196596,
       "lng": 114.20920645248,
       "opening_status": "OPEN",
-      "vacancy": 23,
+      "vacancy": 12,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-26 13:46:03",
+      "lastupdate": "2026-12-26 14:58:03",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -290,7 +290,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-26 13:46:03",
+      "lastupdate": "2026-12-26 14:58:03",
       "website": ""
     },
     {
@@ -302,7 +302,7 @@
       "opening_status": "CLOSED",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-26 13:46:03",
+      "lastupdate": "2026-12-26 14:58:03",
       "website": ""
     }
   ],

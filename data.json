@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-26T10:01:10+08:00",
+  "updated_at": "2026-12-26T10:52:17+08:00",
   "counts": {
-    "market": 22,
+    "market": 23,
     "traffic": 3,
     "breaking": 2
   },
@@ -34,20 +34,29 @@
       "pubDate": "2026-12-25T18:17:39+08:00"
     },
     {
-      "id": "93f2ed362c28",
+      "id": "451e4c4962cd",
       "category": "market",
-      "source": "Now 新聞",
-      "title": "聖誕節｜山頂及赤柱市集人流旺 商場設20米高聖誕樹 市民讚氣氛好留港消費",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SVHdXMDE2WTdGYWJFOUM0YWVjekNEM180NlRZdzBRd0FxcXJ5cDRNWDItMGw1djBtdUVNZlBNTmp5aThvQ2dqRk5XdGZDTUJFSjRfNWgxemgwOU9xTkNEN0Zn?oc=5",
+      "source": "Yahoo",
+      "title": "聖誕節｜山頂及赤柱市集人流旺 商場20米聖誕樹吸客打卡",
+      "link": "https://news.google.com/rss/articles/CBMizgNBVV95cUxNQlFQaEdzcFAtRHRMaGFxWWVMZ1Y1NDFTWDY2ZEFJZGVWTDctOWtrZjVUb3lPSnhLNGxLWUs2bkZxTVZmUXZrMnAzQWtfSmRSZkpUZ01IWC02RGNDOGkwRmp5Z05zcUwtUk55SGhSREt3LWtOTmstYXNFdkFxeTZOTnRTaW9zMGVzaDJwdXV6WVRvRl9TRzBlSnhyM1FCclhScV96ZGNveEI1d29NdTNfeURNODBiYVppaG1uVjJXbzBjbWhwU1Q0eUhVcUlzTWhjSEdZUFFrNG1xTFNCZG9xbTZOay15SmJTUzJGMVh6blh6eC0wbFlXTjlJQUZ2aU1IZnBBVEJaNExlcGJqVzBzbmMxcWlibkczaG5QQXJsMXV2emM2QnJnRmlGdHhHeG53bFFjcWxUb2loY0FlYUNNTVJySnZHaVQwSkRaOTg3Wk1fR245SEdyNnJDVHF5S0pRbUtERnl5X2JSTHhyVmtnVUZKSVd4VDZ4SXZXQWF1b1RjSENCcFBnQndEc3Z2RWFCYzJLTTFrUDdoMU4zNWROUEFDVUNCMnFtN3lIVWRhVG1HVVd6U0k1bDYyNFp6ZEFNSFBOTWFTQTdORktsZWc?oc=5",
       "summary": "",
       "pubDate": "2026-12-25T18:04:39+08:00"
     },
     {
-      "id": "ee368bd0b84b",
+      "id": "49cf5fdd9a15",
       "category": "market",
       "source": "Now 新聞",
+      "title": "聖誕節．赤柱直擊｜市集攤檔排長龍 有檔主稱生意比去年好",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5WSThLTjBnMlNIZ0w0SDNMaldOS29wdExkWFBYLThXajkzUXQybC00MGZtNEpFOTYxUFd3TEhUNXpkOVcwYkVmTl83Yy1ueFlfbG40SE1JSU90c3hPR2tZdEZ3?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-25T17:41:39+08:00"
+    },
+    {
+      "id": "07b60369ea4e",
+      "category": "market",
+      "source": "Yahoo",
       "title": "山頂及赤柱舉辦聖誕市集 有市民和檔主指節日氣氛較往年熱鬧",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XX3NzVzRacE9DRjU5N2FHT1lwQUVMU0tBTmxxTW00aW9fZnNITUx0eXY3MG03UkNWTTFMX3RGZm9oN2lZRFpzNk5PcFkzaFN0WEs5REwtQmNZVEd3RjU5QVBB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMimANBVV95cUxORm1XTWprSHZVV3hGMUI5YmMyRXVwVTFRWG4wdlZ2LXJJa1dsQ2lMb3ZUdFJYLW1fWDNjejVYdnVMbUJOSjF1VVYwdHpuRnIwZ0Y1eS1GNDRkZ0tuZE9yY3d3WVNjN0ZsX0JWd3FXWUtFNGxpdGN0UVpWUnFPbFhlWkVIR3Z1QnZTNDFBcU1weXlHOHBNbm5mbnZjWnBhY2lNdDFHTjhXRE1YbVEzYzc4cFN1bFFIbDgyd1hMMjFTcHBNM1U1RGFoZTh6ZWVIVzB2WFJUY3FMbGpwYzZ5R2JmUXdiREtjT2xaY3RsaHQtZmJqUjkxUkF2WmZ3VkxNR3hxR3VVTXVha3R2Wlo0Rlc0OWJwUU8ydWQ2Y1RERFJNbjJaYld1YkNITXpsSzMzNG9GbkJuclQ5N3Y1TjRKckhGNWhuUEN6aGhsbGd2NWstSGY3dnRKYWtxSzE2MHFCOHRDVDJxWGo3UW5ZSElhS1BfRXpyUkpnOGh3SVZFeF9sUUdBSGdFMktOdzZzTTZtTjR6ZlZodmhjM04?oc=5",
       "summary": "",
       "pubDate": "2026-12-25T17:33:39+08:00"
     },
@@ -260,7 +269,7 @@
       "opening_status": "OPEN",
       "vacancy": 30,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-26 09:58:32",
+      "lastupdate": "2026-12-26 10:50:03",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -272,7 +281,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-26 09:59:02",
+      "lastupdate": "2026-12-26 10:50:04",
       "website": ""
     },
     {
@@ -284,7 +293,7 @@
       "opening_status": "CLOSED",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-26 09:59:03",
+      "lastupdate": "2026-12-26 10:50:04",
       "website": ""
     }
   ],

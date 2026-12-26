@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-26T11:51:22+08:00",
+  "updated_at": "2026-12-26T12:52:26+08:00",
   "counts": {
-    "market": 23,
+    "market": 24,
     "traffic": 3,
     "breaking": 2
   },
@@ -68,6 +68,15 @@
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAwbDZERzlLbDdzN3NwbTFCdm9Cb1dic3dITXdwUlF0akF4MURPdWVzbHRUck9GVGRoYVhGRmROWUF2T0pqNDlGSzJyUVEtQ1NmR25pVEhYb2F1bXJVYlZPU2JMdGRlMVBEd2tYcURzeUxYOEJjR1Fv?oc=5",
       "summary": "",
       "pubDate": "2026-12-25T17:22:11+08:00"
+    },
+    {
+      "id": "69bb38ca6f22",
+      "category": "market",
+      "source": "巴士的報",
+      "title": "南區聖誕布置登陸香港仔鴨脷洲赤柱 展示至12月31日",
+      "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQbEdQTVBUSTFpZVZMbXBraUt1QWpFdXNEemVUdXpYUENRRVp0NmJOQ3NpX1dvdDJ6bzBzSnlwSHhtZXpYREMxNFpqd0hBdTBsbGdHQTg5bkxiLW85NFV5LVpqSkdEUzJxRTZpcGRNN3BxdmVkVGFhN2cxMVgwUjZVS1R2ZW9JTXZDb29teUdWNWNHbk1UeURNMzNLRmtnZ01GOEJsZGRjRkxHQ3YwWFQzZkh0VWVEajA3a2dfU2Z1V3pjRUUxSHBZSVpucjlScUVwX2QxSVNfY3NfY0FRM0RoVURKWjZOYU9OV0VDMURFWlVNUnBUNlNVMjRnNWJNSlN4cFBKTnZ4bW5haGdidUNnR2lKWVl0Q3diRFpLV09CUGFVWXhCendpTW83bXhKWElBZTVyeGJGdzFoMjlhV2JhXzZWdlhqTTRKY0ZWM2dOaERnNkZfWFhXaUFyclpWWkJXSmNseXZhREY?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-25T16:09:18+08:00"
     },
     {
       "id": "4389499895ec",
@@ -269,7 +278,7 @@
       "opening_status": "OPEN",
       "vacancy": 30,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-26 11:49:02",
+      "lastupdate": "2026-12-26 12:50:03",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -281,7 +290,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-26 11:49:03",
+      "lastupdate": "2026-12-26 12:50:03",
       "website": ""
     },
     {
@@ -293,7 +302,7 @@
       "opening_status": "CLOSED",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-26 11:49:03",
+      "lastupdate": "2026-12-26 12:50:04",
       "website": ""
     }
   ],

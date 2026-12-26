@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T21:48:30+08:00",
+  "updated_at": "2026-12-26T22:40:58+08:00",
   "counts": {
     "market": 24,
     "traffic": 3,
@@ -278,8 +278,20 @@
       "opening_status": "OPEN",
       "vacancy": 30,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-26 21:46:02",
+      "lastupdate": "2026-12-26 22:38:32",
       "website": "https://www.linkhk.com/tc/parking/6401"
+    },
+    {
+      "id": "tdc333p1",
+      "name": "香港國際學校停車場",
+      "address": "大潭水塘道690號",
+      "lat": 22.237389504528,
+      "lng": 114.22354854059,
+      "opening_status": "CLOSED",
+      "vacancy": 0,
+      "vacancy_type": "C",
+      "lastupdate": "2026-12-06 16:37:05",
+      "website": ""
     },
     {
       "id": "tdstt48",
@@ -290,19 +302,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-26 21:46:03",
-      "website": ""
-    },
-    {
-      "id": "tdc333p1",
-      "name": "香港國際學校停車場",
-      "address": "大潭水塘道690號",
-      "lat": 22.237389504528,
-      "lng": 114.22354854059,
-      "opening_status": "CLOSED",
-      "vacancy": -1,
-      "vacancy_type": "A",
-      "lastupdate": "2026-12-26 21:46:03",
+      "lastupdate": "2026-12-26 22:39:03",
       "website": ""
     }
   ],

@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-26T22:40:58+08:00",
+  "updated_at": "2026-12-26T23:39:51+08:00",
   "counts": {
-    "market": 24,
+    "market": 23,
     "traffic": 3,
     "breaking": 2
   },
@@ -196,15 +196,6 @@
       "pubDate": "2026-12-18T16:00:00+08:00"
     },
     {
-      "id": "cfc42e6b03a6",
-      "category": "market",
-      "source": "香港文匯報",
-      "title": "赤柱聖誕巿集開鑼 逾100檔美食 + 手作攤位 免費穿梭巴士往返金鐘",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OYWl6TlY3UGR1TDBYRmlRcFMzZjBibWtUam9maUQ5eTVIaWIwY1FxVDEzS0NWRGNHVnd4anpldHE3WEFqWFctUXZ3bEZEelVzaGF3Wk4wR2k0aVNkckpieF9NTXpoeG9JbW9FbVRQdzhKbmdiWlNZ?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-18T14:00:00+08:00"
-    },
-    {
       "id": "62316db2bbba",
       "category": "market",
       "source": "GOtrip.hk",
@@ -278,7 +269,7 @@
       "opening_status": "OPEN",
       "vacancy": 30,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-26 22:38:32",
+      "lastupdate": "2026-12-26 23:37:02",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -302,7 +293,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-26 22:39:03",
+      "lastupdate": "2026-12-26 23:37:03",
       "website": ""
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T15:58:18+08:00",
+  "updated_at": "2026-12-26T16:50:50+08:00",
   "counts": {
     "market": 24,
     "traffic": 3,
@@ -276,9 +276,9 @@
       "lat": 22.220116196596,
       "lng": 114.20920645248,
       "opening_status": "OPEN",
-      "vacancy": 2,
+      "vacancy": 3,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-26 15:55:02",
+      "lastupdate": "2026-12-26 16:49:02",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -290,7 +290,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-26 15:55:03",
+      "lastupdate": "2026-12-26 16:49:03",
       "website": ""
     },
     {
@@ -302,11 +302,22 @@
       "opening_status": "CLOSED",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-26 15:55:04",
+      "lastupdate": "2026-12-26 16:49:03",
       "website": ""
     }
   ],
   "parking_error": null,
-  "traffic_incidents": [],
+  "traffic_incidents": [
+    {
+      "id": "294902",
+      "text": "赤柱一帶的道路現時非常擠塞，市民請盡量避免駕車前往赤柱。市民如需前往該區，應盡量使用公共運輸服務。",
+      "road": "赤柱",
+      "lat": 22.2201,
+      "lng": 114.2092,
+      "is_accident": false,
+      "status": "3",
+      "reference_date": "2026/12/26 下午 04:27:35"
+    }
+  ],
   "traffic_incidents_error": null
 }

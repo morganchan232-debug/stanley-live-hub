@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T15:00:20+08:00",
+  "updated_at": "2026-12-26T15:58:18+08:00",
   "counts": {
     "market": 24,
     "traffic": 3,
@@ -157,7 +157,7 @@
       "title": "TRAVEL｜赤柱廣場海濱節拍聖誕市集 首度呈獻海濱音樂聖誕盛典",
       "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxPUzA3ZFRkbG1Nbkx0WmRsbnhiT005cU93Ynh0TGxtaXRKU0hMZ2VhZlVBZlMyUFV0TnhZV0JIOWU2bVRuVHQyOGl3N0tPOWhWSUM4WjRucWZtZEpfZklGN2hmdVRyaE13V3pfeTA0NTRleGc0NUpxaGxPYmtuSTJaRkVQbG5YYzVVMC16eUFveHppbFhrRTZMN1IzNWo4dUhpR0Z1Y0F5aXRHNzZLZUtCaUdmTUJCVEt4MnZKTGRPX0JjamdwZHEweVllOUVIVmktdlRiajhfWnRNd2pRWE1vMmQza2JUTDhMTmtoU1lNWU80N2kxalM5ZV9iVGJ6NlNDeDlCNGpiWjY2clFZTTEyWkVzendZSXRQOUpCZEtpUU9vdEo5a1FGUG9jMnRNUFIxVThTeE1fWW0wTTBXX2hiQV9FOHp5eU5BX0h5Z1BJYXhFNzNVN3pRc053WjJzbXY4Q29VQmNzTWYwWk03Y0FjQU9qcDFDaFNmQzZzWkZ4T0dqWTVmUDVVOXgycXpHQ3ZJ?oc=5",
       "summary": "",
-      "pubDate": "2026-12-19T13:05:05+08:00"
+      "pubDate": "2026-12-19T13:00:00+08:00"
     },
     {
       "id": "97d4d45badbe",
@@ -276,9 +276,9 @@
       "lat": 22.220116196596,
       "lng": 114.20920645248,
       "opening_status": "OPEN",
-      "vacancy": 12,
+      "vacancy": 2,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-26 14:58:03",
+      "lastupdate": "2026-12-26 15:55:02",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -290,7 +290,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-26 14:58:03",
+      "lastupdate": "2026-12-26 15:55:03",
       "website": ""
     },
     {
@@ -302,7 +302,7 @@
       "opening_status": "CLOSED",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-26 14:58:03",
+      "lastupdate": "2026-12-26 15:55:04",
       "website": ""
     }
   ],

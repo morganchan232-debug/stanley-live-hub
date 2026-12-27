@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-28T06:42:29+08:00",
+  "updated_at": "2026-12-28T07:39:24+08:00",
   "counts": {
-    "market": 19,
+    "market": 20,
     "traffic": 2,
     "breaking": 1
   },
@@ -142,6 +142,15 @@
       "pubDate": "2026-12-18T16:00:00+08:00"
     },
     {
+      "id": "62316db2bbba",
+      "category": "market",
+      "source": "GOtrip.hk",
+      "title": "可能是香港最養眼聖誕市集 延至晚上9點 逾百攤檔雲集赤柱",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdkp4eW5hcl9iZFZJVnlaTHlBREo2YTJibExIOHVUNXlvS3pHdlVRX1RQUWcwakN6TDRQSkROQXZ2ODFKdUNIZmd1enZQWHBOblZESWV3OUQyWG13eFVJdjBnV0hJNVVaZGVsMXNzUUxsSmlqS3BLdlJzUkU0Z0JuUWcwRmhaTWFyZGM2Y0ZuRlBQeWZiWUt2bWhoQWVqQmZEQjVxNC1Cdw?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-18T12:01:07+08:00"
+    },
+    {
       "id": "ce2d1f107455",
       "category": "market",
       "source": "Viu",
@@ -215,7 +224,7 @@
       "opening_status": "OPEN",
       "vacancy": 30,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-28 06:39:02",
+      "lastupdate": "2026-12-28 07:37:02",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -239,7 +248,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-28 06:39:03",
+      "lastupdate": "2026-12-28 07:37:03",
       "website": ""
     }
   ],

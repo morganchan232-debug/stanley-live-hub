@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-27T21:50:54+08:00",
+  "updated_at": "2026-12-27T22:42:01+08:00",
   "counts": {
-    "market": 21,
+    "market": 20,
     "traffic": 3,
-    "breaking": 1
+    "breaking": 0
   },
   "items": [
     {
@@ -14,15 +14,6 @@
       "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNVElPbUhyb0lBbG1ZcElmZklDNlF4Q1ltcXF0eUxtS04wV21ha1d5YVNUQlFRWjRJZmJFN2tVTmJuMkJXZUN4UXd6cUFQbHJwc3F5dXBFVHRUa0JSNGpNRFhvbkRmQTBsT0RvRDB4dV9kM0U0N3hfdVU3ZU93a05WVl9aQXFzdHV3WE9wM1o3THYyX05nX0dzZG9KVTB2UUJIYWJjY3U0X19aa1F6bjZJdm5KbkZ4a19XaWx0bWJHWmVMZmU3Z2lQWW5yd05VWjlBYlR5U2xKNlhGR0ppTlpHV1JsNm8yc1g2eW9HMFlOeHNBaHgzN2E2VFhjMF9vN3Z5dksxaDVraHdpY3pGZmtvR2lOSDdPcGQtd0JKLUh5czFLNW5KbWVZTlR1UXBUWHFpZkJlV0RHX3hhcUx5SGtnbEJnZFBOSl9VcS1Ea3ZGTFVJcV9OWkF2U0Q5UU1FRUNKeVdqWA?oc=5",
       "summary": "",
       "pubDate": "2026-12-26T18:40:35+08:00"
-    },
-    {
-      "id": "d94167ba64ae",
-      "category": "breaking",
-      "source": "巴士的報",
-      "title": "「Ramonville羅啟豪冬日音樂小鎮」平安夜赤柱開幕 羅啟豪自嘲：我是最大懵的鎮長！",
-      "link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxQcWxhYm1CMFBibVVSdktuNU9tWVY1WnVhMy1fQzlVOUZDWnhtdUlNOW1EY3JRN0Y4dldqVGNiTDhBOGFRWFcxSzJGSzBxczNvNnpKUDkybWxNcnU0cmNqYm1EV004Wm10bWh6NHBpVEEtWWQ2akxadWd4cTFrNjdTVi05NGh6a0NUOE5JMGNxWDllOWxlU3BIc3lKa3l0ZGxhLWFyX0E2dUhYMk04WUhFaDQtQlIya05EdTFEeUJGa0ppNlh2a19OeWNFQ3VkelAyZEw3V3JoQURKN1FQS0pMeFM1T1lEdWcwN2VROC1KNTN2Z2s5Mms0N3FJdmlhMDU2UjdBS29FSTRfbXdrZEEwLWdlaEhUQk5FY1lqcWlBMk80aGFqRDBFcVh5MHhLOWg0Zk5zaktHeFE0cnY5RUMxY3RQRjNDdGFCekp3Wm1RUjJXMlpnU2RZdDZ2MTJSOFltZjFYZkVEZUxHeklrTW11bw?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-25T22:00:27+08:00"
     },
     {
       "id": "83ba8e2375fc",
@@ -41,15 +32,6 @@
       "link": "https://news.google.com/rss/articles/CBMizgNBVV95cUxNQlFQaEdzcFAtRHRMaGFxWWVMZ1Y1NDFTWDY2ZEFJZGVWTDctOWtrZjVUb3lPSnhLNGxLWUs2bkZxTVZmUXZrMnAzQWtfSmRSZkpUZ01IWC02RGNDOGkwRmp5Z05zcUwtUk55SGhSREt3LWtOTmstYXNFdkFxeTZOTnRTaW9zMGVzaDJwdXV6WVRvRl9TRzBlSnhyM1FCclhScV96ZGNveEI1d29NdTNfeURNODBiYVppaG1uVjJXbzBjbWhwU1Q0eUhVcUlzTWhjSEdZUFFrNG1xTFNCZG9xbTZOay15SmJTUzJGMVh6blh6eC0wbFlXTjlJQUZ2aU1IZnBBVEJaNExlcGJqVzBzbmMxcWlibkczaG5QQXJsMXV2emM2QnJnRmlGdHhHeG53bFFjcWxUb2loY0FlYUNNTVJySnZHaVQwSkRaOTg3Wk1fR245SEdyNnJDVHF5S0pRbUtERnl5X2JSTHhyVmtnVUZKSVd4VDZ4SXZXQWF1b1RjSENCcFBnQndEc3Z2RWFCYzJLTTFrUDdoMU4zNWROUEFDVUNCMnFtN3lIVWRhVG1HVVd6U0k1bDYyNFp6ZEFNSFBOTWFTQTdORktsZWc?oc=5",
       "summary": "",
       "pubDate": "2026-12-25T18:04:39+08:00"
-    },
-    {
-      "id": "49cf5fdd9a15",
-      "category": "market",
-      "source": "Now 新聞",
-      "title": "聖誕節．赤柱直擊｜市集攤檔排長龍 有檔主稱生意比去年好",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5WSThLTjBnMlNIZ0w0SDNMaldOS29wdExkWFBYLThXajkzUXQybC00MGZtNEpFOTYxUFd3TEhUNXpkOVcwYkVmTl83Yy1ueFlfbG40SE1JSU90c3hPR2tZdEZ3?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-25T17:41:39+08:00"
     },
     {
       "id": "384dbab995bc",
@@ -103,7 +85,7 @@
       "title": "聖誕節｜赤柱聖誕市集首開鑼 市民帶愛犬感受節日氣氛 商戶稱受天氣影響生意較淡靜",
       "link": "https://news.google.com/rss/articles/CBMiiARBVV95cUxOZGU4RTBFWW9OdGhuVF9uQVF2bVBkZktfU0JTVnkwRXFId3llSkRRS3RJLVllemM1RmJWY3FvNFJkTTJ6X280YjExQW5PMFcxY0dLMUNEVzRpcUp2TXNNVm5oLWZYRjBvOEd4ZTdqUEh6SGNiWXA1QVdxMkpJejNBc0dzOFhHeE5IR0NfeGZKTXdDVTRIX0d2U0c0empCWXNPNF9WWndON2Q3TWdyTUhFMWRsTExZYWlaLXRTWWtmMEpyZTZsaDhNd1pWQXlUS0J0TWJxTzJqMEpLek03bWhDY3ZESVpHcU5TaEt1WXRZMnQxczR6UDVyeFVLUFg2U2xsdi1xanhJT3dEalp2X0hOSXpvcmVwd25rWmRpei1oZngxUVJiWGhlUk9VU0dOMzBBZEZjVVhsR3RuUjdTZ2dVOWs0aHNMZWlyZVBVZkhUQUZaT1VvU1pSQWwzQmZoUnY5OWRMLWVpWmdCRkl6MDQ5NHVDNkl0cHpEUWp2cmxjYVRkb1huUDdNbkNPU1p1VHJudXEyN3NZaUhJMW84TWd3UXNrdGtKaThPUWtMY3N4eGI4Xy1fNmNzN1VBQ1FkdHJEWFRYVUo3cFVNbll6U0s2V1VGWmVnOWZyR3ZBS2NSb1dvSWFoUjNKSkVSMkJIMGVMMUVzYjNPc2JYa3V1NkNiY09OOGdLVUlQ?oc=5",
       "summary": "",
-      "pubDate": "2026-12-19T19:49:33+08:00"
+      "pubDate": "2026-12-19T16:00:00+08:00"
     },
     {
       "id": "4fbe8037e9ab",
@@ -242,8 +224,20 @@
       "opening_status": "OPEN",
       "vacancy": 30,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-27 21:48:02",
+      "lastupdate": "2026-12-27 22:40:03",
       "website": "https://www.linkhk.com/tc/parking/6401"
+    },
+    {
+      "id": "tdc333p1",
+      "name": "香港國際學校停車場",
+      "address": "大潭水塘道690號",
+      "lat": 22.237389504528,
+      "lng": 114.22354854059,
+      "opening_status": "CLOSED",
+      "vacancy": 0,
+      "vacancy_type": "C",
+      "lastupdate": "2026-12-06 16:37:05",
+      "website": ""
     },
     {
       "id": "tdstt48",
@@ -254,19 +248,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-27 21:48:03",
-      "website": ""
-    },
-    {
-      "id": "tdc333p1",
-      "name": "香港國際學校停車場",
-      "address": "大潭水塘道690號",
-      "lat": 22.237389504528,
-      "lng": 114.22354854059,
-      "opening_status": "CLOSED",
-      "vacancy": -1,
-      "vacancy_type": "A",
-      "lastupdate": "2026-12-27 21:48:04",
+      "lastupdate": "2026-12-27 22:40:03",
       "website": ""
     }
   ],

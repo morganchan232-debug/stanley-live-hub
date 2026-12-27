@@ -1,11 +1,20 @@
 {
-  "updated_at": "2026-12-27T10:00:16+08:00",
+  "updated_at": "2026-12-27T10:54:35+08:00",
   "counts": {
-    "market": 23,
+    "market": 24,
     "traffic": 3,
     "breaking": 2
   },
   "items": [
+    {
+      "id": "c4f7aefa1b82",
+      "category": "market",
+      "source": "U Lifestyle",
+      "title": "赤柱聖誕鹿肉大餐🎄✨",
+      "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNVElPbUhyb0lBbG1ZcElmZklDNlF4Q1ltcXF0eUxtS04wV21ha1d5YVNUQlFRWjRJZmJFN2tVTmJuMkJXZUN4UXd6cUFQbHJwc3F5dXBFVHRUa0JSNGpNRFhvbkRmQTBsT0RvRDB4dV9kM0U0N3hfdVU3ZU93a05WVl9aQXFzdHV3WE9wM1o3THYyX05nX0dzZG9KVTB2UUJIYWJjY3U0X19aa1F6bjZJdm5KbkZ4a19XaWx0bWJHWmVMZmU3Z2lQWW5yd05VWjlBYlR5U2xKNlhGR0ppTlpHV1JsNm8yc1g2eW9HMFlOeHNBaHgzN2E2VFhjMF9vN3Z5dksxaDVraHdpY3pGZmtvR2lOSDdPcGQtd0JKLUh5czFLNW5KbWVZTlR1UXBUWHFpZkJlV0RHX3hhcUx5SGtnbEJnZFBOSl9VcS1Ea3ZGTFVJcV9OWkF2U0Q5UU1FRUNKeVdqWA?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-26T18:40:35+08:00"
+    },
     {
       "id": "d94167ba64ae",
       "category": "breaking",
@@ -269,7 +278,7 @@
       "opening_status": "OPEN",
       "vacancy": 30,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-27 09:57:32",
+      "lastupdate": "2026-12-27 10:52:02",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -281,7 +290,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-27 09:58:03",
+      "lastupdate": "2026-12-27 10:52:03",
       "website": ""
     },
     {
@@ -293,7 +302,7 @@
       "opening_status": "CLOSED",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-27 09:58:03",
+      "lastupdate": "2026-12-27 10:52:03",
       "website": ""
     }
   ],

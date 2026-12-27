@@ -1,11 +1,20 @@
 {
-  "updated_at": "2026-12-27T20:55:29+08:00",
+  "updated_at": "2026-12-27T21:50:54+08:00",
   "counts": {
-    "market": 19,
+    "market": 21,
     "traffic": 3,
     "breaking": 1
   },
   "items": [
+    {
+      "id": "c4f7aefa1b82",
+      "category": "market",
+      "source": "U Lifestyle",
+      "title": "赤柱聖誕鹿肉大餐🎄✨",
+      "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNVElPbUhyb0lBbG1ZcElmZklDNlF4Q1ltcXF0eUxtS04wV21ha1d5YVNUQlFRWjRJZmJFN2tVTmJuMkJXZUN4UXd6cUFQbHJwc3F5dXBFVHRUa0JSNGpNRFhvbkRmQTBsT0RvRDB4dV9kM0U0N3hfdVU3ZU93a05WVl9aQXFzdHV3WE9wM1o3THYyX05nX0dzZG9KVTB2UUJIYWJjY3U0X19aa1F6bjZJdm5KbkZ4a19XaWx0bWJHWmVMZmU3Z2lQWW5yd05VWjlBYlR5U2xKNlhGR0ppTlpHV1JsNm8yc1g2eW9HMFlOeHNBaHgzN2E2VFhjMF9vN3Z5dksxaDVraHdpY3pGZmtvR2lOSDdPcGQtd0JKLUh5czFLNW5KbWVZTlR1UXBUWHFpZkJlV0RHX3hhcUx5SGtnbEJnZFBOSl9VcS1Ea3ZGTFVJcV9OWkF2U0Q5UU1FRUNKeVdqWA?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-26T18:40:35+08:00"
+    },
     {
       "id": "d94167ba64ae",
       "category": "breaking",
@@ -50,6 +59,15 @@
       "link": "https://news.google.com/rss/articles/CBMiqARBVV95cUxPWndtek9RTm1MZk45cVNwbTdNRzhzdlYxRUtuRV9KZUEzVUlsRXJ4cFVUZTFhRU1vdVpoRUNSdThOSmlqY0ZaWElTdG1BVnNyZW03Ql9KbFZoMmE5aGR0UmhmbThuMWYzUHpkOEhtMTlidDZFNTBNRFFRc3hRSHRTTzM5MWgzNUdlOVNXT3ZTU0Z6dENJeEJjeE9lZEJwTGxtWnc3RWV0YXkyZGFfcjQ0djRWa2ptWVhpNzJDaU1vdlU1aXFNYlhsQ3hDcjBvblRkNFUyQWZBR0VKTEhhNUt4aEcxMFh3eTdocFpHZ2t4elF2cWhXOGpueE11YVBTek5HVkNlZE45RVkyWlNQRW1SZ1Y4a1MwdWx6TlI4TGt5MzlJU3dFbS1jMzhZS2daOE4zaUdDNVc4b2o3Tm5NR0d0R3QzSDJTSFdJWVEtSlRyRXhGaXZPUnlQcFg1VkhOZEtka0wwNk1DNFNTMnZHMXpPc21tVEJOaTNzbVpHZll4aW9KRHJEREF0cXhCTm5LdkM2cktfNEw5WkZiWUxITW5CcEdqNVBKX3ViV0tqSTNoOHRaQ1RlVU15eGQyU3hMelFqcGFDbTNrVkxVVVJ6OGZUQ3dmSDlMbVdaRXFPNmJZNVdYU1JsQmxtMTI1Z1hqbWFyLUFoOW42ZFpVbEhBY3RzaG1WSDFzLXZhMjhSMGt0M1RIR0pTeUNmUm8yaDRHMVR1RGVxeEFRN0U?oc=5",
       "summary": "",
       "pubDate": "2026-12-25T13:57:31+08:00"
+    },
+    {
+      "id": "8be9f4edba15",
+      "category": "market",
+      "source": "UHK 港生活",
+      "title": "赤柱聖誕市集2026｜2.5米高耳機拱門＋逾百攤檔！免費穿梭巴士往返金鐘",
+      "link": "https://news.google.com/rss/articles/CBMioANBVV95cUxOUzBHeXF5LVd2TjdEYk8wRERLMnIxdjhzYmktYl9HVXI2eUVKNjNJTENGQW1hQXFINE8wSHpoNWN0d0JMY29PM19RdkVBOVFobUxwb2R2M2xuMmR3VUhseEl5MmxjOUI5b2hrYVl2a2tFVG1iUk9zZXJvc2ZLMXg4V2RUbmQ1QUdQbndlU3BydjBydVhITVI1a1ZILWFfOHVfUUpQbEJLdWlOQi1vcDRjSXlKcXRiNHV6ZGZ6TnN4dXFSd0lTRnFUUzdFSmVEUTBKam43ZHdSTFR4amNueVNlLW9FNW5wSjBIVVYyX2ZuV09PazE4bHJGMFU0Z1BWTkF2TmlwbWc3T0xSVkVoUzFaZS1OVHJSYVVaTkY1cmxSbE1MdVlTWEcwYmNET2FLbzdUenBLSVhjc291OXRjeXRndDBFano4VWdaTEQ0RmxHWFBtN1lVYl90TG5FdnlYa0wyNDZlUDI5ZjJiVXBnWkQ5NU5yclJyUFBiZ1ZXV2ZiWEU1Tjd0RVU4OXl4amppdmtEbkp1MngxT3B5eUxnb1VCVg?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-24T16:00:00+08:00"
     },
     {
       "id": "9d4e7129da1c",
@@ -224,7 +242,7 @@
       "opening_status": "OPEN",
       "vacancy": 30,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-27 20:53:02",
+      "lastupdate": "2026-12-27 21:48:02",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -236,7 +254,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-27 20:53:03",
+      "lastupdate": "2026-12-27 21:48:03",
       "website": ""
     },
     {
@@ -248,7 +266,7 @@
       "opening_status": "CLOSED",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-27 20:53:03",
+      "lastupdate": "2026-12-27 21:48:04",
       "website": ""
     }
   ],

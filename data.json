@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-27T19:45:21+08:00",
+  "updated_at": "2026-12-27T20:55:29+08:00",
   "counts": {
-    "market": 20,
-    "traffic": 2,
+    "market": 19,
+    "traffic": 3,
     "breaking": 1
   },
   "items": [
@@ -52,15 +52,6 @@
       "pubDate": "2026-12-25T13:57:31+08:00"
     },
     {
-      "id": "8be9f4edba15",
-      "category": "market",
-      "source": "UHK 港生活",
-      "title": "赤柱聖誕市集2026｜2.5米高耳機拱門＋逾百攤檔！免費穿梭巴士往返金鐘",
-      "link": "https://news.google.com/rss/articles/CBMioANBVV95cUxOUzBHeXF5LVd2TjdEYk8wRERLMnIxdjhzYmktYl9HVXI2eUVKNjNJTENGQW1hQXFINE8wSHpoNWN0d0JMY29PM19RdkVBOVFobUxwb2R2M2xuMmR3VUhseEl5MmxjOUI5b2hrYVl2a2tFVG1iUk9zZXJvc2ZLMXg4V2RUbmQ1QUdQbndlU3BydjBydVhITVI1a1ZILWFfOHVfUUpQbEJLdWlOQi1vcDRjSXlKcXRiNHV6ZGZ6TnN4dXFSd0lTRnFUUzdFSmVEUTBKam43ZHdSTFR4amNueVNlLW9FNW5wSjBIVVYyX2ZuV09PazE4bHJGMFU0Z1BWTkF2TmlwbWc3T0xSVkVoUzFaZS1OVHJSYVVaTkY1cmxSbE1MdVlTWEcwYmNET2FLbzdUenBLSVhjc291OXRjeXRndDBFano4VWdaTEQ0RmxHWFBtN1lVYl90TG5FdnlYa0wyNDZlUDI5ZjJiVXBnWkQ5NU5yclJyUFBiZ1ZXV2ZiWEU1Tjd0RVU4OXl4amppdmtEbkp1MngxT3B5eUxnb1VCVg?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-24T16:00:00+08:00"
-    },
-    {
       "id": "9d4e7129da1c",
       "category": "market",
       "source": "etnet 經濟通",
@@ -95,6 +86,15 @@
       "link": "https://news.google.com/rss/articles/CBMiiARBVV95cUxOZGU4RTBFWW9OdGhuVF9uQVF2bVBkZktfU0JTVnkwRXFId3llSkRRS3RJLVllemM1RmJWY3FvNFJkTTJ6X280YjExQW5PMFcxY0dLMUNEVzRpcUp2TXNNVm5oLWZYRjBvOEd4ZTdqUEh6SGNiWXA1QVdxMkpJejNBc0dzOFhHeE5IR0NfeGZKTXdDVTRIX0d2U0c0empCWXNPNF9WWndON2Q3TWdyTUhFMWRsTExZYWlaLXRTWWtmMEpyZTZsaDhNd1pWQXlUS0J0TWJxTzJqMEpLek03bWhDY3ZESVpHcU5TaEt1WXRZMnQxczR6UDVyeFVLUFg2U2xsdi1xanhJT3dEalp2X0hOSXpvcmVwd25rWmRpei1oZngxUVJiWGhlUk9VU0dOMzBBZEZjVVhsR3RuUjdTZ2dVOWs0aHNMZWlyZVBVZkhUQUZaT1VvU1pSQWwzQmZoUnY5OWRMLWVpWmdCRkl6MDQ5NHVDNkl0cHpEUWp2cmxjYVRkb1huUDdNbkNPU1p1VHJudXEyN3NZaUhJMW84TWd3UXNrdGtKaThPUWtMY3N4eGI4Xy1fNmNzN1VBQ1FkdHJEWFRYVUo3cFVNbll6U0s2V1VGWmVnOWZyR3ZBS2NSb1dvSWFoUjNKSkVSMkJIMGVMMUVzYjNPc2JYa3V1NkNiY09OOGdLVUlQ?oc=5",
       "summary": "",
       "pubDate": "2026-12-19T19:49:33+08:00"
+    },
+    {
+      "id": "4fbe8037e9ab",
+      "category": "traffic",
+      "source": "metrohk.com.hk",
+      "title": "赤柱廣場聖誕市集交通安排出爐",
+      "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQYzNRSjBZbWlZd1FENF9DSEZ6YlNRT295SU1kaVAtaEp1QnBqby1xRTlQMmt3WDBzRGlBaHEtdEEwdnRkZVdIeVpuTVVNUkRVbklTYk1iZVdJMWJieDZyaUhuLUpZcUFpc0pfeTdiQlVtZU9aQm9FRkQ2VmItSXVobUVmUjdpQVFBUnZ4WlJoUGE2M0RGWW5rVlFSRUE3U3BzMkZjaktOcXhiSjJkTmEwUDdQOXdFZjhSeFY5MnhwZHFqNDNyZTFFU01uam0tNWRJWG5NbW0xT09BVk9Ua3JwOTB6ZDlvM3liX2dnREJZS1E5ZWxqN3lwbm14dWY1OTJFMTR5WXFnNVBWR3dfems1WEFtTDZlRW9QS0VEQXZn?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-19T16:00:00+08:00"
     },
     {
       "id": "f92fc8cd67b4",
@@ -224,7 +224,7 @@
       "opening_status": "OPEN",
       "vacancy": 30,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-27 19:43:02",
+      "lastupdate": "2026-12-27 20:53:02",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -236,7 +236,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-27 19:43:03",
+      "lastupdate": "2026-12-27 20:53:03",
       "website": ""
     },
     {
@@ -248,7 +248,7 @@
       "opening_status": "CLOSED",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-27 19:43:04",
+      "lastupdate": "2026-12-27 20:53:03",
       "website": ""
     }
   ],

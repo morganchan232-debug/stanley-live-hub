@@ -1,11 +1,29 @@
 {
-  "updated_at": "2026-12-28T03:43:27+08:00",
+  "updated_at": "2026-12-28T04:42:17+08:00",
   "counts": {
-    "market": 20,
-    "traffic": 3,
-    "breaking": 0
+    "market": 19,
+    "traffic": 2,
+    "breaking": 1
   },
   "items": [
+    {
+      "id": "6e8fe506d4fa",
+      "category": "breaking",
+      "source": "東方日報",
+      "title": "吉舖廣現食環轄下街市 赤柱海濱小賣亭全空置",
+      "link": "https://news.google.com/rss/articles/CBMilgNBVV95cUxOYXRtNC1YcDJyQWZJS1FGWGRYQ2FEbEdQT1JZV3ZfYTFOYmRyMllOV0Fidkd3MHJWNS1wZHM5YkphQjBxMkwySV9wRk9qZEItXzA1QkEwSnBYVTJ5SS1xS1Y2NGhUaFJ6VWxJN1pidGhOMUctVUlqM0dMakpTTVFSUDFrWEtMc3RDbjlycjdvWWpIMGdzUlhVWGwzS0Iwa1UwMjRid2xUSzJwWEZRSkNBZVIxTkRoLW9sa1RQRjNPV1lsM19xcFhYTS10NThHNHZvdklmMjFlaktnQjRURXg4VmRkRmcyQ2YycmVtZXZtOHRNUGRnV1hZb3RpT25ZN2N6TFBzbGxDNkE0d1pwUkpMd1J4eWVUSV95Y1J4akxVTUhqZ1A2emVlcTVzUS1xUjZGSHlHb0dkLXkwMi14dDl0LVFaamVqQ3k4ZWMxSC15UEJSVDRxajROazhXcXYyN2o3aUxxS3BfNnFrSHVBVHppT2FaYV9tTkdBV05BSC1rMERIbVJZeHVNbVc0YkpCVmxwYXk5TlZ3?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-28T03:51:50+08:00"
+    },
+    {
+      "id": "384dbab995bc",
+      "category": "market",
+      "source": "U Food",
+      "title": "赤柱廣場海濱節拍聖誕市集開鑼記者直擊逾100檔必食米芝蓮／雪米糍Gelato／Mulled Wine（附免費穿梭巴士班次）",
+      "link": "https://news.google.com/rss/articles/CBMiqARBVV95cUxPWndtek9RTm1MZk45cVNwbTdNRzhzdlYxRUtuRV9KZUEzVUlsRXJ4cFVUZTFhRU1vdVpoRUNSdThOSmlqY0ZaWElTdG1BVnNyZW03Ql9KbFZoMmE5aGR0UmhmbThuMWYzUHpkOEhtMTlidDZFNTBNRFFRc3hRSHRTTzM5MWgzNUdlOVNXT3ZTU0Z6dENJeEJjeE9lZEJwTGxtWnc3RWV0YXkyZGFfcjQ0djRWa2ptWVhpNzJDaU1vdlU1aXFNYlhsQ3hDcjBvblRkNFUyQWZBR0VKTEhhNUt4aEcxMFh3eTdocFpHZ2t4elF2cWhXOGpueE11YVBTek5HVkNlZE45RVkyWlNQRW1SZ1Y4a1MwdWx6TlI4TGt5MzlJU3dFbS1jMzhZS2daOE4zaUdDNVc4b2o3Tm5NR0d0R3QzSDJTSFdJWVEtSlRyRXhGaXZPUnlQcFg1VkhOZEtka0wwNk1DNFNTMnZHMXpPc21tVEJOaTNzbVpHZll4aW9KRHJEREF0cXhCTm5LdkM2cktfNEw5WkZiWUxITW5CcEdqNVBKX3ViV0tqSTNoOHRaQ1RlVU15eGQyU3hMelFqcGFDbTNrVkxVVVJ6OGZUQ3dmSDlMbVdaRXFPNmJZNVdYU1JsQmxtMTI1Z1hqbWFyLUFoOW42ZFpVbEhBY3RzaG1WSDFzLXZhMjhSMGt0M1RIR0pTeUNmUm8yaDRHMVR1RGVxeEFRN0U?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-27T13:50:35+08:00"
+    },
     {
       "id": "c4f7aefa1b82",
       "category": "market",
@@ -32,15 +50,6 @@
       "link": "https://news.google.com/rss/articles/CBMizgNBVV95cUxNQlFQaEdzcFAtRHRMaGFxWWVMZ1Y1NDFTWDY2ZEFJZGVWTDctOWtrZjVUb3lPSnhLNGxLWUs2bkZxTVZmUXZrMnAzQWtfSmRSZkpUZ01IWC02RGNDOGkwRmp5Z05zcUwtUk55SGhSREt3LWtOTmstYXNFdkFxeTZOTnRTaW9zMGVzaDJwdXV6WVRvRl9TRzBlSnhyM1FCclhScV96ZGNveEI1d29NdTNfeURNODBiYVppaG1uVjJXbzBjbWhwU1Q0eUhVcUlzTWhjSEdZUFFrNG1xTFNCZG9xbTZOay15SmJTUzJGMVh6blh6eC0wbFlXTjlJQUZ2aU1IZnBBVEJaNExlcGJqVzBzbmMxcWlibkczaG5QQXJsMXV2emM2QnJnRmlGdHhHeG53bFFjcWxUb2loY0FlYUNNTVJySnZHaVQwSkRaOTg3Wk1fR245SEdyNnJDVHF5S0pRbUtERnl5X2JSTHhyVmtnVUZKSVd4VDZ4SXZXQWF1b1RjSENCcFBnQndEc3Z2RWFCYzJLTTFrUDdoMU4zNWROUEFDVUNCMnFtN3lIVWRhVG1HVVd6U0k1bDYyNFp6ZEFNSFBOTWFTQTdORktsZWc?oc=5",
       "summary": "",
       "pubDate": "2026-12-25T18:04:39+08:00"
-    },
-    {
-      "id": "384dbab995bc",
-      "category": "market",
-      "source": "U Food",
-      "title": "赤柱廣場海濱節拍聖誕市集開鑼記者直擊逾100檔必食米芝蓮／雪米糍Gelato／Mulled Wine（附免費穿梭巴士班次）",
-      "link": "https://news.google.com/rss/articles/CBMiqARBVV95cUxPWndtek9RTm1MZk45cVNwbTdNRzhzdlYxRUtuRV9KZUEzVUlsRXJ4cFVUZTFhRU1vdVpoRUNSdThOSmlqY0ZaWElTdG1BVnNyZW03Ql9KbFZoMmE5aGR0UmhmbThuMWYzUHpkOEhtMTlidDZFNTBNRFFRc3hRSHRTTzM5MWgzNUdlOVNXT3ZTU0Z6dENJeEJjeE9lZEJwTGxtWnc3RWV0YXkyZGFfcjQ0djRWa2ptWVhpNzJDaU1vdlU1aXFNYlhsQ3hDcjBvblRkNFUyQWZBR0VKTEhhNUt4aEcxMFh3eTdocFpHZ2t4elF2cWhXOGpueE11YVBTek5HVkNlZE45RVkyWlNQRW1SZ1Y4a1MwdWx6TlI4TGt5MzlJU3dFbS1jMzhZS2daOE4zaUdDNVc4b2o3Tm5NR0d0R3QzSDJTSFdJWVEtSlRyRXhGaXZPUnlQcFg1VkhOZEtka0wwNk1DNFNTMnZHMXpPc21tVEJOaTNzbVpHZll4aW9KRHJEREF0cXhCTm5LdkM2cktfNEw5WkZiWUxITW5CcEdqNVBKX3ViV0tqSTNoOHRaQ1RlVU15eGQyU3hMelFqcGFDbTNrVkxVVVJ6OGZUQ3dmSDlMbVdaRXFPNmJZNVdYU1JsQmxtMTI1Z1hqbWFyLUFoOW42ZFpVbEhBY3RzaG1WSDFzLXZhMjhSMGt0M1RIR0pTeUNmUm8yaDRHMVR1RGVxeEFRN0U?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-25T13:57:31+08:00"
     },
     {
       "id": "8be9f4edba15",
@@ -88,15 +97,6 @@
       "pubDate": "2026-12-19T16:00:00+08:00"
     },
     {
-      "id": "4fbe8037e9ab",
-      "category": "traffic",
-      "source": "metrohk.com.hk",
-      "title": "赤柱廣場聖誕市集交通安排出爐",
-      "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQYzNRSjBZbWlZd1FENF9DSEZ6YlNRT295SU1kaVAtaEp1QnBqby1xRTlQMmt3WDBzRGlBaHEtdEEwdnRkZVdIeVpuTVVNUkRVbklTYk1iZVdJMWJieDZyaUhuLUpZcUFpc0pfeTdiQlVtZU9aQm9FRkQ2VmItSXVobUVmUjdpQVFBUnZ4WlJoUGE2M0RGWW5rVlFSRUE3U3BzMkZjaktOcXhiSjJkTmEwUDdQOXdFZjhSeFY5MnhwZHFqNDNyZTFFU01uam0tNWRJWG5NbW0xT09BVk9Ua3JwOTB6ZDlvM3liX2dnREJZS1E5ZWxqN3lwbm14dWY1OTJFMTR5WXFnNVBWR3dfems1WEFtTDZlRW9QS0VEQXZn?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-19T16:00:00+08:00"
-    },
-    {
       "id": "f92fc8cd67b4",
       "category": "market",
       "source": "香港經濟日報HKET",
@@ -140,15 +140,6 @@
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qcUNERFkwNWRnOGsyLWdZTWhUNmpydVVtbDJDQUJQWlRxaFRIZjdhaDB4LVBoaHF2eHpHdDRmQ1NZcFM2QXJ0cFloQmVPb1pWczVjZjdIWXg2VUhEU283eEdNeFgySkQ0anNTMTB2NA?oc=5",
       "summary": "",
       "pubDate": "2026-12-18T16:00:00+08:00"
-    },
-    {
-      "id": "62316db2bbba",
-      "category": "market",
-      "source": "GOtrip.hk",
-      "title": "可能是香港最養眼聖誕市集 延至晚上9點 逾百攤檔雲集赤柱",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdkp4eW5hcl9iZFZJVnlaTHlBREo2YTJibExIOHVUNXlvS3pHdlVRX1RQUWcwakN6TDRQSkROQXZ2ODFKdUNIZmd1enZQWHBOblZESWV3OUQyWG13eFVJdjBnV0hJNVVaZGVsMXNzUUxsSmlqS3BLdlJzUkU0Z0JuUWcwRmhaTWFyZGM2Y0ZuRlBQeWZiWUt2bWhoQWVqQmZEQjVxNC1Cdw?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-18T12:01:07+08:00"
     },
     {
       "id": "ce2d1f107455",
@@ -224,7 +215,7 @@
       "opening_status": "OPEN",
       "vacancy": 30,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-28 03:41:02",
+      "lastupdate": "2026-12-28 04:40:03",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -248,7 +239,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-28 03:41:03",
+      "lastupdate": "2026-12-28 04:40:04",
       "website": ""
     }
   ],

@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-27T23:40:24+08:00",
+  "updated_at": "2026-12-28T00:43:34+08:00",
   "counts": {
-    "market": 20,
+    "market": 19,
     "traffic": 3,
     "breaking": 0
   },
@@ -142,15 +142,6 @@
       "pubDate": "2026-12-18T16:00:00+08:00"
     },
     {
-      "id": "62316db2bbba",
-      "category": "market",
-      "source": "GOtrip.hk",
-      "title": "可能是香港最養眼聖誕市集 延至晚上9點 逾百攤檔雲集赤柱",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdkp4eW5hcl9iZFZJVnlaTHlBREo2YTJibExIOHVUNXlvS3pHdlVRX1RQUWcwakN6TDRQSkROQXZ2ODFKdUNIZmd1enZQWHBOblZESWV3OUQyWG13eFVJdjBnV0hJNVVaZGVsMXNzUUxsSmlqS3BLdlJzUkU0Z0JuUWcwRmhaTWFyZGM2Y0ZuRlBQeWZiWUt2bWhoQWVqQmZEQjVxNC1Cdw?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-18T12:01:07+08:00"
-    },
-    {
       "id": "ce2d1f107455",
       "category": "market",
       "source": "Viu",
@@ -178,15 +169,6 @@
       "pubDate": "2026-12-17T19:37:23+08:00"
     },
     {
-      "id": "f85a4f19de22",
-      "category": "market",
-      "source": "on.cc東網",
-      "title": "赤柱廣場辦「海濱節拍聖誕市集2026」 首呈獻音樂聖誕盛典",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdlJaR2g3YlNEbk4tRWtiVnEzUmJUSzQxcjBOWk9PQWJOYkJMU3hNWVFLT0JQc04yenlpa2Qwd29UR25tWGpXSUQwX3hHdGYxZ3laNVd1YVl4d0RGRTVWdUhKT01fWnF4X1N0N08yaWN3ZktlS0lfd3pSTk5nOEZadFRBVmh0SGprVndiQjRmbw?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-17T19:24:40+08:00"
-    },
-    {
       "id": "0f73cf01c464",
       "category": "market",
       "source": "am730",
@@ -201,6 +183,15 @@
       "source": "U Lifestyle",
       "title": "赤柱聖誕市集攻略🎄交通話你知| U Community 社群平台",
       "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPQjJRalFZM3ZZMnJxZVNzZm50TlZUQ1JiQzhXNE45UmpuMDhBb3QyMnFjRlpON0pNejdyUEtVNnQ0UWp2VV9PZFk3emhKb2dfbmFBdGpRYUJGcEVoMGJNdUxyUkNJOElJcW5MbTB0R1NnR2dwQU9iV3V3Mm85T205emFpT0hfbllPU01yb0VXSlZXRGh1a29TeUlBWDNleFR5eUJXUDZiQUpXRlhBYkV6RmhibkhVb29rUE5FVVROSWp0YVNIXzN6VHVqUG9PLUJBSHVVc2IyQWlfaVZoTTZYR0VQa2VBOHdmbGQtdk5US1RLcGxGdkt3U1hyTUtubWg5bVYxSGxERGRYS3dUVFpvTzB2UDI2WGhOYV9vOHczNkhVYXJ4NmdrdlpYcFhGZlAwQ0oyTGhBY0JNcHY1STE3WTA3LVFYOHFkeWdKaWdxdjlaMzlLN3ow?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-17T16:00:00+08:00"
+    },
+    {
+      "id": "f85a4f19de22",
+      "category": "market",
+      "source": "on.cc東網",
+      "title": "赤柱廣場辦「海濱節拍聖誕市集2026」 首呈獻音樂聖誕盛典",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdlJaR2g3YlNEbk4tRWtiVnEzUmJUSzQxcjBOWk9PQWJOYkJMU3hNWVFLT0JQc04yenlpa2Qwd29UR25tWGpXSUQwX3hHdGYxZ3laNVd1YVl4d0RGRTVWdUhKT01fWnF4X1N0N08yaWN3ZktlS0lfd3pSTk5nOEZadFRBVmh0SGprVndiQjRmbw?oc=5",
       "summary": "",
       "pubDate": "2026-12-17T16:00:00+08:00"
     },
@@ -224,7 +215,7 @@
       "opening_status": "OPEN",
       "vacancy": 30,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-27 23:37:32",
+      "lastupdate": "2026-12-28 00:41:02",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -248,7 +239,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-27 23:38:03",
+      "lastupdate": "2026-12-28 00:41:03",
       "website": ""
     }
   ],

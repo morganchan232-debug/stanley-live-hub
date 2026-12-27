@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-27T18:41:59+08:00",
+  "updated_at": "2026-12-27T19:45:21+08:00",
   "counts": {
-    "market": 21,
-    "traffic": 3,
+    "market": 20,
+    "traffic": 2,
     "breaking": 1
   },
   "items": [
@@ -25,11 +25,11 @@
       "pubDate": "2026-12-25T18:17:39+08:00"
     },
     {
-      "id": "93f2ed362c28",
+      "id": "451e4c4962cd",
       "category": "market",
-      "source": "Now 新聞",
+      "source": "Yahoo",
       "title": "聖誕節｜山頂及赤柱市集人流旺 商場20米聖誕樹吸客打卡",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SVHdXMDE2WTdGYWJFOUM0YWVjekNEM180NlRZdzBRd0FxcXJ5cDRNWDItMGw1djBtdUVNZlBNTmp5aThvQ2dqRk5XdGZDTUJFSjRfNWgxemgwOU9xTkNEN0Zn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizgNBVV95cUxNQlFQaEdzcFAtRHRMaGFxWWVMZ1Y1NDFTWDY2ZEFJZGVWTDctOWtrZjVUb3lPSnhLNGxLWUs2bkZxTVZmUXZrMnAzQWtfSmRSZkpUZ01IWC02RGNDOGkwRmp5Z05zcUwtUk55SGhSREt3LWtOTmstYXNFdkFxeTZOTnRTaW9zMGVzaDJwdXV6WVRvRl9TRzBlSnhyM1FCclhScV96ZGNveEI1d29NdTNfeURNODBiYVppaG1uVjJXbzBjbWhwU1Q0eUhVcUlzTWhjSEdZUFFrNG1xTFNCZG9xbTZOay15SmJTUzJGMVh6blh6eC0wbFlXTjlJQUZ2aU1IZnBBVEJaNExlcGJqVzBzbmMxcWlibkczaG5QQXJsMXV2emM2QnJnRmlGdHhHeG53bFFjcWxUb2loY0FlYUNNTVJySnZHaVQwSkRaOTg3Wk1fR245SEdyNnJDVHF5S0pRbUtERnl5X2JSTHhyVmtnVUZKSVd4VDZ4SXZXQWF1b1RjSENCcFBnQndEc3Z2RWFCYzJLTTFrUDdoMU4zNWROUEFDVUNCMnFtN3lIVWRhVG1HVVd6U0k1bDYyNFp6ZEFNSFBOTWFTQTdORktsZWc?oc=5",
       "summary": "",
       "pubDate": "2026-12-25T18:04:39+08:00"
     },
@@ -41,15 +41,6 @@
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5WSThLTjBnMlNIZ0w0SDNMaldOS29wdExkWFBYLThXajkzUXQybC00MGZtNEpFOTYxUFd3TEhUNXpkOVcwYkVmTl83Yy1ueFlfbG40SE1JSU90c3hPR2tZdEZ3?oc=5",
       "summary": "",
       "pubDate": "2026-12-25T17:41:39+08:00"
-    },
-    {
-      "id": "ee368bd0b84b",
-      "category": "market",
-      "source": "Now 新聞",
-      "title": "山頂及赤柱舉辦聖誕市集 有市民和檔主指節日氣氛較往年熱鬧",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XX3NzVzRacE9DRjU5N2FHT1lwQUVMU0tBTmxxTW00aW9fZnNITUx0eXY3MG03UkNWTTFMX3RGZm9oN2lZRFpzNk5PcFkzaFN0WEs5REwtQmNZVEd3RjU5QVBB?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-25T17:33:39+08:00"
     },
     {
       "id": "384dbab995bc",
@@ -104,15 +95,6 @@
       "link": "https://news.google.com/rss/articles/CBMiiARBVV95cUxOZGU4RTBFWW9OdGhuVF9uQVF2bVBkZktfU0JTVnkwRXFId3llSkRRS3RJLVllemM1RmJWY3FvNFJkTTJ6X280YjExQW5PMFcxY0dLMUNEVzRpcUp2TXNNVm5oLWZYRjBvOEd4ZTdqUEh6SGNiWXA1QVdxMkpJejNBc0dzOFhHeE5IR0NfeGZKTXdDVTRIX0d2U0c0empCWXNPNF9WWndON2Q3TWdyTUhFMWRsTExZYWlaLXRTWWtmMEpyZTZsaDhNd1pWQXlUS0J0TWJxTzJqMEpLek03bWhDY3ZESVpHcU5TaEt1WXRZMnQxczR6UDVyeFVLUFg2U2xsdi1xanhJT3dEalp2X0hOSXpvcmVwd25rWmRpei1oZngxUVJiWGhlUk9VU0dOMzBBZEZjVVhsR3RuUjdTZ2dVOWs0aHNMZWlyZVBVZkhUQUZaT1VvU1pSQWwzQmZoUnY5OWRMLWVpWmdCRkl6MDQ5NHVDNkl0cHpEUWp2cmxjYVRkb1huUDdNbkNPU1p1VHJudXEyN3NZaUhJMW84TWd3UXNrdGtKaThPUWtMY3N4eGI4Xy1fNmNzN1VBQ1FkdHJEWFRYVUo3cFVNbll6U0s2V1VGWmVnOWZyR3ZBS2NSb1dvSWFoUjNKSkVSMkJIMGVMMUVzYjNPc2JYa3V1NkNiY09OOGdLVUlQ?oc=5",
       "summary": "",
       "pubDate": "2026-12-19T19:49:33+08:00"
-    },
-    {
-      "id": "4fbe8037e9ab",
-      "category": "traffic",
-      "source": "metrohk.com.hk",
-      "title": "赤柱廣場聖誕市集交通安排出爐",
-      "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQYzNRSjBZbWlZd1FENF9DSEZ6YlNRT295SU1kaVAtaEp1QnBqby1xRTlQMmt3WDBzRGlBaHEtdEEwdnRkZVdIeVpuTVVNUkRVbklTYk1iZVdJMWJieDZyaUhuLUpZcUFpc0pfeTdiQlVtZU9aQm9FRkQ2VmItSXVobUVmUjdpQVFBUnZ4WlJoUGE2M0RGWW5rVlFSRUE3U3BzMkZjaktOcXhiSjJkTmEwUDdQOXdFZjhSeFY5MnhwZHFqNDNyZTFFU01uam0tNWRJWG5NbW0xT09BVk9Ua3JwOTB6ZDlvM3liX2dnREJZS1E5ZWxqN3lwbm14dWY1OTJFMTR5WXFnNVBWR3dfems1WEFtTDZlRW9QS0VEQXZn?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-19T16:00:00+08:00"
     },
     {
       "id": "f92fc8cd67b4",
@@ -242,7 +224,7 @@
       "opening_status": "OPEN",
       "vacancy": 30,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-27 18:39:02",
+      "lastupdate": "2026-12-27 19:43:02",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -254,7 +236,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-27 18:39:03",
+      "lastupdate": "2026-12-27 19:43:03",
       "website": ""
     },
     {
@@ -266,7 +248,7 @@
       "opening_status": "CLOSED",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-27 18:39:04",
+      "lastupdate": "2026-12-27 19:43:04",
       "website": ""
     }
   ],

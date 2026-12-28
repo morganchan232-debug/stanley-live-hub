@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T13:14:27+08:00",
+  "updated_at": "2026-12-28T15:33:30+08:00",
   "counts": {
     "market": 19,
     "traffic": 2,
@@ -7,13 +7,13 @@
   },
   "items": [
     {
-      "id": "49fe523b3594",
+      "id": "6e8fe506d4fa",
       "category": "breaking",
-      "source": "on.cc東網",
+      "source": "東方日報",
       "title": "吉舖廣現食環轄下街市 赤柱海濱小賣亭全空置",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOejcxZjA2eWl0anBBQWFmSGZXYzQ1VDBJZVBiUGFFdmpaRWpscUFfUlNUU0M4TlNfSmxoWFUzdDcwRHVtbzhXckdybnh1NEZIQnhNN2dGaHBHVnNodnhacmNkOUNLRVNyT1ljSzdaVjB0M2F0ZVd0aGRPLXRCangzTkpVdjBjTkJ4eWw4?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMilgNBVV95cUxOYXRtNC1YcDJyQWZJS1FGWGRYQ2FEbEdQT1JZV3ZfYTFOYmRyMllOV0Fidkd3MHJWNS1wZHM5YkphQjBxMkwySV9wRk9qZEItXzA1QkEwSnBYVTJ5SS1xS1Y2NGhUaFJ6VWxJN1pidGhOMUctVUlqM0dMakpTTVFSUDFrWEtMc3RDbjlycjdvWWpIMGdzUlhVWGwzS0Iwa1UwMjRid2xUSzJwWEZRSkNBZVIxTkRoLW9sa1RQRjNPV1lsM19xcFhYTS10NThHNHZvdklmMjFlaktnQjRURXg4VmRkRmcyQ2YycmVtZXZtOHRNUGRnV1hZb3RpT25ZN2N6TFBzbGxDNkE0d1pwUkpMd1J4eWVUSV95Y1J4akxVTUhqZ1A2emVlcTVzUS1xUjZGSHlHb0dkLXkwMi14dDl0LVFaamVqQ3k4ZWMxSC15UEJSVDRxajROazhXcXYyN2o3aUxxS3BfNnFrSHVBVHppT2FaYV9tTkdBV05BSC1rMERIbVJZeHVNbVc0YkpCVmxwYXk5TlZ3?oc=5",
       "summary": "",
-      "pubDate": "2026-12-28T03:52:17+08:00"
+      "pubDate": "2026-12-28T03:51:50+08:00"
     },
     {
       "id": "384dbab995bc",
@@ -97,6 +97,15 @@
       "pubDate": "2026-12-19T16:00:00+08:00"
     },
     {
+      "id": "97d4d45badbe",
+      "category": "market",
+      "source": "明報新聞網",
+      "title": "好去處｜赤柱廣場「海濱節拍聖誕市集」 逾百美食手作攤檔、黑膠唱片展、毛孩領養日 (11:10) - 20261219 - 熱點",
+      "link": "https://news.google.com/rss/articles/CBMiuARBVV95cUxQM2FnTDcyQnNMMjJnbk1YMndVLWhYbkN4R1NzOW9ldlp0Rl8yMk5OdlhXQnpQcm9XTl9NMUZnaHVzTE56SXdLZ2pPTTY0QUlhTVJ4VmR0WUF3QXVHYWJnRTZ3TGt2NkxjQzNIZlpCNmk2VFVXMmJCeUcwR1QzYUlnOGV4cWR3TEJtMm0yN0lKODJBbmhZNG1YQUo1Y21pejVXUXpaVW1xYU5vTm1fd2RfMDUtWDIxUWJhT05iQWlRaFJuNm5rVUtibjBrU0wzRzdQTzBwZTgtRWJ5NUNkVlNNNUdnMVU2ZW5RVzlEOXlxYk1pMUJEaU5iQ1NCV0dNeWxFZk0xRkRVYTl4amZTTndBRHh4eTBmQy1WekotQ1o5Q09VelY3TjNJR1pkaFJBcjQ3R2duaFZBTU16UnJwR1RJSFFpaUxZNTVfaFpXUjI3SUpsZGFMYVpZLWFLZlp0ODlnSXc4Z3NqYUhxNmRYeXp5SkRqNW02czUtTHRtUk1WUWdfSjFkYk9xY2t4cmtqcktlOXBfR2NtR25ndklXOVUwS2FLMExRYjREN1RkSzJTZlR6ZFlpOHRNUkxxV0F1clJVeGw4RUktemxpUnl0NUhGRmRWZ0M4Q2l4SFBGbm5keGxxSko1ZGRia1AwYjltbjZUNTlicW91anFSVktadTlTU0pnQ2Z3V1lmLXdaQ1Jmd25yXzN3V2w3N09RSVJXc19TOU9CMW9GVGRDT0pTTURnVUg4MWNWem56?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-19T16:00:00+08:00"
+    },
+    {
       "id": "f92fc8cd67b4",
       "category": "market",
       "source": "香港經濟日報HKET",
@@ -104,15 +113,6 @@
       "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxPUzA3ZFRkbG1Nbkx0WmRsbnhiT005cU93Ynh0TGxtaXRKU0hMZ2VhZlVBZlMyUFV0TnhZV0JIOWU2bVRuVHQyOGl3N0tPOWhWSUM4WjRucWZtZEpfZklGN2hmdVRyaE13V3pfeTA0NTRleGc0NUpxaGxPYmtuSTJaRkVQbG5YYzVVMC16eUFveHppbFhrRTZMN1IzNWo4dUhpR0Z1Y0F5aXRHNzZLZUtCaUdmTUJCVEt4MnZKTGRPX0JjamdwZHEweVllOUVIVmktdlRiajhfWnRNd2pRWE1vMmQza2JUTDhMTmtoU1lNWU80N2kxalM5ZV9iVGJ6NlNDeDlCNGpiWjY2clFZTTEyWkVzendZSXRQOUpCZEtpUU9vdEo5a1FGUG9jMnRNUFIxVThTeE1fWW0wTTBXX2hiQV9FOHp5eU5BX0h5Z1BJYXhFNzNVN3pRc053WjJzbXY4Q29VQmNzTWYwWk03Y0FjQU9qcDFDaFNmQzZzWkZ4T0dqWTVmUDVVOXgycXpHQ3ZJ?oc=5",
       "summary": "",
       "pubDate": "2026-12-19T13:00:00+08:00"
-    },
-    {
-      "id": "97d4d45badbe",
-      "category": "market",
-      "source": "明報新聞網",
-      "title": "好去處｜赤柱廣場「海濱節拍聖誕市集」 逾百美食手作攤檔、黑膠唱片展、毛孩領養日 (11:10) - 20261219 - 熱點",
-      "link": "https://news.google.com/rss/articles/CBMiuARBVV95cUxQM2FnTDcyQnNMMjJnbk1YMndVLWhYbkN4R1NzOW9ldlp0Rl8yMk5OdlhXQnpQcm9XTl9NMUZnaHVzTE56SXdLZ2pPTTY0QUlhTVJ4VmR0WUF3QXVHYWJnRTZ3TGt2NkxjQzNIZlpCNmk2VFVXMmJCeUcwR1QzYUlnOGV4cWR3TEJtMm0yN0lKODJBbmhZNG1YQUo1Y21pejVXUXpaVW1xYU5vTm1fd2RfMDUtWDIxUWJhT05iQWlRaFJuNm5rVUtibjBrU0wzRzdQTzBwZTgtRWJ5NUNkVlNNNUdnMVU2ZW5RVzlEOXlxYk1pMUJEaU5iQ1NCV0dNeWxFZk0xRkRVYTl4amZTTndBRHh4eTBmQy1WekotQ1o5Q09VelY3TjNJR1pkaFJBcjQ3R2duaFZBTU16UnJwR1RJSFFpaUxZNTVfaFpXUjI3SUpsZGFMYVpZLWFLZlp0ODlnSXc4Z3NqYUhxNmRYeXp5SkRqNW02czUtTHRtUk1WUWdfSjFkYk9xY2t4cmtqcktlOXBfR2NtR25ndklXOVUwS2FLMExRYjREN1RkSzJTZlR6ZFlpOHRNUkxxV0F1clJVeGw4RUktemxpUnl0NUhGRmRWZ0M4Q2l4SFBGbm5keGxxSko1ZGRia1AwYjltbjZUNTlicW91anFSVktadTlTU0pnQ2Z3V1lmLXdaQ1Jmd25yXzN3V2w3N09RSVJXc19TOU9CMW9GVGRDT0pTTURnVUg4MWNWem56?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-19T11:09:59+08:00"
     },
     {
       "id": "f222776fecc8",
@@ -215,7 +215,7 @@
       "opening_status": "OPEN",
       "vacancy": 30,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-28 13:12:02",
+      "lastupdate": "2026-12-28 15:31:02",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -239,7 +239,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-28 13:12:03",
+      "lastupdate": "2026-12-28 15:31:03",
       "website": ""
     }
   ],

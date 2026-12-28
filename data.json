@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29T03:53:01+08:00",
+  "updated_at": "2026-12-29T04:48:48+08:00",
   "counts": {
-    "market": 17,
+    "market": 16,
     "traffic": 3,
     "breaking": 1
   },
@@ -160,15 +160,6 @@
       "pubDate": "2026-12-17T19:56:32+08:00"
     },
     {
-      "id": "4c8544837172",
-      "category": "market",
-      "source": "明報財經網",
-      "title": "領展旗下赤柱廣場聯同美利樓辦聖誕市集 (19:33) - 20261217 - 即時財經新聞",
-      "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNZXQyWElKcnVDUDZSSGpCbTM4MFZqQ1ExTWhBZlZqYlZSTm50bWp5V2FxWHFDSm9jZk1qZlZMQXZMWk95ZHV4czkxUF9LYm8zYXk3TElUZ3lPTXNZWkxrczZiWmFoSUlwbi1Sa0Zzb0VBTm1VSm5uOVBZalozSjV4bjFzOGx4N19BUGEtb1duY0FOTzMzbFpFSG9HYXAwVnZJaWpnZHItd0doLWJCV0FabWludjBvcmNLTVYyNFJOaW5jUlpMX0d6UUJZdUl3dWlfc1ZDTEhKYXZyeUVPSWY4MzRMRUlGTncyWlE2U0JKSDVBcVVqM2ROa2dIMjRQQXZVd0Z2X0V1STdZcFYtSXNYTXh6U3BodEtGY25hclhuTHRCUENmcG5vQzFwdDBNY2Q0dzZaRERPWk5XSk1HYkcydm5QMVhYN2hrT3c?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-17T19:37:23+08:00"
-    },
-    {
       "id": "0f73cf01c464",
       "category": "market",
       "source": "am730",
@@ -206,7 +197,7 @@
       "opening_status": "OPEN",
       "vacancy": 30,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-29 03:51:02",
+      "lastupdate": "2026-12-29 04:46:02",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -230,7 +221,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-29 03:51:03",
+      "lastupdate": "2026-12-29 04:46:03",
       "website": ""
     }
   ],

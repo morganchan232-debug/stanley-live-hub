@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-28T07:39:24+08:00",
+  "updated_at": "2026-12-28T09:14:18+08:00",
   "counts": {
-    "market": 20,
+    "market": 19,
     "traffic": 2,
     "breaking": 1
   },
   "items": [
     {
-      "id": "6e8fe506d4fa",
+      "id": "49fe523b3594",
       "category": "breaking",
-      "source": "東方日報",
+      "source": "on.cc東網",
       "title": "吉舖廣現食環轄下街市 赤柱海濱小賣亭全空置",
-      "link": "https://news.google.com/rss/articles/CBMilgNBVV95cUxOYXRtNC1YcDJyQWZJS1FGWGRYQ2FEbEdQT1JZV3ZfYTFOYmRyMllOV0Fidkd3MHJWNS1wZHM5YkphQjBxMkwySV9wRk9qZEItXzA1QkEwSnBYVTJ5SS1xS1Y2NGhUaFJ6VWxJN1pidGhOMUctVUlqM0dMakpTTVFSUDFrWEtMc3RDbjlycjdvWWpIMGdzUlhVWGwzS0Iwa1UwMjRid2xUSzJwWEZRSkNBZVIxTkRoLW9sa1RQRjNPV1lsM19xcFhYTS10NThHNHZvdklmMjFlaktnQjRURXg4VmRkRmcyQ2YycmVtZXZtOHRNUGRnV1hZb3RpT25ZN2N6TFBzbGxDNkE0d1pwUkpMd1J4eWVUSV95Y1J4akxVTUhqZ1A2emVlcTVzUS1xUjZGSHlHb0dkLXkwMi14dDl0LVFaamVqQ3k4ZWMxSC15UEJSVDRxajROazhXcXYyN2o3aUxxS3BfNnFrSHVBVHppT2FaYV9tTkdBV05BSC1rMERIbVJZeHVNbVc0YkpCVmxwYXk5TlZ3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOejcxZjA2eWl0anBBQWFmSGZXYzQ1VDBJZVBiUGFFdmpaRWpscUFfUlNUU0M4TlNfSmxoWFUzdDcwRHVtbzhXckdybnh1NEZIQnhNN2dGaHBHVnNodnhacmNkOUNLRVNyT1ljSzdaVjB0M2F0ZVd0aGRPLXRCangzTkpVdjBjTkJ4eWw4?oc=5",
       "summary": "",
-      "pubDate": "2026-12-28T03:51:50+08:00"
+      "pubDate": "2026-12-28T03:52:17+08:00"
     },
     {
       "id": "384dbab995bc",
@@ -142,15 +142,6 @@
       "pubDate": "2026-12-18T16:00:00+08:00"
     },
     {
-      "id": "62316db2bbba",
-      "category": "market",
-      "source": "GOtrip.hk",
-      "title": "可能是香港最養眼聖誕市集 延至晚上9點 逾百攤檔雲集赤柱",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdkp4eW5hcl9iZFZJVnlaTHlBREo2YTJibExIOHVUNXlvS3pHdlVRX1RQUWcwakN6TDRQSkROQXZ2ODFKdUNIZmd1enZQWHBOblZESWV3OUQyWG13eFVJdjBnV0hJNVVaZGVsMXNzUUxsSmlqS3BLdlJzUkU0Z0JuUWcwRmhaTWFyZGM2Y0ZuRlBQeWZiWUt2bWhoQWVqQmZEQjVxNC1Cdw?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-18T12:01:07+08:00"
-    },
-    {
       "id": "ce2d1f107455",
       "category": "market",
       "source": "Viu",
@@ -224,7 +215,7 @@
       "opening_status": "OPEN",
       "vacancy": 30,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-28 07:37:02",
+      "lastupdate": "2026-12-28 09:11:03",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -248,7 +239,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-28 07:37:03",
+      "lastupdate": "2026-12-28 09:11:03",
       "website": ""
     }
   ],

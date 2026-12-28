@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-28T15:33:30+08:00",
+  "updated_at": "2026-12-28T17:08:44+08:00",
   "counts": {
-    "market": 19,
+    "market": 18,
     "traffic": 2,
     "breaking": 1
   },
@@ -194,15 +194,6 @@
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdlJaR2g3YlNEbk4tRWtiVnEzUmJUSzQxcjBOWk9PQWJOYkJMU3hNWVFLT0JQc04yenlpa2Qwd29UR25tWGpXSUQwX3hHdGYxZ3laNVd1YVl4d0RGRTVWdUhKT01fWnF4X1N0N08yaWN3ZktlS0lfd3pSTk5nOEZadFRBVmh0SGprVndiQjRmbw?oc=5",
       "summary": "",
       "pubDate": "2026-12-17T16:00:00+08:00"
-    },
-    {
-      "id": "c7966763d1e7",
-      "category": "market",
-      "source": "巴士的報",
-      "title": "領展赤柱廣場「海濱節拍聖誕市集 2026」隆重登場 首度呈獻海濱音樂聖誕盛典",
-      "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxQcHNJU29VdXFnYVBzb2FIdjhWcGFCS2FodkJCaFlpNEtNVDY2UktmV20tRGdSWW1JcDRpSS1BUzJTdUJRN01vNFRIX1MwTm95UmJNYTFkWGI4VUotLUZGZV9oVFdhYUZMMTVLeHB4aVF2N3FTSlR1MGlpMTA1YlQ0ZXlXZjhPWUE4Z0pnY2xwNWRWTGxaU1F4WXJyLTRQa1R5WGxQdl9VZFZjMHd0aXN3X1FoZlVwdUxtWmVVTHRLSVFIT09xRno0T3NZazk0dEtnMm5HdktlSmt0cTIwbTJEazM2N3JVMWhwWjU3X1hjT09iWS05bWNVdlFhbmp1aGtXc2o2NVpJNnMxNUcwcTBzd2F6eElvMTdEcmVFOFFwUFMycU5SdE1qX2dFVVZ2cWdYMGVMX05lZ3Ffbi1aaVVKeG5YMGhhSlc3enFPUkpCZ2FwVGVqVXc5ai1ZX0dzX05sNktfc1BzUmpRUQ?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-07T16:00:00+08:00"
     }
   ],
   "parking": [
@@ -215,7 +206,7 @@
       "opening_status": "OPEN",
       "vacancy": 30,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-28 15:31:02",
+      "lastupdate": "2026-12-28 17:06:02",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -239,7 +230,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-28 15:31:03",
+      "lastupdate": "2026-12-28 17:06:03",
       "website": ""
     }
   ],

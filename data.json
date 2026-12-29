@@ -1,11 +1,20 @@
 {
-  "updated_at": "2026-12-30T06:41:58+08:00",
+  "updated_at": "2026-12-30T07:42:50+08:00",
   "counts": {
     "market": 14,
     "traffic": 3,
-    "breaking": 0
+    "breaking": 1
   },
   "items": [
+    {
+      "id": "5da3ee187c02",
+      "category": "breaking",
+      "source": "香港01",
+      "title": "2026回顧｜盤點工程醜聞 臺日、ONE STANLEY、瑪麗壞𨋢樣樣側目",
+      "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxOQVdSZmlJcDdpSmxCaVNNRkc3V2cwemNndldBRmdLZlkzNTByMkd0RTNzVzNVU1g2WWs3SVlhOTIwQmJ3MDN0Y2pYSUhpMjVLTWdsaXVodHdmSGlpVndSSEV4VG5SSGV5Z0V6cmNWUFFlUl9BT2U0aWFmZGgxamtpSUJqbjJ0YkhRQ0NXN3loczJHUGN5N3VjZi1nbm1ncVFZWGc5RmhvdlZMeVEyZHFGVFkwdlZXZExNSHgyU0RqLXdlT0VNM3hmd0VlVzgwTExFcm93RTFvUGVfc1FmM0RXVG1INmViT09MclMxcmhYNTUtZ2pGQ2dfZ29DSGEzUVNES045amZZRDRieDE3SzdxMGI5SDNOUXktVmlkZFBaNDM4b0RXLUcyblRLV0RiTGU1ZEQyaGgwdkVMLTdub0NlQXhySGxkOWV5aEF6RzBRX1VEd00ycmkxdGJNby03LXVKM1NkRG1nZkhpZ00?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-30T07:00:18+08:00"
+    },
     {
       "id": "384dbab995bc",
       "category": "market",
@@ -170,7 +179,7 @@
       "opening_status": "OPEN",
       "vacancy": 30,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-30 06:38:32",
+      "lastupdate": "2026-12-30 07:39:32",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -194,7 +203,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-30 06:39:03",
+      "lastupdate": "2026-12-30 07:40:03",
       "website": ""
     }
   ],

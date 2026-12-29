@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29T09:53:52+08:00",
+  "updated_at": "2026-12-29T12:05:57+08:00",
   "counts": {
-    "market": 17,
+    "market": 15,
     "traffic": 2,
     "breaking": 1
   },
@@ -50,15 +50,6 @@
       "link": "https://news.google.com/rss/articles/CBMioANBVV95cUxOUzBHeXF5LVd2TjdEYk8wRERLMnIxdjhzYmktYl9HVXI2eUVKNjNJTENGQW1hQXFINE8wSHpoNWN0d0JMY29PM19RdkVBOVFobUxwb2R2M2xuMmR3VUhseEl5MmxjOUI5b2hrYVl2a2tFVG1iUk9zZXJvc2ZLMXg4V2RUbmQ1QUdQbndlU3BydjBydVhITVI1a1ZILWFfOHVfUUpQbEJLdWlOQi1vcDRjSXlKcXRiNHV6ZGZ6TnN4dXFSd0lTRnFUUzdFSmVEUTBKam43ZHdSTFR4amNueVNlLW9FNW5wSjBIVVYyX2ZuV09PazE4bHJGMFU0Z1BWTkF2TmlwbWc3T0xSVkVoUzFaZS1OVHJSYVVaTkY1cmxSbE1MdVlTWEcwYmNET2FLbzdUenBLSVhjc291OXRjeXRndDBFano4VWdaTEQ0RmxHWFBtN1lVYl90TG5FdnlYa0wyNDZlUDI5ZjJiVXBnWkQ5NU5yclJyUFBiZ1ZXV2ZiWEU1Tjd0RVU4OXl4amppdmtEbkp1MngxT3B5eUxnb1VCVg?oc=5",
       "summary": "",
       "pubDate": "2026-12-24T16:00:00+08:00"
-    },
-    {
-      "id": "9d4e7129da1c",
-      "category": "market",
-      "source": "etnet 經濟通",
-      "title": "#赤柱廣場- etnet TV",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbHZ3WjJNNUxiTW8wZ0VIblR1ZUVNTUtldzVGbm5CQjN0NTdiX2xPN1NMM0xmVk40eWNLTFNvajhwQVE5QzAtRklsbEN3ZVVDbTYwRU5obkZRUG9UekEzQkYtSlg0TXkwdUxZM3lFV3lDWDE4UDVnYmw0ckljbWVWSE1nRFA?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-24T10:08:18+08:00"
     },
     {
       "id": "aea30c2b55f5",
@@ -151,15 +142,6 @@
       "pubDate": "2026-12-18T11:55:46+08:00"
     },
     {
-      "id": "4c8544837172",
-      "category": "market",
-      "source": "明報財經網",
-      "title": "領展旗下赤柱廣場聯同美利樓辦聖誕市集 (19:33) - 20261217 - 即時財經新聞",
-      "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNZXQyWElKcnVDUDZSSGpCbTM4MFZqQ1ExTWhBZlZqYlZSTm50bWp5V2FxWHFDSm9jZk1qZlZMQXZMWk95ZHV4czkxUF9LYm8zYXk3TElUZ3lPTXNZWkxrczZiWmFoSUlwbi1Sa0Zzb0VBTm1VSm5uOVBZalozSjV4bjFzOGx4N19BUGEtb1duY0FOTzMzbFpFSG9HYXAwVnZJaWpnZHItd0doLWJCV0FabWludjBvcmNLTVYyNFJOaW5jUlpMX0d6UUJZdUl3dWlfc1ZDTEhKYXZyeUVPSWY4MzRMRUlGTncyWlE2U0JKSDVBcVVqM2ROa2dIMjRQQXZVd0Z2X0V1STdZcFYtSXNYTXh6U3BodEtGY25hclhuTHRCUENmcG5vQzFwdDBNY2Q0dzZaRERPWk5XSk1HYkcydm5QMVhYN2hrT3c?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-17T19:37:23+08:00"
-    },
-    {
       "id": "0f73cf01c464",
       "category": "market",
       "source": "am730",
@@ -197,7 +179,7 @@
       "opening_status": "OPEN",
       "vacancy": 30,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-29 09:52:02",
+      "lastupdate": "2026-12-29 12:03:02",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -221,7 +203,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-29 09:52:03",
+      "lastupdate": "2026-12-29 12:03:03",
       "website": ""
     }
   ],

@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29T13:55:14+08:00",
+  "updated_at": "2026-12-29T15:25:59+08:00",
   "counts": {
-    "market": 15,
+    "market": 16,
     "traffic": 2,
     "breaking": 1
   },
@@ -34,11 +34,11 @@
       "pubDate": "2026-12-25T18:17:39+08:00"
     },
     {
-      "id": "451e4c4962cd",
+      "id": "93f2ed362c28",
       "category": "market",
-      "source": "Yahoo",
+      "source": "Now 新聞",
       "title": "聖誕節｜山頂及赤柱市集人流旺 商場20米聖誕樹吸客打卡",
-      "link": "https://news.google.com/rss/articles/CBMizgNBVV95cUxNQlFQaEdzcFAtRHRMaGFxWWVMZ1Y1NDFTWDY2ZEFJZGVWTDctOWtrZjVUb3lPSnhLNGxLWUs2bkZxTVZmUXZrMnAzQWtfSmRSZkpUZ01IWC02RGNDOGkwRmp5Z05zcUwtUk55SGhSREt3LWtOTmstYXNFdkFxeTZOTnRTaW9zMGVzaDJwdXV6WVRvRl9TRzBlSnhyM1FCclhScV96ZGNveEI1d29NdTNfeURNODBiYVppaG1uVjJXbzBjbWhwU1Q0eUhVcUlzTWhjSEdZUFFrNG1xTFNCZG9xbTZOay15SmJTUzJGMVh6blh6eC0wbFlXTjlJQUZ2aU1IZnBBVEJaNExlcGJqVzBzbmMxcWlibkczaG5QQXJsMXV2emM2QnJnRmlGdHhHeG53bFFjcWxUb2loY0FlYUNNTVJySnZHaVQwSkRaOTg3Wk1fR245SEdyNnJDVHF5S0pRbUtERnl5X2JSTHhyVmtnVUZKSVd4VDZ4SXZXQWF1b1RjSENCcFBnQndEc3Z2RWFCYzJLTTFrUDdoMU4zNWROUEFDVUNCMnFtN3lIVWRhVG1HVVd6U0k1bDYyNFp6ZEFNSFBOTWFTQTdORktsZWc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SVHdXMDE2WTdGYWJFOUM0YWVjekNEM180NlRZdzBRd0FxcXJ5cDRNWDItMGw1djBtdUVNZlBNTmp5aThvQ2dqRk5XdGZDTUJFSjRfNWgxemgwOU9xTkNEN0Zn?oc=5",
       "summary": "",
       "pubDate": "2026-12-25T18:04:39+08:00"
     },
@@ -50,6 +50,15 @@
       "link": "https://news.google.com/rss/articles/CBMioANBVV95cUxOUzBHeXF5LVd2TjdEYk8wRERLMnIxdjhzYmktYl9HVXI2eUVKNjNJTENGQW1hQXFINE8wSHpoNWN0d0JMY29PM19RdkVBOVFobUxwb2R2M2xuMmR3VUhseEl5MmxjOUI5b2hrYVl2a2tFVG1iUk9zZXJvc2ZLMXg4V2RUbmQ1QUdQbndlU3BydjBydVhITVI1a1ZILWFfOHVfUUpQbEJLdWlOQi1vcDRjSXlKcXRiNHV6ZGZ6TnN4dXFSd0lTRnFUUzdFSmVEUTBKam43ZHdSTFR4amNueVNlLW9FNW5wSjBIVVYyX2ZuV09PazE4bHJGMFU0Z1BWTkF2TmlwbWc3T0xSVkVoUzFaZS1OVHJSYVVaTkY1cmxSbE1MdVlTWEcwYmNET2FLbzdUenBLSVhjc291OXRjeXRndDBFano4VWdaTEQ0RmxHWFBtN1lVYl90TG5FdnlYa0wyNDZlUDI5ZjJiVXBnWkQ5NU5yclJyUFBiZ1ZXV2ZiWEU1Tjd0RVU4OXl4amppdmtEbkp1MngxT3B5eUxnb1VCVg?oc=5",
       "summary": "",
       "pubDate": "2026-12-24T16:00:00+08:00"
+    },
+    {
+      "id": "9d4e7129da1c",
+      "category": "market",
+      "source": "etnet 經濟通",
+      "title": "#赤柱廣場- etnet TV",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbHZ3WjJNNUxiTW8wZ0VIblR1ZUVNTUtldzVGbm5CQjN0NTdiX2xPN1NMM0xmVk40eWNLTFNvajhwQVE5QzAtRklsbEN3ZVVDbTYwRU5obkZRUG9UekEzQkYtSlg0TXkwdUxZM3lFV3lDWDE4UDVnYmw0ckljbWVWSE1nRFA?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-24T10:08:18+08:00"
     },
     {
       "id": "aea30c2b55f5",
@@ -179,7 +188,7 @@
       "opening_status": "OPEN",
       "vacancy": 30,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-29 13:53:02",
+      "lastupdate": "2026-12-29 15:24:02",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -203,7 +212,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-29 13:53:03",
+      "lastupdate": "2026-12-29 15:24:03",
       "website": ""
     }
   ],

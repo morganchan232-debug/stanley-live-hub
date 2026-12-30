@@ -1,11 +1,20 @@
 {
-  "updated_at": "2026-12-30T19:47:21+08:00",
+  "updated_at": "2026-12-30T20:59:59+08:00",
   "counts": {
     "market": 13,
     "traffic": 2,
-    "breaking": 1
+    "breaking": 2
   },
   "items": [
+    {
+      "id": "08728fb587e6",
+      "category": "breaking",
+      "source": "on.cc東網",
+      "title": "赤柱大街舖位以700萬元一口價拍出 低估價三成",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdzBxMjZ0UDd1bEp3eDBSdjluTnA2MW5JN3FzZUNJMW1qejA3RUpWR0VFUmVlT3VNcHY2QUFQdDlub0xITHlqYnVVNThZN2QyTGQteGd3M2FBNmQzLXRaMEZDeGxqODJnbDRtcXVQVzNtNEd1VnFncDBabEdVRVIzZkJLRFdxazlCc2t6VmZCOA?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-30T20:31:44+08:00"
+    },
     {
       "id": "5da3ee187c02",
       "category": "breaking",
@@ -25,11 +34,11 @@
       "pubDate": "2026-12-25T18:17:39+08:00"
     },
     {
-      "id": "93f2ed362c28",
+      "id": "451e4c4962cd",
       "category": "market",
-      "source": "Now 新聞",
+      "source": "Yahoo",
       "title": "聖誕節｜山頂及赤柱市集人流旺 商場20米聖誕樹吸客打卡",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SVHdXMDE2WTdGYWJFOUM0YWVjekNEM180NlRZdzBRd0FxcXJ5cDRNWDItMGw1djBtdUVNZlBNTmp5aThvQ2dqRk5XdGZDTUJFSjRfNWgxemgwOU9xTkNEN0Zn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizgNBVV95cUxNQlFQaEdzcFAtRHRMaGFxWWVMZ1Y1NDFTWDY2ZEFJZGVWTDctOWtrZjVUb3lPSnhLNGxLWUs2bkZxTVZmUXZrMnAzQWtfSmRSZkpUZ01IWC02RGNDOGkwRmp5Z05zcUwtUk55SGhSREt3LWtOTmstYXNFdkFxeTZOTnRTaW9zMGVzaDJwdXV6WVRvRl9TRzBlSnhyM1FCclhScV96ZGNveEI1d29NdTNfeURNODBiYVppaG1uVjJXbzBjbWhwU1Q0eUhVcUlzTWhjSEdZUFFrNG1xTFNCZG9xbTZOay15SmJTUzJGMVh6blh6eC0wbFlXTjlJQUZ2aU1IZnBBVEJaNExlcGJqVzBzbmMxcWlibkczaG5QQXJsMXV2emM2QnJnRmlGdHhHeG53bFFjcWxUb2loY0FlYUNNTVJySnZHaVQwSkRaOTg3Wk1fR245SEdyNnJDVHF5S0pRbUtERnl5X2JSTHhyVmtnVUZKSVd4VDZ4SXZXQWF1b1RjSENCcFBnQndEc3Z2RWFCYzJLTTFrUDdoMU4zNWROUEFDVUNCMnFtN3lIVWRhVG1HVVd6U0k1bDYyNFp6ZEFNSFBOTWFTQTdORktsZWc?oc=5",
       "summary": "",
       "pubDate": "2026-12-25T18:04:39+08:00"
     },
@@ -161,7 +170,7 @@
       "opening_status": "OPEN",
       "vacancy": 30,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-30 19:43:32",
+      "lastupdate": "2026-12-30 20:57:02",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -185,7 +194,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-30 19:44:03",
+      "lastupdate": "2026-12-30 20:57:03",
       "website": ""
     }
   ],

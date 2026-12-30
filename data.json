@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T13:00:42+08:00",
+  "updated_at": "2026-12-30T13:57:38+08:00",
   "counts": {
     "market": 14,
     "traffic": 2,
@@ -170,7 +170,7 @@
       "opening_status": "OPEN",
       "vacancy": 30,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-30 12:58:02",
+      "lastupdate": "2026-12-30 13:55:02",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -194,11 +194,22 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-30 12:58:03",
+      "lastupdate": "2026-12-30 13:55:03",
       "website": ""
     }
   ],
   "parking_error": null,
-  "traffic_incidents": [],
+  "traffic_incidents": [
+    {
+      "id": "295812",
+      "text": "因緊急路面維修，淺水灣道(來回方向)近影灣園的部份行車線現已封閉。 駕駛人士只可使用餘下行車線行車。 現時上址交通繁忙。",
+      "road": "淺水灣道",
+      "lat": 22.243,
+      "lng": 114.198,
+      "is_accident": false,
+      "status": "3",
+      "reference_date": "2026/12/30 下午 01:35:47"
+    }
+  ],
   "traffic_incidents_error": null
 }

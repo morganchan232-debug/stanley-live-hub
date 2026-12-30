@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30T11:58:02+08:00",
+  "updated_at": "2026-12-30T13:00:42+08:00",
   "counts": {
     "market": 14,
-    "traffic": 3,
+    "traffic": 2,
     "breaking": 1
   },
   "items": [
@@ -133,15 +133,6 @@
       "pubDate": "2026-12-18T16:00:00+08:00"
     },
     {
-      "id": "89f3a41e3d6d",
-      "category": "traffic",
-      "source": "香港經濟日報HKET",
-      "title": "聖誕節2026｜赤柱廣場明起舉行聖誕市集 運輸署實施特別交通安排【附免費穿梭巴士詳情】",
-      "link": "https://news.google.com/rss/articles/CBMiqARBVV95cUxQVGI3NXl1UmV6SmFlQzJSU0lyaFBMekxGQnZXb0VUaWdadE54WTJRODlrZFNLWmFZc21DLUp4SFB0NW5yZTVwNGgwZ1I3VGhOWWJsbzNZVkNQUmszRTByWGZtcXdyTXY2QlZzdURZVzRfUFBTU05fbS1MZ2JvVEpSVnBQQnBvdFVrbUVxTkdMX3JIZFFqUlJsd3BRZ2pBeWU3N2YwM29hc1g3TXVpU21DYkZremdWNDExVlVSU2Q5c2o5VDdqY0lZcGxERlJNTE5uekgzUkMyS1Z6TnA3MDdncFRVazctckNsWFRBS01SRkZDLUJwbVFhUFBpTHM1dHRVbER2ZFk0V3BDd1RISTJEaGE3SThqcW5RekFwNjFEa3FqWGk3U210Sko1QUpPdWRFeWVIWEtsUk1uNEpBaC1HRHN1VWxSa1J6VFRNZm90UG1JXzVvRHdvUkdQVHV6a21jRmMteW5Zc0pGMUJ1Y05NaEUxX3VGYXRqa1dpQUlELTNuNGo3WTkwVGF3bko4RTZnS3FieUdJazRra0VISW9xbXl0SHlrUEtfUndENzBjMlJUVmN1WndUTU5jTTZGWWdLUGloaEd1aG1iZllpU2hkbmxqWGg4N1VTMnlvTDRCU3F4b0NONGtET2hISkw1bnhDSFp3RGlaS2VfLTh5M1hHbnNkUWhfQ05pS1lBNVc2WHJlbmhzcWh0ZWRpOEVSS3dSRThoQVUzUHA?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-17T19:56:32+08:00"
-    },
-    {
       "id": "0f73cf01c464",
       "category": "market",
       "source": "am730",
@@ -179,7 +170,7 @@
       "opening_status": "OPEN",
       "vacancy": 30,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-30 11:55:03",
+      "lastupdate": "2026-12-30 12:58:02",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -203,7 +194,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-30 11:55:03",
+      "lastupdate": "2026-12-30 12:58:03",
       "website": ""
     }
   ],

@@ -1,11 +1,29 @@
 {
-  "updated_at": "2027-01-01T01:51:01+08:00",
+  "updated_at": "2027-01-01T02:52:01+08:00",
   "counts": {
-    "market": 15,
+    "market": 16,
     "traffic": 2,
-    "breaking": 0
+    "breaking": 2
   },
   "items": [
+    {
+      "id": "08728fb587e6",
+      "category": "breaking",
+      "source": "on.cc東網",
+      "title": "赤柱大街舖位以700萬元一口價拍出 低估價三成",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdzBxMjZ0UDd1bEp3eDBSdjluTnA2MW5JN3FzZUNJMW1qejA3RUpWR0VFUmVlT3VNcHY2QUFQdDlub0xITHlqYnVVNThZN2QyTGQteGd3M2FBNmQzLXRaMEZDeGxqODJnbDRtcXVQVzNtNEd1VnFncDBabEdVRVIzZkJLRFdxazlCc2t6VmZCOA?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-30T20:40:06+08:00"
+    },
+    {
+      "id": "80891c17d1d1",
+      "category": "breaking",
+      "source": "香港01",
+      "title": "2026回顧｜盤點工程醜聞 臺日、ONE STANLEY、瑪麗壞𨋢樣樣側目",
+      "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOZTRFRVBraERfa1cyQ0ViQnBFU3lvUzdlV3Fickd6LWZuaDc3ZlBTVmg0bkpQRkNBd0VSSzRIanBrbTgzWnZONGdTVXMtWFBWWHNMSXg1OThVd0VnaXRjeHRBQm1KenRyQ1pPUmpZYV83QjNESmhpTnI2RGV2b2xsM1QzekN6WXQ3bWlybXJTR3VHRklteUJ5SlJPREhuLTQwY2tFaTIxak1sUnBIZ2dqdGFxWGlGdkh4N1N6Q2IxRXo3X0NUbUVadVd1VVByMTdtNmlpRDNHOFFGRVFBYkkwMXl5akJqMzJjMHNCYTZzdFpaY1JfTFJFeDlPNXhGQ0Zrelh6QjBBT0x0bWV1R3lnT3ZkVjMzUFUyUTdlNEZjRmY0YlRyU296azZ5emE1RFZZRndMdlIxMlhBcjdWdUM4MXhlTk4?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-30T07:00:18+08:00"
+    },
     {
       "id": "384dbab995bc",
       "category": "market",
@@ -158,6 +176,15 @@
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdlJaR2g3YlNEbk4tRWtiVnEzUmJUSzQxcjBOWk9PQWJOYkJMU3hNWVFLT0JQc04yenlpa2Qwd29UR25tWGpXSUQwX3hHdGYxZ3laNVd1YVl4d0RGRTVWdUhKT01fWnF4X1N0N08yaWN3ZktlS0lfd3pSTk5nOEZadFRBVmh0SGprVndiQjRmbw?oc=5",
       "summary": "",
       "pubDate": "2026-12-17T16:00:00+08:00"
+    },
+    {
+      "id": "4c8544837172",
+      "category": "market",
+      "source": "明報財經網",
+      "title": "領展旗下赤柱廣場聯同美利樓辦聖誕市集 (19:33) - 20261217 - 即時財經新聞",
+      "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNZXQyWElKcnVDUDZSSGpCbTM4MFZqQ1ExTWhBZlZqYlZSTm50bWp5V2FxWHFDSm9jZk1qZlZMQXZMWk95ZHV4czkxUF9LYm8zYXk3TElUZ3lPTXNZWkxrczZiWmFoSUlwbi1Sa0Zzb0VBTm1VSm5uOVBZalozSjV4bjFzOGx4N19BUGEtb1duY0FOTzMzbFpFSG9HYXAwVnZJaWpnZHItd0doLWJCV0FabWludjBvcmNLTVYyNFJOaW5jUlpMX0d6UUJZdUl3dWlfc1ZDTEhKYXZyeUVPSWY4MzRMRUlGTncyWlE2U0JKSDVBcVVqM2ROa2dIMjRQQXZVd0Z2X0V1STdZcFYtSXNYTXh6U3BodEtGY25hclhuTHRCUENmcG5vQzFwdDBNY2Q0dzZaRERPWk5XSk1HYkcydm5QMVhYN2hrT3c?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-17T16:00:00+08:00"
     }
   ],
   "parking": [
@@ -170,7 +197,7 @@
       "opening_status": "OPEN",
       "vacancy": 30,
       "vacancy_type": "A",
-      "lastupdate": "2027-01-01 01:49:02",
+      "lastupdate": "2027-01-01 02:49:02",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -194,7 +221,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2027-01-01 01:49:03",
+      "lastupdate": "2027-01-01 02:49:03",
       "website": ""
     }
   ],

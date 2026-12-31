@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01T04:47:00+08:00",
+  "updated_at": "2027-01-01T05:43:01+08:00",
   "counts": {
-    "market": 16,
+    "market": 15,
     "traffic": 2,
     "breaking": 2
   },
@@ -176,15 +176,6 @@
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdlJaR2g3YlNEbk4tRWtiVnEzUmJUSzQxcjBOWk9PQWJOYkJMU3hNWVFLT0JQc04yenlpa2Qwd29UR25tWGpXSUQwX3hHdGYxZ3laNVd1YVl4d0RGRTVWdUhKT01fWnF4X1N0N08yaWN3ZktlS0lfd3pSTk5nOEZadFRBVmh0SGprVndiQjRmbw?oc=5",
       "summary": "",
       "pubDate": "2026-12-17T16:00:00+08:00"
-    },
-    {
-      "id": "4c8544837172",
-      "category": "market",
-      "source": "明報財經網",
-      "title": "領展旗下赤柱廣場聯同美利樓辦聖誕市集 (19:33) - 20261217 - 即時財經新聞",
-      "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNZXQyWElKcnVDUDZSSGpCbTM4MFZqQ1ExTWhBZlZqYlZSTm50bWp5V2FxWHFDSm9jZk1qZlZMQXZMWk95ZHV4czkxUF9LYm8zYXk3TElUZ3lPTXNZWkxrczZiWmFoSUlwbi1Sa0Zzb0VBTm1VSm5uOVBZalozSjV4bjFzOGx4N19BUGEtb1duY0FOTzMzbFpFSG9HYXAwVnZJaWpnZHItd0doLWJCV0FabWludjBvcmNLTVYyNFJOaW5jUlpMX0d6UUJZdUl3dWlfc1ZDTEhKYXZyeUVPSWY4MzRMRUlGTncyWlE2U0JKSDVBcVVqM2ROa2dIMjRQQXZVd0Z2X0V1STdZcFYtSXNYTXh6U3BodEtGY25hclhuTHRCUENmcG5vQzFwdDBNY2Q0dzZaRERPWk5XSk1HYkcydm5QMVhYN2hrT3c?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-17T16:00:00+08:00"
     }
   ],
   "parking": [
@@ -197,7 +188,7 @@
       "opening_status": "OPEN",
       "vacancy": 30,
       "vacancy_type": "A",
-      "lastupdate": "2027-01-01 04:45:02",
+      "lastupdate": "2027-01-01 05:40:32",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -221,7 +212,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2027-01-01 04:45:03",
+      "lastupdate": "2027-01-01 05:41:03",
       "website": ""
     }
   ],

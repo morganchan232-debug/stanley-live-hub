@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-31T13:00:10+08:00",
+  "updated_at": "2026-12-31T13:57:56+08:00",
   "counts": {
-    "market": 13,
+    "market": 16,
     "traffic": 2,
     "breaking": 2
   },
@@ -32,6 +32,24 @@
       "link": "https://news.google.com/rss/articles/CBMiqARBVV95cUxPWndtek9RTm1MZk45cVNwbTdNRzhzdlYxRUtuRV9KZUEzVUlsRXJ4cFVUZTFhRU1vdVpoRUNSdThOSmlqY0ZaWElTdG1BVnNyZW03Ql9KbFZoMmE5aGR0UmhmbThuMWYzUHpkOEhtMTlidDZFNTBNRFFRc3hRSHRTTzM5MWgzNUdlOVNXT3ZTU0Z6dENJeEJjeE9lZEJwTGxtWnc3RWV0YXkyZGFfcjQ0djRWa2ptWVhpNzJDaU1vdlU1aXFNYlhsQ3hDcjBvblRkNFUyQWZBR0VKTEhhNUt4aEcxMFh3eTdocFpHZ2t4elF2cWhXOGpueE11YVBTek5HVkNlZE45RVkyWlNQRW1SZ1Y4a1MwdWx6TlI4TGt5MzlJU3dFbS1jMzhZS2daOE4zaUdDNVc4b2o3Tm5NR0d0R3QzSDJTSFdJWVEtSlRyRXhGaXZPUnlQcFg1VkhOZEtka0wwNk1DNFNTMnZHMXpPc21tVEJOaTNzbVpHZll4aW9KRHJEREF0cXhCTm5LdkM2cktfNEw5WkZiWUxITW5CcEdqNVBKX3ViV0tqSTNoOHRaQ1RlVU15eGQyU3hMelFqcGFDbTNrVkxVVVJ6OGZUQ3dmSDlMbVdaRXFPNmJZNVdYU1JsQmxtMTI1Z1hqbWFyLUFoOW42ZFpVbEhBY3RzaG1WSDFzLXZhMjhSMGt0M1RIR0pTeUNmUm8yaDRHMVR1RGVxeEFRN0U?oc=5",
       "summary": "",
       "pubDate": "2026-12-27T16:00:00+08:00"
+    },
+    {
+      "id": "83ba8e2375fc",
+      "category": "market",
+      "source": "Now 新聞",
+      "title": "聖誕節直擊｜利東街亮起8米高聖誕樹 赤柱市集攤檔排長龍",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5qQ2FidEJLX05lM0hRN3VRLW1LMFRpMmE1OWxKN0V3aUE2UjhlaWUxUUlNTmx5SXVZY3haRTBJRUN0OXYxYVdIZWxrOVI5dWtudU9rTWZCRExjV1MwclVPbFJn?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-25T18:17:39+08:00"
+    },
+    {
+      "id": "451e4c4962cd",
+      "category": "market",
+      "source": "Yahoo",
+      "title": "聖誕節｜山頂及赤柱市集人流旺 商場20米聖誕樹吸客打卡",
+      "link": "https://news.google.com/rss/articles/CBMizgNBVV95cUxNQlFQaEdzcFAtRHRMaGFxWWVMZ1Y1NDFTWDY2ZEFJZGVWTDctOWtrZjVUb3lPSnhLNGxLWUs2bkZxTVZmUXZrMnAzQWtfSmRSZkpUZ01IWC02RGNDOGkwRmp5Z05zcUwtUk55SGhSREt3LWtOTmstYXNFdkFxeTZOTnRTaW9zMGVzaDJwdXV6WVRvRl9TRzBlSnhyM1FCclhScV96ZGNveEI1d29NdTNfeURNODBiYVppaG1uVjJXbzBjbWhwU1Q0eUhVcUlzTWhjSEdZUFFrNG1xTFNCZG9xbTZOay15SmJTUzJGMVh6blh6eC0wbFlXTjlJQUZ2aU1IZnBBVEJaNExlcGJqVzBzbmMxcWlibkczaG5QQXJsMXV2emM2QnJnRmlGdHhHeG53bFFjcWxUb2loY0FlYUNNTVJySnZHaVQwSkRaOTg3Wk1fR245SEdyNnJDVHF5S0pRbUtERnl5X2JSTHhyVmtnVUZKSVd4VDZ4SXZXQWF1b1RjSENCcFBnQndEc3Z2RWFCYzJLTTFrUDdoMU4zNWROUEFDVUNCMnFtN3lIVWRhVG1HVVd6U0k1bDYyNFp6ZEFNSFBOTWFTQTdORktsZWc?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-25T18:04:39+08:00"
     },
     {
       "id": "8be9f4edba15",
@@ -70,20 +88,20 @@
       "pubDate": "2026-12-22T13:06:16+08:00"
     },
     {
-      "id": "97d4d45badbe",
-      "category": "market",
-      "source": "明報新聞網",
-      "title": "好去處｜赤柱廣場「海濱節拍聖誕市集」 逾百美食手作攤檔、黑膠唱片展、毛孩領養日 (11:10) - 20261219 - 熱點",
-      "link": "https://news.google.com/rss/articles/CBMiuARBVV95cUxQM2FnTDcyQnNMMjJnbk1YMndVLWhYbkN4R1NzOW9ldlp0Rl8yMk5OdlhXQnpQcm9XTl9NMUZnaHVzTE56SXdLZ2pPTTY0QUlhTVJ4VmR0WUF3QXVHYWJnRTZ3TGt2NkxjQzNIZlpCNmk2VFVXMmJCeUcwR1QzYUlnOGV4cWR3TEJtMm0yN0lKODJBbmhZNG1YQUo1Y21pejVXUXpaVW1xYU5vTm1fd2RfMDUtWDIxUWJhT05iQWlRaFJuNm5rVUtibjBrU0wzRzdQTzBwZTgtRWJ5NUNkVlNNNUdnMVU2ZW5RVzlEOXlxYk1pMUJEaU5iQ1NCV0dNeWxFZk0xRkRVYTl4amZTTndBRHh4eTBmQy1WekotQ1o5Q09VelY3TjNJR1pkaFJBcjQ3R2duaFZBTU16UnJwR1RJSFFpaUxZNTVfaFpXUjI3SUpsZGFMYVpZLWFLZlp0ODlnSXc4Z3NqYUhxNmRYeXp5SkRqNW02czUtTHRtUk1WUWdfSjFkYk9xY2t4cmtqcktlOXBfR2NtR25ndklXOVUwS2FLMExRYjREN1RkSzJTZlR6ZFlpOHRNUkxxV0F1clJVeGw4RUktemxpUnl0NUhGRmRWZ0M4Q2l4SFBGbm5keGxxSko1ZGRia1AwYjltbjZUNTlicW91anFSVktadTlTU0pnQ2Z3V1lmLXdaQ1Jmd25yXzN3V2w3N09RSVJXc19TOU9CMW9GVGRDT0pTTURnVUg4MWNWem56?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-19T16:00:00+08:00"
-    },
-    {
       "id": "ed408bd9236d",
       "category": "market",
       "source": "星島頭條",
       "title": "聖誕節｜赤柱聖誕市集首開鑼 市民帶愛犬感受節日氣氛 商戶稱受天氣影響生意較淡靜",
       "link": "https://news.google.com/rss/articles/CBMiiARBVV95cUxOZGU4RTBFWW9OdGhuVF9uQVF2bVBkZktfU0JTVnkwRXFId3llSkRRS3RJLVllemM1RmJWY3FvNFJkTTJ6X280YjExQW5PMFcxY0dLMUNEVzRpcUp2TXNNVm5oLWZYRjBvOEd4ZTdqUEh6SGNiWXA1QVdxMkpJejNBc0dzOFhHeE5IR0NfeGZKTXdDVTRIX0d2U0c0empCWXNPNF9WWndON2Q3TWdyTUhFMWRsTExZYWlaLXRTWWtmMEpyZTZsaDhNd1pWQXlUS0J0TWJxTzJqMEpLek03bWhDY3ZESVpHcU5TaEt1WXRZMnQxczR6UDVyeFVLUFg2U2xsdi1xanhJT3dEalp2X0hOSXpvcmVwd25rWmRpei1oZngxUVJiWGhlUk9VU0dOMzBBZEZjVVhsR3RuUjdTZ2dVOWs0aHNMZWlyZVBVZkhUQUZaT1VvU1pSQWwzQmZoUnY5OWRMLWVpWmdCRkl6MDQ5NHVDNkl0cHpEUWp2cmxjYVRkb1huUDdNbkNPU1p1VHJudXEyN3NZaUhJMW84TWd3UXNrdGtKaThPUWtMY3N4eGI4Xy1fNmNzN1VBQ1FkdHJEWFRYVUo3cFVNbll6U0s2V1VGWmVnOWZyR3ZBS2NSb1dvSWFoUjNKSkVSMkJIMGVMMUVzYjNPc2JYa3V1NkNiY09OOGdLVUlQ?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-19T16:00:00+08:00"
+    },
+    {
+      "id": "97d4d45badbe",
+      "category": "market",
+      "source": "明報新聞網",
+      "title": "好去處｜赤柱廣場「海濱節拍聖誕市集」 逾百美食手作攤檔、黑膠唱片展、毛孩領養日 (11:10) - 20261219 - 熱點",
+      "link": "https://news.google.com/rss/articles/CBMiuARBVV95cUxQM2FnTDcyQnNMMjJnbk1YMndVLWhYbkN4R1NzOW9ldlp0Rl8yMk5OdlhXQnpQcm9XTl9NMUZnaHVzTE56SXdLZ2pPTTY0QUlhTVJ4VmR0WUF3QXVHYWJnRTZ3TGt2NkxjQzNIZlpCNmk2VFVXMmJCeUcwR1QzYUlnOGV4cWR3TEJtMm0yN0lKODJBbmhZNG1YQUo1Y21pejVXUXpaVW1xYU5vTm1fd2RfMDUtWDIxUWJhT05iQWlRaFJuNm5rVUtibjBrU0wzRzdQTzBwZTgtRWJ5NUNkVlNNNUdnMVU2ZW5RVzlEOXlxYk1pMUJEaU5iQ1NCV0dNeWxFZk0xRkRVYTl4amZTTndBRHh4eTBmQy1WekotQ1o5Q09VelY3TjNJR1pkaFJBcjQ3R2duaFZBTU16UnJwR1RJSFFpaUxZNTVfaFpXUjI3SUpsZGFMYVpZLWFLZlp0ODlnSXc4Z3NqYUhxNmRYeXp5SkRqNW02czUtTHRtUk1WUWdfSjFkYk9xY2t4cmtqcktlOXBfR2NtR25ndklXOVUwS2FLMExRYjREN1RkSzJTZlR6ZFlpOHRNUkxxV0F1clJVeGw4RUktemxpUnl0NUhGRmRWZ0M4Q2l4SFBGbm5keGxxSko1ZGRia1AwYjltbjZUNTlicW91anFSVktadTlTU0pnQ2Z3V1lmLXdaQ1Jmd25yXzN3V2w3N09RSVJXc19TOU9CMW9GVGRDT0pTTURnVUg4MWNWem56?oc=5",
       "summary": "",
       "pubDate": "2026-12-19T16:00:00+08:00"
     },
@@ -104,6 +122,15 @@
       "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxPUzA3ZFRkbG1Nbkx0WmRsbnhiT005cU93Ynh0TGxtaXRKU0hMZ2VhZlVBZlMyUFV0TnhZV0JIOWU2bVRuVHQyOGl3N0tPOWhWSUM4WjRucWZtZEpfZklGN2hmdVRyaE13V3pfeTA0NTRleGc0NUpxaGxPYmtuSTJaRkVQbG5YYzVVMC16eUFveHppbFhrRTZMN1IzNWo4dUhpR0Z1Y0F5aXRHNzZLZUtCaUdmTUJCVEt4MnZKTGRPX0JjamdwZHEweVllOUVIVmktdlRiajhfWnRNd2pRWE1vMmQza2JUTDhMTmtoU1lNWU80N2kxalM5ZV9iVGJ6NlNDeDlCNGpiWjY2clFZTTEyWkVzendZSXRQOUpCZEtpUU9vdEo5a1FGUG9jMnRNUFIxVThTeE1fWW0wTTBXX2hiQV9FOHp5eU5BX0h5Z1BJYXhFNzNVN3pRc053WjJzbXY4Q29VQmNzTWYwWk03Y0FjQU9qcDFDaFNmQzZzWkZ4T0dqWTVmUDVVOXgycXpHQ3ZJ?oc=5",
       "summary": "",
       "pubDate": "2026-12-19T13:00:00+08:00"
+    },
+    {
+      "id": "f222776fecc8",
+      "category": "market",
+      "source": "Viu",
+      "title": "7. 2026赤柱聖誕市集 打卡西九海邊聖誕樹 必試米芝蓮魚肉大阪燒、菠蘿包Smash Burger！粟米濃湯雪糕糯米糍超煙韌",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNWZlcEd3QU5EeS1UVEhtakFYYkZxVEtscGJyYUVQVlYtbHdFRjVYajlOTHdaQmxETkk5bE82LW5jZ01CbW5CMnNHNzlKOWRVeUt0TlRwMExwSUZZSkpCTjBrR2NDNG5Vd0R4OExOclUyVUktTTN5M2stcENFVjVUWXE1TVRZOHF1M2VRRGg4QnMtbGZmLThEWkxPN3ZnV2tpVkt2TFlvTlBFUQ?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-18T16:00:00+08:00"
     },
     {
       "id": "1ae3669a328b",
@@ -133,6 +160,15 @@
       "pubDate": "2026-12-17T16:00:00+08:00"
     },
     {
+      "id": "b8003dbefbdd",
+      "category": "market",
+      "source": "U Lifestyle",
+      "title": "赤柱聖誕市集攻略🎄交通話你知| U Community 社群平台",
+      "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPQjJRalFZM3ZZMnJxZVNzZm50TlZUQ1JiQzhXNE45UmpuMDhBb3QyMnFjRlpON0pNejdyUEtVNnQ0UWp2VV9PZFk3emhKb2dfbmFBdGpRYUJGcEVoMGJNdUxyUkNJOElJcW5MbTB0R1NnR2dwQU9iV3V3Mm85T205emFpT0hfbllPU01yb0VXSlZXRGh1a29TeUlBWDNleFR5eUJXUDZiQUpXRlhBYkV6RmhibkhVb29rUE5FVVROSWp0YVNIXzN6VHVqUG9PLUJBSHVVc2IyQWlfaVZoTTZYR0VQa2VBOHdmbGQtdk5US1RLcGxGdkt3U1hyTUtubWg5bVYxSGxERGRYS3dUVFpvTzB2UDI2WGhOYV9vOHczNkhVYXJ4NmdrdlpYcFhGZlAwQ0oyTGhBY0JNcHY1STE3WTA3LVFYOHFkeWdKaWdxdjlaMzlLN3ow?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-17T16:00:00+08:00"
+    },
+    {
       "id": "f85a4f19de22",
       "category": "market",
       "source": "on.cc東網",
@@ -149,15 +185,6 @@
       "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNZXQyWElKcnVDUDZSSGpCbTM4MFZqQ1ExTWhBZlZqYlZSTm50bWp5V2FxWHFDSm9jZk1qZlZMQXZMWk95ZHV4czkxUF9LYm8zYXk3TElUZ3lPTXNZWkxrczZiWmFoSUlwbi1Sa0Zzb0VBTm1VSm5uOVBZalozSjV4bjFzOGx4N19BUGEtb1duY0FOTzMzbFpFSG9HYXAwVnZJaWpnZHItd0doLWJCV0FabWludjBvcmNLTVYyNFJOaW5jUlpMX0d6UUJZdUl3dWlfc1ZDTEhKYXZyeUVPSWY4MzRMRUlGTncyWlE2U0JKSDVBcVVqM2ROa2dIMjRQQXZVd0Z2X0V1STdZcFYtSXNYTXh6U3BodEtGY25hclhuTHRCUENmcG5vQzFwdDBNY2Q0dzZaRERPWk5XSk1HYkcydm5QMVhYN2hrT3c?oc=5",
       "summary": "",
       "pubDate": "2026-12-17T16:00:00+08:00"
-    },
-    {
-      "id": "b8003dbefbdd",
-      "category": "market",
-      "source": "U Lifestyle",
-      "title": "赤柱聖誕市集攻略🎄交通話你知| U Community 社群平台",
-      "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPQjJRalFZM3ZZMnJxZVNzZm50TlZUQ1JiQzhXNE45UmpuMDhBb3QyMnFjRlpON0pNejdyUEtVNnQ0UWp2VV9PZFk3emhKb2dfbmFBdGpRYUJGcEVoMGJNdUxyUkNJOElJcW5MbTB0R1NnR2dwQU9iV3V3Mm85T205emFpT0hfbllPU01yb0VXSlZXRGh1a29TeUlBWDNleFR5eUJXUDZiQUpXRlhBYkV6RmhibkhVb29rUE5FVVROSWp0YVNIXzN6VHVqUG9PLUJBSHVVc2IyQWlfaVZoTTZYR0VQa2VBOHdmbGQtdk5US1RLcGxGdkt3U1hyTUtubWg5bVYxSGxERGRYS3dUVFpvTzB2UDI2WGhOYV9vOHczNkhVYXJ4NmdrdlpYcFhGZlAwQ0oyTGhBY0JNcHY1STE3WTA3LVFYOHFkeWdKaWdxdjlaMzlLN3ow?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-17T16:00:00+08:00"
     }
   ],
   "parking": [
@@ -170,7 +197,7 @@
       "opening_status": "OPEN",
       "vacancy": 30,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-31 12:58:02",
+      "lastupdate": "2026-12-31 13:55:02",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -194,7 +221,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2026-12-31 12:58:03",
+      "lastupdate": "2026-12-31 13:55:03",
       "website": ""
     }
   ],

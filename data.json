@@ -1,9 +1,9 @@
 {
-  "updated_at": "2027-01-01T06:44:31+08:00",
+  "updated_at": "2027-01-01T07:41:43+08:00",
   "counts": {
     "market": 15,
     "traffic": 2,
-    "breaking": 2
+    "breaking": 1
   },
   "items": [
     {
@@ -14,15 +14,6 @@
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdzBxMjZ0UDd1bEp3eDBSdjluTnA2MW5JN3FzZUNJMW1qejA3RUpWR0VFUmVlT3VNcHY2QUFQdDlub0xITHlqYnVVNThZN2QyTGQteGd3M2FBNmQzLXRaMEZDeGxqODJnbDRtcXVQVzNtNEd1VnFncDBabEdVRVIzZkJLRFdxazlCc2t6VmZCOA?oc=5",
       "summary": "",
       "pubDate": "2026-12-30T20:40:06+08:00"
-    },
-    {
-      "id": "80891c17d1d1",
-      "category": "breaking",
-      "source": "香港01",
-      "title": "2026回顧｜盤點工程醜聞 臺日、ONE STANLEY、瑪麗壞𨋢樣樣側目",
-      "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOZTRFRVBraERfa1cyQ0ViQnBFU3lvUzdlV3Fickd6LWZuaDc3ZlBTVmg0bkpQRkNBd0VSSzRIanBrbTgzWnZONGdTVXMtWFBWWHNMSXg1OThVd0VnaXRjeHRBQm1KenRyQ1pPUmpZYV83QjNESmhpTnI2RGV2b2xsM1QzekN6WXQ3bWlybXJTR3VHRklteUJ5SlJPREhuLTQwY2tFaTIxak1sUnBIZ2dqdGFxWGlGdkh4N1N6Q2IxRXo3X0NUbUVadVd1VVByMTdtNmlpRDNHOFFGRVFBYkkwMXl5akJqMzJjMHNCYTZzdFpaY1JfTFJFeDlPNXhGQ0Zrelh6QjBBT0x0bWV1R3lnT3ZkVjMzUFUyUTdlNEZjRmY0YlRyU296azZ5emE1RFZZRndMdlIxMlhBcjdWdUM4MXhlTk4?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-30T07:00:18+08:00"
     },
     {
       "id": "384dbab995bc",
@@ -188,7 +179,7 @@
       "opening_status": "OPEN",
       "vacancy": 30,
       "vacancy_type": "A",
-      "lastupdate": "2027-01-01 06:41:02",
+      "lastupdate": "2027-01-01 07:39:31",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -212,7 +203,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2027-01-01 06:41:03",
+      "lastupdate": "2027-01-01 07:40:03",
       "website": ""
     }
   ],

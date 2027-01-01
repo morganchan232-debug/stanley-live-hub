@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T23:53:28+08:00",
+  "updated_at": "2027-01-02T00:52:12+08:00",
   "counts": {
     "market": 16,
     "traffic": 2,
@@ -88,6 +88,15 @@
       "pubDate": "2026-12-19T16:00:00+08:00"
     },
     {
+      "id": "f92fc8cd67b4",
+      "category": "market",
+      "source": "香港經濟日報HKET",
+      "title": "TRAVEL｜赤柱廣場海濱節拍聖誕市集 首度呈獻海濱音樂聖誕盛典",
+      "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxPUzA3ZFRkbG1Nbkx0WmRsbnhiT005cU93Ynh0TGxtaXRKU0hMZ2VhZlVBZlMyUFV0TnhZV0JIOWU2bVRuVHQyOGl3N0tPOWhWSUM4WjRucWZtZEpfZklGN2hmdVRyaE13V3pfeTA0NTRleGc0NUpxaGxPYmtuSTJaRkVQbG5YYzVVMC16eUFveHppbFhrRTZMN1IzNWo4dUhpR0Z1Y0F5aXRHNzZLZUtCaUdmTUJCVEt4MnZKTGRPX0JjamdwZHEweVllOUVIVmktdlRiajhfWnRNd2pRWE1vMmQza2JUTDhMTmtoU1lNWU80N2kxalM5ZV9iVGJ6NlNDeDlCNGpiWjY2clFZTTEyWkVzendZSXRQOUpCZEtpUU9vdEo5a1FGUG9jMnRNUFIxVThTeE1fWW0wTTBXX2hiQV9FOHp5eU5BX0h5Z1BJYXhFNzNVN3pRc053WjJzbXY4Q29VQmNzTWYwWk03Y0FjQU9qcDFDaFNmQzZzWkZ4T0dqWTVmUDVVOXgycXpHQ3ZJ?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-19T16:00:00+08:00"
+    },
+    {
       "id": "4fbe8037e9ab",
       "category": "traffic",
       "source": "metrohk.com.hk",
@@ -95,15 +104,6 @@
       "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQYzNRSjBZbWlZd1FENF9DSEZ6YlNRT295SU1kaVAtaEp1QnBqby1xRTlQMmt3WDBzRGlBaHEtdEEwdnRkZVdIeVpuTVVNUkRVbklTYk1iZVdJMWJieDZyaUhuLUpZcUFpc0pfeTdiQlVtZU9aQm9FRkQ2VmItSXVobUVmUjdpQVFBUnZ4WlJoUGE2M0RGWW5rVlFSRUE3U3BzMkZjaktOcXhiSjJkTmEwUDdQOXdFZjhSeFY5MnhwZHFqNDNyZTFFU01uam0tNWRJWG5NbW0xT09BVk9Ua3JwOTB6ZDlvM3liX2dnREJZS1E5ZWxqN3lwbm14dWY1OTJFMTR5WXFnNVBWR3dfems1WEFtTDZlRW9QS0VEQXZn?oc=5",
       "summary": "",
       "pubDate": "2026-12-19T16:00:00+08:00"
-    },
-    {
-      "id": "f92fc8cd67b4",
-      "category": "market",
-      "source": "香港經濟日報HKET",
-      "title": "TRAVEL｜赤柱廣場海濱節拍聖誕市集 首度呈獻海濱音樂聖誕盛典",
-      "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxPUzA3ZFRkbG1Nbkx0WmRsbnhiT005cU93Ynh0TGxtaXRKU0hMZ2VhZlVBZlMyUFV0TnhZV0JIOWU2bVRuVHQyOGl3N0tPOWhWSUM4WjRucWZtZEpfZklGN2hmdVRyaE13V3pfeTA0NTRleGc0NUpxaGxPYmtuSTJaRkVQbG5YYzVVMC16eUFveHppbFhrRTZMN1IzNWo4dUhpR0Z1Y0F5aXRHNzZLZUtCaUdmTUJCVEt4MnZKTGRPX0JjamdwZHEweVllOUVIVmktdlRiajhfWnRNd2pRWE1vMmQza2JUTDhMTmtoU1lNWU80N2kxalM5ZV9iVGJ6NlNDeDlCNGpiWjY2clFZTTEyWkVzendZSXRQOUpCZEtpUU9vdEo5a1FGUG9jMnRNUFIxVThTeE1fWW0wTTBXX2hiQV9FOHp5eU5BX0h5Z1BJYXhFNzNVN3pRc053WjJzbXY4Q29VQmNzTWYwWk03Y0FjQU9qcDFDaFNmQzZzWkZ4T0dqWTVmUDVVOXgycXpHQ3ZJ?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-19T13:00:00+08:00"
     },
     {
       "id": "f222776fecc8",
@@ -179,7 +179,7 @@
       "opening_status": "OPEN",
       "vacancy": 30,
       "vacancy_type": "A",
-      "lastupdate": "2027-01-01 23:51:02",
+      "lastupdate": "2027-01-02 00:49:32",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -203,7 +203,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2027-01-01 23:51:03",
+      "lastupdate": "2027-01-02 00:50:03",
       "website": ""
     }
   ],

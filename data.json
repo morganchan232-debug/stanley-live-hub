@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T11:58:42+08:00",
+  "updated_at": "2027-01-01T13:04:03+08:00",
   "counts": {
     "market": 16,
     "traffic": 2,
@@ -142,20 +142,20 @@
       "pubDate": "2026-12-18T16:00:00+08:00"
     },
     {
+      "id": "62316db2bbba",
+      "category": "market",
+      "source": "GOtrip.hk",
+      "title": "可能是香港最養眼聖誕市集 延至晚上9點 逾百攤檔雲集赤柱",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdkp4eW5hcl9iZFZJVnlaTHlBREo2YTJibExIOHVUNXlvS3pHdlVRX1RQUWcwakN6TDRQSkROQXZ2ODFKdUNIZmd1enZQWHBOblZESWV3OUQyWG13eFVJdjBnV0hJNVVaZGVsMXNzUUxsSmlqS3BLdlJzUkU0Z0JuUWcwRmhaTWFyZGM2Y0ZuRlBQeWZiWUt2bWhoQWVqQmZEQjVxNC1Cdw?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-18T12:01:07+08:00"
+    },
+    {
       "id": "b8003dbefbdd",
       "category": "market",
       "source": "U Lifestyle",
       "title": "赤柱聖誕市集攻略🎄交通話你知| U Community 社群平台",
       "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPQjJRalFZM3ZZMnJxZVNzZm50TlZUQ1JiQzhXNE45UmpuMDhBb3QyMnFjRlpON0pNejdyUEtVNnQ0UWp2VV9PZFk3emhKb2dfbmFBdGpRYUJGcEVoMGJNdUxyUkNJOElJcW5MbTB0R1NnR2dwQU9iV3V3Mm85T205emFpT0hfbllPU01yb0VXSlZXRGh1a29TeUlBWDNleFR5eUJXUDZiQUpXRlhBYkV6RmhibkhVb29rUE5FVVROSWp0YVNIXzN6VHVqUG9PLUJBSHVVc2IyQWlfaVZoTTZYR0VQa2VBOHdmbGQtdk5US1RLcGxGdkt3U1hyTUtubWg5bVYxSGxERGRYS3dUVFpvTzB2UDI2WGhOYV9vOHczNkhVYXJ4NmdrdlpYcFhGZlAwQ0oyTGhBY0JNcHY1STE3WTA3LVFYOHFkeWdKaWdxdjlaMzlLN3ow?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-17T16:00:00+08:00"
-    },
-    {
-      "id": "0f73cf01c464",
-      "category": "market",
-      "source": "am730",
-      "title": "赤柱聖誕市集2026｜逾100個攤檔進駐美利樓美食甜品、咖啡、文創手作及黃昏DJ音樂表演(有片)",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81aG9fOG9fRHoyZGE4dTJqX3JVdmxWdm5RQk5vUnM5aF9nZGNKdHJUeS0zeXZkZDZBRDl2SkxqbG5FVVdJU3AtUXFtMXhmZnN6dFE?oc=5",
       "summary": "",
       "pubDate": "2026-12-17T16:00:00+08:00"
     },
@@ -188,7 +188,7 @@
       "opening_status": "OPEN",
       "vacancy": 30,
       "vacancy_type": "A",
-      "lastupdate": "2027-01-01 11:56:02",
+      "lastupdate": "2027-01-01 13:02:02",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -212,7 +212,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2027-01-01 11:56:03",
+      "lastupdate": "2027-01-01 13:02:03",
       "website": ""
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T02:54:18+08:00",
+  "updated_at": "2027-01-02T03:49:43+08:00",
   "counts": {
     "market": 16,
     "traffic": 2,
@@ -25,11 +25,11 @@
       "pubDate": "2026-12-25T18:17:39+08:00"
     },
     {
-      "id": "451e4c4962cd",
+      "id": "93f2ed362c28",
       "category": "market",
-      "source": "Yahoo",
+      "source": "Now 新聞",
       "title": "聖誕節｜山頂及赤柱市集人流旺 商場20米聖誕樹吸客打卡",
-      "link": "https://news.google.com/rss/articles/CBMizgNBVV95cUxNQlFQaEdzcFAtRHRMaGFxWWVMZ1Y1NDFTWDY2ZEFJZGVWTDctOWtrZjVUb3lPSnhLNGxLWUs2bkZxTVZmUXZrMnAzQWtfSmRSZkpUZ01IWC02RGNDOGkwRmp5Z05zcUwtUk55SGhSREt3LWtOTmstYXNFdkFxeTZOTnRTaW9zMGVzaDJwdXV6WVRvRl9TRzBlSnhyM1FCclhScV96ZGNveEI1d29NdTNfeURNODBiYVppaG1uVjJXbzBjbWhwU1Q0eUhVcUlzTWhjSEdZUFFrNG1xTFNCZG9xbTZOay15SmJTUzJGMVh6blh6eC0wbFlXTjlJQUZ2aU1IZnBBVEJaNExlcGJqVzBzbmMxcWlibkczaG5QQXJsMXV2emM2QnJnRmlGdHhHeG53bFFjcWxUb2loY0FlYUNNTVJySnZHaVQwSkRaOTg3Wk1fR245SEdyNnJDVHF5S0pRbUtERnl5X2JSTHhyVmtnVUZKSVd4VDZ4SXZXQWF1b1RjSENCcFBnQndEc3Z2RWFCYzJLTTFrUDdoMU4zNWROUEFDVUNCMnFtN3lIVWRhVG1HVVd6U0k1bDYyNFp6ZEFNSFBOTWFTQTdORktsZWc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SVHdXMDE2WTdGYWJFOUM0YWVjekNEM180NlRZdzBRd0FxcXJ5cDRNWDItMGw1djBtdUVNZlBNTmp5aThvQ2dqRk5XdGZDTUJFSjRfNWgxemgwOU9xTkNEN0Zn?oc=5",
       "summary": "",
       "pubDate": "2026-12-25T18:04:39+08:00"
     },
@@ -88,15 +88,6 @@
       "pubDate": "2026-12-19T16:00:00+08:00"
     },
     {
-      "id": "f92fc8cd67b4",
-      "category": "market",
-      "source": "香港經濟日報HKET",
-      "title": "TRAVEL｜赤柱廣場海濱節拍聖誕市集 首度呈獻海濱音樂聖誕盛典",
-      "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxPUzA3ZFRkbG1Nbkx0WmRsbnhiT005cU93Ynh0TGxtaXRKU0hMZ2VhZlVBZlMyUFV0TnhZV0JIOWU2bVRuVHQyOGl3N0tPOWhWSUM4WjRucWZtZEpfZklGN2hmdVRyaE13V3pfeTA0NTRleGc0NUpxaGxPYmtuSTJaRkVQbG5YYzVVMC16eUFveHppbFhrRTZMN1IzNWo4dUhpR0Z1Y0F5aXRHNzZLZUtCaUdmTUJCVEt4MnZKTGRPX0JjamdwZHEweVllOUVIVmktdlRiajhfWnRNd2pRWE1vMmQza2JUTDhMTmtoU1lNWU80N2kxalM5ZV9iVGJ6NlNDeDlCNGpiWjY2clFZTTEyWkVzendZSXRQOUpCZEtpUU9vdEo5a1FGUG9jMnRNUFIxVThTeE1fWW0wTTBXX2hiQV9FOHp5eU5BX0h5Z1BJYXhFNzNVN3pRc053WjJzbXY4Q29VQmNzTWYwWk03Y0FjQU9qcDFDaFNmQzZzWkZ4T0dqWTVmUDVVOXgycXpHQ3ZJ?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-19T16:00:00+08:00"
-    },
-    {
       "id": "4fbe8037e9ab",
       "category": "traffic",
       "source": "metrohk.com.hk",
@@ -104,6 +95,15 @@
       "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQYzNRSjBZbWlZd1FENF9DSEZ6YlNRT295SU1kaVAtaEp1QnBqby1xRTlQMmt3WDBzRGlBaHEtdEEwdnRkZVdIeVpuTVVNUkRVbklTYk1iZVdJMWJieDZyaUhuLUpZcUFpc0pfeTdiQlVtZU9aQm9FRkQ2VmItSXVobUVmUjdpQVFBUnZ4WlJoUGE2M0RGWW5rVlFSRUE3U3BzMkZjaktOcXhiSjJkTmEwUDdQOXdFZjhSeFY5MnhwZHFqNDNyZTFFU01uam0tNWRJWG5NbW0xT09BVk9Ua3JwOTB6ZDlvM3liX2dnREJZS1E5ZWxqN3lwbm14dWY1OTJFMTR5WXFnNVBWR3dfems1WEFtTDZlRW9QS0VEQXZn?oc=5",
       "summary": "",
       "pubDate": "2026-12-19T16:00:00+08:00"
+    },
+    {
+      "id": "f92fc8cd67b4",
+      "category": "market",
+      "source": "香港經濟日報HKET",
+      "title": "TRAVEL｜赤柱廣場海濱節拍聖誕市集 首度呈獻海濱音樂聖誕盛典",
+      "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxPUzA3ZFRkbG1Nbkx0WmRsbnhiT005cU93Ynh0TGxtaXRKU0hMZ2VhZlVBZlMyUFV0TnhZV0JIOWU2bVRuVHQyOGl3N0tPOWhWSUM4WjRucWZtZEpfZklGN2hmdVRyaE13V3pfeTA0NTRleGc0NUpxaGxPYmtuSTJaRkVQbG5YYzVVMC16eUFveHppbFhrRTZMN1IzNWo4dUhpR0Z1Y0F5aXRHNzZLZUtCaUdmTUJCVEt4MnZKTGRPX0JjamdwZHEweVllOUVIVmktdlRiajhfWnRNd2pRWE1vMmQza2JUTDhMTmtoU1lNWU80N2kxalM5ZV9iVGJ6NlNDeDlCNGpiWjY2clFZTTEyWkVzendZSXRQOUpCZEtpUU9vdEo5a1FGUG9jMnRNUFIxVThTeE1fWW0wTTBXX2hiQV9FOHp5eU5BX0h5Z1BJYXhFNzNVN3pRc053WjJzbXY4Q29VQmNzTWYwWk03Y0FjQU9qcDFDaFNmQzZzWkZ4T0dqWTVmUDVVOXgycXpHQ3ZJ?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-19T13:00:00+08:00"
     },
     {
       "id": "f222776fecc8",
@@ -179,7 +179,7 @@
       "opening_status": "OPEN",
       "vacancy": 30,
       "vacancy_type": "A",
-      "lastupdate": "2027-01-02 02:52:02",
+      "lastupdate": "2027-01-02 03:47:02",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -203,7 +203,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2027-01-02 02:52:03",
+      "lastupdate": "2027-01-02 03:47:03",
       "website": ""
     }
   ],

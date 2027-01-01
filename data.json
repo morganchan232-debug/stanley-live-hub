@@ -1,11 +1,20 @@
 {
-  "updated_at": "2027-01-02T04:45:36+08:00",
+  "updated_at": "2027-01-02T05:42:18+08:00",
   "counts": {
     "market": 16,
     "traffic": 2,
-    "breaking": 0
+    "breaking": 1
   },
   "items": [
+    {
+      "id": "c631da3e4744",
+      "category": "breaking",
+      "source": "Property.hk",
+      "title": "龍欣苑 A座 龍駿閣, 赤柱, #1928210",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fc1NFdTBNQmROaGhRUWFHWHZKWTZnQWF1aUtDWXJ4aDZmNDVoTlQ0UDRXOFFyOXRUdk5Xb2NRRXdCdkdwVDVwX2F2UHJEeVZCX25ZekhQbzAxSWhUUDlV?oc=5",
+      "summary": "",
+      "pubDate": "2027-01-02T05:26:44+08:00"
+    },
     {
       "id": "384dbab995bc",
       "category": "market",
@@ -179,7 +188,7 @@
       "opening_status": "OPEN",
       "vacancy": 30,
       "vacancy_type": "A",
-      "lastupdate": "2027-01-02 04:43:02",
+      "lastupdate": "2027-01-02 05:39:02",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -203,7 +212,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2027-01-02 04:43:03",
+      "lastupdate": "2027-01-02 05:39:03",
       "website": ""
     }
   ],

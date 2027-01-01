@@ -1,20 +1,11 @@
 {
-  "updated_at": "2027-01-01T19:48:20+08:00",
+  "updated_at": "2027-01-01T20:57:51+08:00",
   "counts": {
     "market": 16,
     "traffic": 2,
-    "breaking": 1
+    "breaking": 0
   },
   "items": [
-    {
-      "id": "08728fb587e6",
-      "category": "breaking",
-      "source": "on.cc東網",
-      "title": "赤柱大街舖位以700萬元一口價拍出 低估價三成",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdzBxMjZ0UDd1bEp3eDBSdjluTnA2MW5JN3FzZUNJMW1qejA3RUpWR0VFUmVlT3VNcHY2QUFQdDlub0xITHlqYnVVNThZN2QyTGQteGd3M2FBNmQzLXRaMEZDeGxqODJnbDRtcXVQVzNtNEd1VnFncDBabEdVRVIzZkJLRFdxazlCc2t6VmZCOA?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-30T20:40:06+08:00"
-    },
     {
       "id": "384dbab995bc",
       "category": "market",
@@ -188,7 +179,7 @@
       "opening_status": "OPEN",
       "vacancy": 30,
       "vacancy_type": "A",
-      "lastupdate": "2027-01-01 19:46:02",
+      "lastupdate": "2027-01-01 20:55:02",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -212,7 +203,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2027-01-01 19:46:03",
+      "lastupdate": "2027-01-01 20:55:03",
       "website": ""
     }
   ],

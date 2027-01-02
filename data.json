@@ -1,20 +1,11 @@
 {
-  "updated_at": "2027-01-02T15:57:37+08:00",
+  "updated_at": "2027-01-02T16:50:04+08:00",
   "counts": {
     "market": 16,
     "traffic": 2,
-    "breaking": 1
+    "breaking": 0
   },
   "items": [
-    {
-      "id": "c631da3e4744",
-      "category": "breaking",
-      "source": "Property.hk",
-      "title": "龍欣苑 A座 龍駿閣, 赤柱, #1928210",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fc1NFdTBNQmROaGhRUWFHWHZKWTZnQWF1aUtDWXJ4aDZmNDVoTlQ0UDRXOFFyOXRUdk5Xb2NRRXdCdkdwVDVwX2F2UHJEeVZCX25ZekhQbzAxSWhUUDlV?oc=5",
-      "summary": "",
-      "pubDate": "2027-01-02T05:26:44+08:00"
-    },
     {
       "id": "384dbab995bc",
       "category": "market",
@@ -188,7 +179,7 @@
       "opening_status": "OPEN",
       "vacancy": 30,
       "vacancy_type": "A",
-      "lastupdate": "2027-01-02 15:55:02",
+      "lastupdate": "2027-01-02 16:47:02",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -200,7 +191,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2027-01-02 15:55:03",
+      "lastupdate": "2027-01-02 16:47:03",
       "website": ""
     },
     {
@@ -212,21 +203,31 @@
       "opening_status": "CLOSED",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2027-01-02 15:55:04",
+      "lastupdate": "2027-01-02 16:47:03",
       "website": ""
     }
   ],
   "parking_error": null,
   "traffic_incidents": [
     {
-      "id": "296587",
-      "text": "因車輛故障，堅拿道天橋(往香港仔隧道方向)近謝斐道的部份行車線現已封閉。 駕駛人士只可使用餘下行車線行車。 現時上址交通繁忙。",
+      "id": "296607",
+      "text": "較早前因交通意外而封閉的司徒拔道(來回方向)近香港華仁書院的部份行車線現已解封。",
+      "road": "司徒拔道",
+      "lat": 22.258,
+      "lng": 114.183,
+      "is_accident": true,
+      "status": "3",
+      "reference_date": "2027/1/2 下午 04:29:02"
+    },
+    {
+      "id": "296597",
+      "text": "較早前因車輛故障而封閉的堅拿道天橋(往香港仔隧道方向)近謝斐道的部份行車線現已解封。",
       "road": "香港仔隧道",
       "lat": 22.25,
       "lng": 114.178,
       "is_accident": true,
       "status": "3",
-      "reference_date": "2027/1/2 下午 03:43:40"
+      "reference_date": "2027/1/2 下午 04:29:02"
     }
   ],
   "traffic_incidents_error": null

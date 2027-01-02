@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-02T18:41:49+08:00",
+  "updated_at": "2027-01-02T19:39:33+08:00",
   "counts": {
-    "market": 16,
+    "market": 15,
     "traffic": 2,
     "breaking": 0
   },
@@ -32,15 +32,6 @@
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SVHdXMDE2WTdGYWJFOUM0YWVjekNEM180NlRZdzBRd0FxcXJ5cDRNWDItMGw1djBtdUVNZlBNTmp5aThvQ2dqRk5XdGZDTUJFSjRfNWgxemgwOU9xTkNEN0Zn?oc=5",
       "summary": "",
       "pubDate": "2026-12-25T18:04:39+08:00"
-    },
-    {
-      "id": "8be9f4edba15",
-      "category": "market",
-      "source": "UHK 港生活",
-      "title": "赤柱聖誕市集2026｜逾百攤檔/2.5米巨型耳機拱門/羅啟豪獻唱！免費穿梭巴士往返金鐘",
-      "link": "https://news.google.com/rss/articles/CBMioANBVV95cUxOUzBHeXF5LVd2TjdEYk8wRERLMnIxdjhzYmktYl9HVXI2eUVKNjNJTENGQW1hQXFINE8wSHpoNWN0d0JMY29PM19RdkVBOVFobUxwb2R2M2xuMmR3VUhseEl5MmxjOUI5b2hrYVl2a2tFVG1iUk9zZXJvc2ZLMXg4V2RUbmQ1QUdQbndlU3BydjBydVhITVI1a1ZILWFfOHVfUUpQbEJLdWlOQi1vcDRjSXlKcXRiNHV6ZGZ6TnN4dXFSd0lTRnFUUzdFSmVEUTBKam43ZHdSTFR4amNueVNlLW9FNW5wSjBIVVYyX2ZuV09PazE4bHJGMFU0Z1BWTkF2TmlwbWc3T0xSVkVoUzFaZS1OVHJSYVVaTkY1cmxSbE1MdVlTWEcwYmNET2FLbzdUenBLSVhjc291OXRjeXRndDBFano4VWdaTEQ0RmxHWFBtN1lVYl90TG5FdnlYa0wyNDZlUDI5ZjJiVXBnWkQ5NU5yclJyUFBiZ1ZXV2ZiWEU1Tjd0RVU4OXl4amppdmtEbkp1MngxT3B5eUxnb1VCVg?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-24T16:00:00+08:00"
     },
     {
       "id": "e7427190fc7e",
@@ -179,7 +170,7 @@
       "opening_status": "OPEN",
       "vacancy": 30,
       "vacancy_type": "A",
-      "lastupdate": "2027-01-02 18:39:02",
+      "lastupdate": "2027-01-02 19:37:02",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -191,7 +182,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2027-01-02 18:39:03",
+      "lastupdate": "2027-01-02 19:37:03",
       "website": ""
     },
     {
@@ -203,7 +194,7 @@
       "opening_status": "CLOSED",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2027-01-02 18:39:03",
+      "lastupdate": "2027-01-02 19:37:03",
       "website": ""
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T14:59:07+08:00",
+  "updated_at": "2027-01-02T15:57:37+08:00",
   "counts": {
     "market": 16,
     "traffic": 2,
@@ -188,7 +188,7 @@
       "opening_status": "OPEN",
       "vacancy": 30,
       "vacancy_type": "A",
-      "lastupdate": "2027-01-02 14:57:02",
+      "lastupdate": "2027-01-02 15:55:02",
       "website": "https://www.linkhk.com/tc/parking/6401"
     },
     {
@@ -200,7 +200,7 @@
       "opening_status": "OPEN",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2027-01-02 14:57:03",
+      "lastupdate": "2027-01-02 15:55:03",
       "website": ""
     },
     {
@@ -212,11 +212,22 @@
       "opening_status": "CLOSED",
       "vacancy": -1,
       "vacancy_type": "A",
-      "lastupdate": "2027-01-02 14:57:04",
+      "lastupdate": "2027-01-02 15:55:04",
       "website": ""
     }
   ],
   "parking_error": null,
-  "traffic_incidents": [],
+  "traffic_incidents": [
+    {
+      "id": "296587",
+      "text": "因車輛故障，堅拿道天橋(往香港仔隧道方向)近謝斐道的部份行車線現已封閉。 駕駛人士只可使用餘下行車線行車。 現時上址交通繁忙。",
+      "road": "香港仔隧道",
+      "lat": 22.25,
+      "lng": 114.178,
+      "is_accident": true,
+      "status": "3",
+      "reference_date": "2027/1/2 下午 03:43:40"
+    }
+  ],
   "traffic_incidents_error": null
 }
